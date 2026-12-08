@@ -112,7 +112,7 @@ def mops(url, mkt):
         d = next((k[x] for x in k if re.search(r"發言日期|SpokesmanDate|Date", x)), "")
         t = next((k[x] for x in k if re.search(r"發言時間|Time", x)), "")
         expl = next((k[x] for x in k if re.search(r"說明|Explanation|Description", x)), "")[:400]
-        news.append({"src": "公開資訊觀測站", "mkt": mkt, "title": f"{name}（{code}）{subj}", "time": f"{d} {t}".strip(),
+        news.append({"src": "公開資訊觀測站", "mkt": mkt, "title": f"{name}（{code}）{subj}", "time": (f"{int(d[:-4]) + 1911}-{d[-4:-2]}-{d[-2:]} {t[:2]}:{t[2:4]}" if re.fullmatch(r"\d{7}", d) and re.fullmatch(r"\d{6}", t) else f"{d} {t}".strip()),
                      "url": "https://mops.twse.com.tw/mops/#/web/t05sr01_1", "desc": expl, "codes": [code]})
         n += 1
     return n
@@ -152,8 +152,11 @@ CATS2 = [
      "tw": [["6446", "theme", "生技族群氣氛"], ["6472", "theme", "生技族群氣氛"], ["4174", "theme", "生技族群氣氛"]]},
 ]
 
-def yahoo(sym, rng="3mo"):
+def yahoo(sym, rng="3mo", quiet=False):
+    n0 = len(errors)
     j = jget(f"https://query1.finance.yahoo.com/v8/finance/chart/{sym}?range={rng}&interval=1d")
+    if quiet:
+        del errors[n0:]
     try:
         res = j["chart"]["result"][0]
         q = res["indicators"]["quote"][0]
@@ -164,6 +167,8 @@ def yahoo(sym, rng="3mo"):
                 continue
             tz = res["meta"].get("gmtoffset", 0)
             d = datetime.fromtimestamp(ts + tz, timezone.utc).strftime("%Y-%m-%d")
+            if rows and rows[-1]["d"] == d:
+                rows.pop()
             rows.append({"d": d, "o": o, "h": h, "l": l, "c": c, "v": v or 0})
         return rows, res["meta"].get("marketState", "")
     except Exception:
@@ -190,7 +195,7 @@ except Exception:
 
 def tw_rows(code):
     for suf in (".TW", ".TWO"):
-        rows, _ = yahoo(code + suf, "3mo")
+        rows, _ = yahoo(code + suf, "3mo", quiet=True)
         if rows and len(rows) >= 21:
             return rows
     return None
@@ -275,6 +280,7 @@ for back in range(0, 8):
     else:
         oj = jget(f"https://www.tpex.org.tw/web/stock/3insti/daily_trade/3itrade_hedge_result.php?l=zh-tw&o=json&se=EW&t=D&d={roc}", tries=1)
         F2, rows2 = [], (oj or {}).get("aaData") or []
+    inst["tpexFields"] = F2
     for r in rows2:
         code = str(r[0]).strip()
         if not re.fullmatch(r"\d{4}", code):
