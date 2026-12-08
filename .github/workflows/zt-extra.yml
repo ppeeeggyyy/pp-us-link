@@ -1,0 +1,22 @@
+name: zt-extra
+# 只抓補充資料（鉅亨、MoneyDJ、重大訊息、三大法人、非科技海外題材），不呼叫 Netlify 網站。手動測試用；每天的正式資料由 zt-feed 一起跑。
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  extra:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python tools/fetch_extra.py
+      - run: |
+          git config user.name "zt-feed bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add feed/zt_extra.json
+          git diff --cached --quiet && exit 0
+          git commit -m "feed: 補充資料 $(TZ=Asia/Taipei date +%F_%H:%M)"
+          for i in 1 2 3; do git pull --rebase origin main && git push origin main && break; sleep 5; done

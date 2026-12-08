@@ -15,10 +15,12 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: python tools/fetch_feed.py
+      - run: python tools/fetch_extra.py
+        continue-on-error: true
       - run: |
           git config user.name "zt-feed bot"
           git config user.email "actions@users.noreply.github.com"
-          git add feed/zt_input.json
+          git add feed/zt_input.json feed/zt_extra.json
           git diff --cached --quiet && exit 0
           git commit -m "feed: 漲停寶寶區原始資料 $(TZ=Asia/Taipei date +%F_%H:%M)"
           for i in 1 2 3; do git pull --rebase origin main && git push origin main && break; sleep 5; done
