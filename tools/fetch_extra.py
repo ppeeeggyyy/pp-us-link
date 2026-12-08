@@ -310,11 +310,91 @@ inst["topTrustSell"] = sorted(key("trust"), key=lambda x: x["trust"])[:10]
 inst["topForeignSell"] = sorted(key("foreign"), key=lambda x: x["foreign"])[:10]
 inst["unit"] = "張"
 
+# ---------- 4. 主篩選（2026-12-09 使用者指定：二筒漲停寶寶條件全部吻合） ----------
+# 必要：前一日收盤漲停、收盤站上 5／10／20 日線。加分：月營收連續三個月創高、單月營收月增、收盤創近 20 日新高、最新累計 EPS > 0。
+# 母體＝tong.limitUp（網站 zt-extra：漲 ≥ 9.4%、成交 ≥ 0.5 億，成交額前 30）。營收與 EPS 來自 FinMind 公開資料（月營收自 2024-01 起算「收錄期間」）。
+def tick(p):
+    return 0.01 if p < 10 else 0.05 if p < 50 else 0.1 if p < 100 else 0.5 if p < 500 else 1 if p < 1000 else 5
+
+def limit_price(prev):
+    x = prev * 1.1
+    t = tick(x)
+    return round(int(x / t + 1e-9) * t, 2)
+
+main = {"rule": "必要：收盤漲停＋站上三線；加分：營收連三月創高、營收月增、20 日新高、累計 EPS>0", "date": None, "rows": [], "full": []}
+try:
+    zin = json.load(open("feed/zt_input.json"))
+except Exception:
+    zin = {}
+tong = zin.get("tong") or {}
+main["date"] = tong.get("date")
+zst = zin.get("stocks") or {}
+
+def fm(dataset, code, start):
+    j = jget(f"https://api.finmindtrade.com/api/v4/data?dataset={dataset}&data_id={code}&start_date={start}", tries=2)
+    return (j or {}).get("data") or []
+
+for r in tong.get("limitUp") or []:
+    code = str(r.get("c"))
+    row = {"code": code, "name": r.get("n"), "close": r.get("close"), "chg": r.get("chg"), "amt": r.get("amt")}
+    s = zst.get(code) or stocks.get(code)
+    rows = None
+    if s and s.get("rows"):
+        rows = [x.split() for x in s["rows"]]
+    else:
+        yr = tw_rows(code)
+        if yr:
+            rows = [[x["d"][2:].replace("-", "/"), x["o"], x["h"], x["l"], x["c"], round(x["v"] / 1000)] for x in yr[::-1][:21]]
+    if not rows or len(rows) < 21:
+        row["error"] = "日線不足"
+        main["rows"].append(row)
+        continue
+    closes = [float(x[4]) for x in rows]
+    ma = {k: round(sum(closes[:n]) / n, 2) for k, n in (("ma5", 5), ("ma10", 10), ("ma20", 20))}
+    close, prev = closes[0], closes[1]
+    row.update({"date": rows[0][0], "close": close, "chg": round((close / prev - 1) * 100, 2), "ma": ma,
+                "limit": limit_price(prev)})
+    row["isLimit"] = close >= row["limit"] - 1e-9
+    row["above3"] = close > max(ma.values())
+    row["hi20"] = close >= max(closes[:20]) - 1e-9
+    # 月營收
+    rv = fm("TaiwanStockMonthRevenue", code, "2024-01-01")
+    seq = sorted(((int(x.get("revenue_year", 0)), int(x.get("revenue_month", 0)), float(x.get("revenue") or 0)) for x in rv if x.get("revenue")))
+    if len(seq) >= 4:
+        revs = [x[2] for x in seq]
+        row["revLatest"] = f"{seq[-1][0]}-{seq[-1][1]:02d}"
+        row["rev3High"] = all(revs[i] > max(revs[:i]) for i in (len(revs) - 3, len(revs) - 2, len(revs) - 1))
+        row["revMoM"] = revs[-1] > revs[-2]
+        row["revMoMPct"] = round((revs[-1] / revs[-2] - 1) * 100, 2) if revs[-2] else None
+    else:
+        row["rev3High"] = row["revMoM"] = None
+    # 累計 EPS（最新一年已公布各季加總）
+    fs = [x for x in fm("TaiwanStockFinancialStatements", code, f"{now.year - 1}-01-01") if x.get("type") == "EPS"]
+    if fs:
+        yr = max(x["date"][:4] for x in fs)
+        qs = sorted(x["date"] for x in fs if x["date"][:4] == yr)
+        row["eps"] = round(sum(float(x["value"]) for x in fs if x["date"][:4] == yr), 2)
+        row["epsNote"] = f"{yr} 年前 {len(qs)} 季累計"
+        row["epsPos"] = row["eps"] > 0
+    else:
+        row["eps"], row["epsPos"], row["epsNote"] = None, None, "無累計 EPS，無法判定"
+    row["need"] = bool(row["isLimit"] and row["above3"])
+    row["bonus"] = sum(1 for k in ("rev3High", "revMoM", "hi20", "epsPos") if row.get(k) is True)
+    row["full"] = row["need"] and row["bonus"] == 4
+    lv = (tong.get("levels") or {}).get(code) or {}
+    for k in ("s1", "s2", "r1", "r2"):
+        row[k] = (lv.get(k) or {}).get("v")
+    main["rows"].append(row)
+    time.sleep(0.5)
+main["rows"].sort(key=lambda x: (not x.get("full"), not x.get("need"), -(x.get("bonus") or 0), -(x.get("amt") or 0)))
+main["full"] = [x["code"] for x in main["rows"] if x.get("full")]
+
 out = {"generated": now.strftime("%Y-%m-%dT%H:%M"), "news": news, "inst": inst, "us": list(us2.values()), "cats": cats,
-       "stocks": stocks, "errors": errors}
+       "stocks": stocks, "main": main, "errors": errors}
 os.makedirs("feed", exist_ok=True)
 json.dump(out, open("feed/zt_extra.json", "w"), ensure_ascii=False, indent=1)
 cnt = {s: sum(1 for x in news if x["src"] == s) for s in ("鉅亨網", "MoneyDJ", "公開資訊觀測站")}
+print(f"main {main['date']} 全符合 {main['full']} / 母體 {len(main['rows'])}")
 print(f"news {cnt} | inst {inst['date']} rows {len(inst['rows'])}/{len(allrows)} | us2 ok {sum(1 for x in us2.values() if x.get('ok'))}/{len(us2)} | cats {len(cats)} | stocks {len(stocks)} | errors {len(errors)}")
 for e in errors[:15]:
     print("ERR", e)
