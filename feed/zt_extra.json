@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T21:01",
+ "generated": "2026-12-08T21:03",
  "news": [
   {
    "src": "鉅亨網",
@@ -375,6 +375,15 @@
   {
    "src": "鉅亨網",
    "cat": "wd_stock",
+   "title": "華潤置地擬籌233億港元加碼中國住宅與商場",
+   "time": "2026-12-08 21:00",
+   "url": "https://news.cnyes.com/news/id/6685134",
+   "desc": "",
+   "codes": []
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "wd_stock",
    "title": "「美國優先」燒到AI晶片？傳輝達賣家指定只出貨美國 海外買家被擠到後面",
    "time": "2026-12-08 20:41",
    "url": "https://news.cnyes.com/news/id/6685084",
@@ -634,15 +643,6 @@
    "title": "輝達高階GPU部分長約傳降價三至四成 算力價格統計差異大",
    "time": "2026-12-08 13:00",
    "url": "https://news.cnyes.com/news/id/6684142",
-   "desc": "",
-   "codes": []
-  },
-  {
-   "src": "鉅亨網",
-   "cat": "wd_stock",
-   "title": "日本30年期公債買氣回升殖利率降至3.91%",
-   "time": "2026-12-08 13:00",
-   "url": "https://news.cnyes.com/news/id/6684141",
    "desc": "",
    "codes": []
   },
@@ -1172,7 +1172,7 @@
    "src": "公開資訊觀測站",
    "mkt": "上市",
    "title": "榮成（1909）公告本公司115年11月份及1-11月累計合併自結損益",
-   "time": "1151207 83010",
+   "time": "2026-12-07 08:30",
    "url": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
    "desc": "1.事實發生日:115/12/07\n2.公司名稱:榮成紙業股份有限公司\n3.與公司關係(請輸入本公司或子公司):本公司\n4.相互持股比例:不適用\n5.傳播媒體名稱:不適用\n6.報導內容:不適用\n7.發生緣由:公告本公司115年11月份及1-11月累計合併自結損益\n單位:新台幣/仟元; EPS:新台幣/元 (自結)         11月        1月-11月\n--------------------------------------------------------------------\n合併營業損益：                               -63,294        216,185\n合併稅前損益：                                28,278        665,027\n合併稅前淨利歸屬於母公司業主：          ",
    "codes": [
@@ -1183,7 +1183,7 @@
    "src": "公開資訊觀測站",
    "mkt": "上市",
    "title": "黑松（1234）公告本公司將於12月15日召開法人說明會",
-   "time": "1151207 93238",
+   "time": "2026-12-07 09:32",
    "url": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
    "desc": "符合條款第四條第XX款：12\r\n事實發生日：115/12/15\r\n1.召開法人說明會之日期：115/12/15\r\n2.召開法人說明會之時間：14 時 30 分 \r\n3.召開法人說明會之地點：臺灣證券交易所1樓資訊展示中心(臺北市信義區信義路五段7號1樓)\r\n4.法人說明會擇要訊息：公司簡介及營運報告\r\n5.其他應敘明事項：14:00報到，14:30會議開始\r\n完整財務業務資訊請至公開資訊觀測站之法人說明會一覽表或法說會項目下查閱。",
    "codes": [
@@ -3813,486 +3813,486 @@
     "code": "2926",
     "name": "誠品生活",
     "mkt": "上櫃",
-    "foreign": null,
-    "trust": null,
-    "dealer": null,
+    "foreign": -1,
+    "trust": 0,
+    "dealer": 0,
     "total": -1
    },
    "3081": {
     "code": "3081",
     "name": "聯亞",
     "mkt": "上櫃",
-    "foreign": null,
-    "trust": null,
-    "dealer": null,
+    "foreign": 246,
+    "trust": -2,
+    "dealer": 4,
     "total": 248
    },
    "3105": {
     "code": "3105",
     "name": "穩懋",
     "mkt": "上櫃",
-    "foreign": null,
-    "trust": null,
-    "dealer": null,
+    "foreign": -2217,
+    "trust": 468,
+    "dealer": -60,
     "total": -1808
    },
    "3131": {
     "code": "3131",
     "name": "弘塑",
     "mkt": "上櫃",
-    "foreign": null,
-    "trust": null,
-    "dealer": null,
+    "foreign": 10,
+    "trust": -32,
+    "dealer": 0,
     "total": -22
    },
    "3163": {
     "code": "3163",
     "name": "波若威",
     "mkt": "上櫃",
-    "foreign": null,
-    "trust": null,
-    "dealer": null,
+    "foreign": 547,
+    "trust": 0,
+    "dealer": 30,
     "total": 577
    },
    "3219": {
     "code": "3219",
     "name": "倚強科",
     "mkt": "上櫃",
-    "foreign": null,
-    "trust": null,
-    "dealer": null,
+    "foreign": -87,
+    "trust": 0,
+    "dealer": -1,
     "total": -88
    },
    "3221": {
     "code": "3221",
     "name": "台嘉碩",
     "mkt": "上櫃",
-    "foreign": null,
-    "trust": null,
-    "dealer": null,
+    "foreign": -137,
+    "trust": 0,
+    "dealer": 0,
     "total": -137
    },
    "3236": {
     "code": "3236",
     "name": "千如",
     "mkt": "上櫃",
-    "foreign": null,
-    "trust": null,
-    "dealer": null,
+    "foreign": 47,
+    "trust": 0,
+    "dealer": 3,
     "total": 50
    },
    "3260": {
     "code": "3260",
     "name": "威剛",
     "mkt": "上櫃",
-    "foreign": null,
-    "trust": null,
-    "dealer": null,
+    "foreign": 496,
+    "trust": 33,
+    "dealer": -5,
     "total": 523
    },
    "3285": {
     "code": "3285",
     "name": "微端",
     "mkt": "上櫃",
-    "foreign": null,
-    "trust": null,
-    "dealer": null,
+    "foreign": -48,
+    "trust": 0,
+    "dealer": 5,
     "total": -43
    },
    "3324": {
     "code": "3324",
     "name": "雙鴻",
     "mkt": "上櫃",
-    "foreign": null,
-    "trust": null,
-    "dealer": null,
+    "foreign": 382,
+    "trust": -527,
+    "dealer": 6,
     "total": -138
    },
    "3363": {
     "code": "3363",
     "name": "上詮",
     "mkt": "上櫃",
-    "foreign": null,
-    "trust": null,
-    "dealer": null,
+    "foreign": 503,
+    "trust": 0,
+    "dealer": -149,
     "total": 354
    },
    "3491": {
     "code": "3491",
     "name": "昇達科",
     "mkt": "上櫃",
-    "foreign": null,
-    "trust": null,
-    "dealer": null,
+    "foreign": 66,
+    "trust": 132,
+    "dealer": 9,
     "total": 207
    },
    "3529": {
     "code": "3529",
     "name": "力旺",
     "mkt": "上櫃",
-    "foreign": null,
-    "trust": null,
-    "dealer": null,
+    "foreign": 628,
+    "trust": 782,
+    "dealer": 48,
     "total": 1457
    },
    "3680": {
     "code": "3680",
     "name": "家登",
     "mkt": "上櫃",
-    "foreign": null,
-    "trust": null,
-    "dealer": null,
+    "foreign": 57,
+    "trust": 0,
+    "dealer": 4,
     "total": 61
    },
    "3693": {
     "code": "3693",
     "name": "營邦",
     "mkt": "上櫃",
-    "foreign": null,
-    "trust": null,
-    "dealer": null,
+    "foreign": -172,
+    "trust": 0,
+    "dealer": -5,
     "total": -176
    },
    "4174": {
     "code": "4174",
     "name": "浩鼎",
     "mkt": "上櫃",
-    "foreign": null,
-    "trust": null,
-    "dealer": null,
+    "foreign": -109,
+    "trust": 0,
+    "dealer": 0,
     "total": -109
    },
    "4542": {
     "code": "4542",
     "name": "科嶠",
     "mkt": "上櫃",
-    "foreign": null,
-    "trust": null,
-    "dealer": null,
+    "foreign": 2,
+    "trust": 0,
+    "dealer": 0,
     "total": 2
    },
    "4743": {
     "code": "4743",
     "name": "合一",
     "mkt": "上櫃",
-    "foreign": null,
-    "trust": null,
-    "dealer": null,
+    "foreign": 788,
+    "trust": 0,
+    "dealer": 3,
     "total": 790
    },
    "4749": {
     "code": "4749",
     "name": "新應材",
     "mkt": "上櫃",
-    "foreign": null,
-    "trust": null,
-    "dealer": null,
+    "foreign": 51,
+    "trust": 19,
+    "dealer": 8,
     "total": 78
    },
    "4903": {
     "code": "4903",
     "name": "聯光通",
     "mkt": "上櫃",
-    "foreign": null,
-    "trust": null,
-    "dealer": null,
+    "foreign": 634,
+    "trust": 0,
+    "dealer": 0,
     "total": 634
    },
    "4979": {
     "code": "4979",
     "name": "華星光",
     "mkt": "上櫃",
-    "foreign": null,
-    "trust": null,
-    "dealer": null,
+    "foreign": -357,
+    "trust": 105,
+    "dealer": -1,
     "total": -253
    },
    "5011": {
     "code": "5011",
     "name": "久陽",
     "mkt": "上櫃",
-    "foreign": null,
-    "trust": null,
-    "dealer": null,
+    "foreign": 54,
+    "trust": 0,
+    "dealer": 0,
     "total": 54
    },
    "5347": {
     "code": "5347",
     "name": "世界",
     "mkt": "上櫃",
-    "foreign": null,
-    "trust": null,
-    "dealer": null,
+    "foreign": 766,
+    "trust": -162,
+    "dealer": 39,
     "total": 643
    },
    "5351": {
     "code": "5351",
     "name": "鈺創",
     "mkt": "上櫃",
-    "foreign": null,
-    "trust": null,
-    "dealer": null,
+    "foreign": -1079,
+    "trust": 0,
+    "dealer": -3,
     "total": -1083
    },
    "5483": {
     "code": "5483",
     "name": "中美晶",
     "mkt": "上櫃",
-    "foreign": null,
-    "trust": null,
-    "dealer": null,
+    "foreign": 60,
+    "trust": 119,
+    "dealer": 55,
     "total": 234
    },
    "6023": {
     "code": "6023",
     "name": "元大期",
     "mkt": "上櫃",
-    "foreign": null,
-    "trust": null,
-    "dealer": null,
+    "foreign": 0,
+    "trust": 0,
+    "dealer": 0,
     "total": 0
    },
    "6140": {
     "code": "6140",
     "name": "訊達",
     "mkt": "上櫃",
-    "foreign": null,
-    "trust": null,
-    "dealer": null,
+    "foreign": -411,
+    "trust": 0,
+    "dealer": 0,
     "total": -411
    },
    "6173": {
     "code": "6173",
     "name": "信昌電",
     "mkt": "上櫃",
-    "foreign": null,
-    "trust": null,
-    "dealer": null,
+    "foreign": 171,
+    "trust": 4,
+    "dealer": -14,
     "total": 161
    },
    "6187": {
     "code": "6187",
     "name": "萬潤",
     "mkt": "上櫃",
-    "foreign": null,
-    "trust": null,
-    "dealer": null,
+    "foreign": -26,
+    "trust": 59,
+    "dealer": -36,
     "total": -3
    },
    "6188": {
     "code": "6188",
     "name": "廣明",
     "mkt": "上櫃",
-    "foreign": null,
-    "trust": null,
-    "dealer": null,
+    "foreign": 37,
+    "trust": -1,
+    "dealer": 6,
     "total": 42
    },
    "6245": {
     "code": "6245",
     "name": "立端",
     "mkt": "上櫃",
-    "foreign": null,
-    "trust": null,
-    "dealer": null,
+    "foreign": 2626,
+    "trust": 178,
+    "dealer": -38,
     "total": 2767
    },
    "6263": {
     "code": "6263",
     "name": "普萊德",
     "mkt": "上櫃",
-    "foreign": null,
-    "trust": null,
-    "dealer": null,
+    "foreign": 114,
+    "trust": 0,
+    "dealer": 0,
     "total": 114
    },
    "6274": {
     "code": "6274",
     "name": "台燿",
     "mkt": "上櫃",
-    "foreign": null,
-    "trust": null,
-    "dealer": null,
+    "foreign": 569,
+    "trust": -483,
+    "dealer": -217,
     "total": -131
    },
    "6275": {
     "code": "6275",
     "name": "元山",
     "mkt": "上櫃",
-    "foreign": null,
-    "trust": null,
-    "dealer": null,
+    "foreign": 11,
+    "trust": 0,
+    "dealer": 0,
     "total": 11
    },
    "6417": {
     "code": "6417",
     "name": "韋僑",
     "mkt": "上櫃",
-    "foreign": null,
-    "trust": null,
-    "dealer": null,
+    "foreign": 13,
+    "trust": 0,
+    "dealer": -1,
     "total": 12
    },
    "6486": {
     "code": "6486",
     "name": "互動",
     "mkt": "上櫃",
-    "foreign": null,
-    "trust": null,
-    "dealer": null,
+    "foreign": 19,
+    "trust": 0,
+    "dealer": 0,
     "total": 19
    },
    "6488": {
     "code": "6488",
     "name": "環球晶",
     "mkt": "上櫃",
-    "foreign": null,
-    "trust": null,
-    "dealer": null,
+    "foreign": -300,
+    "trust": -13,
+    "dealer": 27,
     "total": -287
    },
    "6588": {
     "code": "6588",
     "name": "東典光電",
     "mkt": "上櫃",
-    "foreign": null,
-    "trust": null,
-    "dealer": null,
+    "foreign": 64,
+    "trust": 0,
+    "dealer": 1,
     "total": 64
    },
    "6590": {
     "code": "6590",
     "name": "普鴻",
     "mkt": "上櫃",
-    "foreign": null,
-    "trust": null,
-    "dealer": null,
+    "foreign": 9,
+    "trust": 0,
+    "dealer": 0,
     "total": 9
    },
    "6667": {
     "code": "6667",
     "name": "信紘科",
     "mkt": "上櫃",
-    "foreign": null,
-    "trust": null,
-    "dealer": null,
+    "foreign": -21,
+    "trust": 0,
+    "dealer": 0,
     "total": -21
    },
    "6690": {
     "code": "6690",
     "name": "安碁資訊",
     "mkt": "上櫃",
-    "foreign": null,
-    "trust": null,
-    "dealer": null,
+    "foreign": 311,
+    "trust": 0,
+    "dealer": 0,
     "total": 311
    },
    "6728": {
     "code": "6728",
     "name": "上洋",
     "mkt": "上櫃",
-    "foreign": null,
-    "trust": null,
-    "dealer": null,
+    "foreign": -18,
+    "trust": 0,
+    "dealer": -5,
     "total": -23
    },
    "6752": {
     "code": "6752",
     "name": "叡揚",
     "mkt": "上櫃",
-    "foreign": null,
-    "trust": null,
-    "dealer": null,
+    "foreign": -12,
+    "trust": 0,
+    "dealer": 0,
     "total": -12
    },
    "6922": {
     "code": "6922",
     "name": "宸曜",
     "mkt": "上櫃",
-    "foreign": null,
-    "trust": null,
-    "dealer": null,
+    "foreign": 29,
+    "trust": 0,
+    "dealer": 50,
     "total": 80
    },
    "7828": {
     "code": "7828",
     "name": "創新服務",
     "mkt": "上櫃",
-    "foreign": null,
-    "trust": null,
-    "dealer": null,
+    "foreign": -60,
+    "trust": 0,
+    "dealer": 1,
     "total": -58
    },
    "8050": {
     "code": "8050",
     "name": "廣積",
     "mkt": "上櫃",
-    "foreign": null,
-    "trust": null,
-    "dealer": null,
+    "foreign": 820,
+    "trust": 0,
+    "dealer": 44,
     "total": 864
    },
    "8069": {
     "code": "8069",
     "name": "元太",
     "mkt": "上櫃",
-    "foreign": null,
-    "trust": null,
-    "dealer": null,
+    "foreign": 2563,
+    "trust": -3,
+    "dealer": 247,
     "total": 2807
    },
    "8234": {
     "code": "8234",
     "name": "新漢",
     "mkt": "上櫃",
-    "foreign": null,
-    "trust": null,
-    "dealer": null,
+    "foreign": -403,
+    "trust": 0,
+    "dealer": 11,
     "total": -392
    },
    "8289": {
     "code": "8289",
     "name": "泰藝",
     "mkt": "上櫃",
-    "foreign": null,
-    "trust": null,
-    "dealer": null,
+    "foreign": 60,
+    "trust": 0,
+    "dealer": 13,
     "total": 73
    },
    "8299": {
     "code": "8299",
     "name": "群聯",
     "mkt": "上櫃",
-    "foreign": null,
-    "trust": null,
-    "dealer": null,
+    "foreign": -621,
+    "trust": -1,
+    "dealer": -204,
     "total": -826
    },
    "8358": {
     "code": "8358",
     "name": "金居",
     "mkt": "上櫃",
-    "foreign": null,
-    "trust": null,
-    "dealer": null,
+    "foreign": 683,
+    "trust": 702,
+    "dealer": -100,
     "total": 1285
    },
    "8421": {
     "code": "8421",
     "name": "旭源",
     "mkt": "上櫃",
-    "foreign": null,
-    "trust": null,
-    "dealer": null,
+    "foreign": -7,
+    "trust": 0,
+    "dealer": -5,
     "total": -12
    },
    "8923": {
     "code": "8923",
     "name": "時報",
     "mkt": "上櫃",
-    "foreign": null,
-    "trust": null,
-    "dealer": null,
+    "foreign": -1,
+    "trust": 0,
+    "dealer": 0,
     "total": -1
    }
   },
@@ -4305,6 +4305,15 @@
     "trust": 19131,
     "dealer": 369,
     "total": 441
+   },
+   {
+    "code": "1815",
+    "name": "富喬",
+    "mkt": "上櫃",
+    "foreign": -5384,
+    "trust": 2213,
+    "dealer": 104,
+    "total": -3067
    },
    {
     "code": "2610",
@@ -4379,6 +4388,15 @@
     "total": -919
    },
    {
+    "code": "3529",
+    "name": "力旺",
+    "mkt": "上櫃",
+    "foreign": 628,
+    "trust": 782,
+    "dealer": 48,
+    "total": 1457
+   },
+   {
     "code": "6285",
     "name": "啟碁",
     "mkt": "上市",
@@ -4386,6 +4404,15 @@
     "trust": 733,
     "dealer": 306,
     "total": -773
+   },
+   {
+    "code": "8358",
+    "name": "金居",
+    "mkt": "上櫃",
+    "foreign": 683,
+    "trust": 702,
+    "dealer": -100,
+    "total": 1285
    },
    {
     "code": "2395",
@@ -4449,33 +4476,6 @@
     "trust": 537,
     "dealer": 53,
     "total": 1586
-   },
-   {
-    "code": "2347",
-    "name": "聯強",
-    "mkt": "上市",
-    "foreign": -1577,
-    "trust": 534,
-    "dealer": 76,
-    "total": -967
-   },
-   {
-    "code": "2891",
-    "name": "中信金",
-    "mkt": "上市",
-    "foreign": 6866,
-    "trust": 500,
-    "dealer": 964,
-    "total": 8330
-   },
-   {
-    "code": "2049",
-    "name": "上銀",
-    "mkt": "上市",
-    "foreign": -557,
-    "trust": 500,
-    "dealer": 96,
-    "total": 39
    }
   ],
   "topForeignBuy": [
@@ -4579,6 +4579,33 @@
     "total": 2284
    },
    {
+    "code": "6147",
+    "name": "頎邦",
+    "mkt": "上櫃",
+    "foreign": 2752,
+    "trust": -1153,
+    "dealer": 144,
+    "total": 1743
+   },
+   {
+    "code": "6245",
+    "name": "立端",
+    "mkt": "上櫃",
+    "foreign": 2626,
+    "trust": 178,
+    "dealer": -38,
+    "total": 2767
+   },
+   {
+    "code": "8069",
+    "name": "元太",
+    "mkt": "上櫃",
+    "foreign": 2563,
+    "trust": -3,
+    "dealer": 247,
+    "total": 2807
+   },
+   {
     "code": "2317",
     "name": "鴻海",
     "mkt": "上市",
@@ -4615,6 +4642,15 @@
     "total": 1861
    },
    {
+    "code": "6199",
+    "name": "天品",
+    "mkt": "上櫃",
+    "foreign": 2337,
+    "trust": 0,
+    "dealer": 36,
+    "total": 2373
+   },
+   {
     "code": "2609",
     "name": "陽明",
     "mkt": "上市",
@@ -4622,42 +4658,6 @@
     "trust": -20,
     "dealer": 5,
     "total": 2313
-   },
-   {
-    "code": "1301",
-    "name": "台塑",
-    "mkt": "上市",
-    "foreign": 2234,
-    "trust": 14,
-    "dealer": -212,
-    "total": 2036
-   },
-   {
-    "code": "1216",
-    "name": "統一",
-    "mkt": "上市",
-    "foreign": 2012,
-    "trust": 24,
-    "dealer": 81,
-    "total": 2117
-   },
-   {
-    "code": "2254",
-    "name": "巨鎧精密-創",
-    "mkt": "上市",
-    "foreign": 1929,
-    "trust": 0,
-    "dealer": 0,
-    "total": 1929
-   },
-   {
-    "code": "6239",
-    "name": "力成",
-    "mkt": "上市",
-    "foreign": 1803,
-    "trust": -546,
-    "dealer": 120,
-    "total": 1377
    }
   ],
   "topTrustSell": [
@@ -4743,13 +4743,13 @@
     "total": -107
    },
    {
-    "code": "2312",
-    "name": "金寶",
-    "mkt": "上市",
-    "foreign": -112,
-    "trust": -1057,
-    "dealer": -56,
-    "total": -1226
+    "code": "6147",
+    "name": "頎邦",
+    "mkt": "上櫃",
+    "foreign": 2752,
+    "trust": -1153,
+    "dealer": 144,
+    "total": 1743
    }
   ],
   "topForeignSell": [
@@ -4808,6 +4808,15 @@
     "total": -8501
    },
    {
+    "code": "1815",
+    "name": "富喬",
+    "mkt": "上櫃",
+    "foreign": -5384,
+    "trust": 2213,
+    "dealer": 104,
+    "total": -3067
+   },
+   {
     "code": "2890",
     "name": "永豐金",
     "mkt": "上市",
@@ -4833,15 +4842,6 @@
     "trust": 0,
     "dealer": -9,
     "total": -4973
-   },
-   {
-    "code": "2344",
-    "name": "華邦電",
-    "mkt": "上市",
-    "foreign": -4946,
-    "trust": -126,
-    "dealer": -2215,
-    "total": -7287
    }
   ],
   "tpexFields": [
@@ -4879,9 +4879,9 @@
    "reg": "美",
    "ok": true,
    "date": "2026-12-08",
-   "last": 82.39,
-   "chg": 0.98,
-   "chg5": -4.65,
+   "last": 82.34,
+   "chg": 0.92,
+   "chg5": -4.71,
    "stateTxt": "收盤"
   },
   {
@@ -4890,9 +4890,9 @@
    "reg": "歐",
    "ok": true,
    "date": "2026-12-08",
-   "last": 90.73,
-   "chg": 0.93,
-   "chg5": -4.28,
+   "last": 90.69,
+   "chg": 0.89,
+   "chg5": -4.33,
    "stateTxt": "收盤"
   },
   {
@@ -5149,7 +5149,7 @@
     "XOM",
     "CVX"
    ],
-   "avg": 0.42,
+   "avg": 0.4,
    "usUp": 2,
    "usN": 4,
    "tw": [
