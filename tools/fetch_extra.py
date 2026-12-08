@@ -111,6 +111,7 @@ def mops(url, mkt):
         subj = next((k[x] for x in k if re.search(r"主旨|Subject", x)), "")
         d = next((k[x] for x in k if re.search(r"發言日期|SpokesmanDate|Date", x)), "")
         t = next((k[x] for x in k if re.search(r"發言時間|Time", x)), "")
+        t = t.zfill(6) if re.fullmatch(r"\d{5,6}", t) else t
         expl = next((k[x] for x in k if re.search(r"說明|Explanation|Description", x)), "")[:400]
         news.append({"src": "公開資訊觀測站", "mkt": mkt, "title": f"{name}（{code}）{subj}", "time": (f"{int(d[:-4]) + 1911}-{d[-4:-2]}-{d[-2:]} {t[:2]}:{t[2:4]}" if re.fullmatch(r"\d{7}", d) and re.fullmatch(r"\d{6}", t) else f"{d} {t}".strip()),
                      "url": "https://mops.twse.com.tw/mops/#/web/t05sr01_1", "desc": expl, "codes": [code]})
@@ -285,10 +286,10 @@ for back in range(0, 8):
         code = str(r[0]).strip()
         if not re.fullmatch(r"\d{4}", code):
             continue
-        if F2:
+        if F2 and any("外資" in f for f in F2):
             fo = pick(F2, r, [r"外資及陸資", r"不含", r"買賣超"]); tr = pick(F2, r, [r"投信", r"買賣超"])
             de = pick(F2, r, [r"^自營商", r"買賣超"]); to = pick(F2, r, [r"三大法人", r"買賣超"])
-        else:  # 舊版欄位位置：外資(不含自營)買賣超=4、投信買賣超=13、自營商買賣超=22、合計=23
+        else:  # 欄位名稱只有「買進股數／賣出股數／買賣超股數」時依位置：：外資(不含自營)買賣超=4、投信買賣超=13、自營商買賣超=22、合計=23
             fo, tr, de, to = (num(r[i]) if len(r) > i else None for i in (4, 13, 22, 23))
         allrows.append({"code": code, "name": str(r[1]).strip(), "mkt": "上櫃", "foreign": fo, "trust": tr, "dealer": de, "total": to})
     if not rows2:
