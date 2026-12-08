@@ -107,7 +107,14 @@ except Exception:
 
 # 5b. 二筒選股（2026-11-26 使用者指定）：前一日漲停股、相對大盤強勢股、超跌權值股且股價淨值比低，加上每檔支撐壓力
 tong = None
-raw = get(f"{SITE}/zt-extra?codes={','.join(sorted(cand))}&nocache={nc()}", tries=2)
+# 使用者二筒名單（feed/manual_list.json）只加進這一次 zt-extra 請求，取得支撐壓力；不逐檔抓日線（日線由 fetch_extra.py 從 Yahoo 抓），不增加網站請求次數
+lv_codes = set(cand)
+try:
+    for lst in (json.load(open("feed/manual_list.json")).get("lists") or {}).values():
+        lv_codes.update(str(x["code"]) for x in lst if re.fullmatch(r"\d{4}", str(x.get("code", ""))))
+except Exception:
+    pass
+raw = get(f"{SITE}/zt-extra?codes={','.join(sorted(lv_codes))}&nocache={nc()}", tries=2)
 if raw:
     try:
         tong = json.loads(raw)
