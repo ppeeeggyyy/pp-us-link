@@ -1,6 +1,55 @@
 {
- "generated": "2026-12-11T19:37",
+ "generated": "2026-12-11T20:26",
  "news": [
+  {
+   "src": "鉅亨網",
+   "cat": "tw_stock",
+   "title": "〈鑫科法說〉FOPLP載板明年放量、產能倍增 新合金材料切入國際大廠",
+   "time": "2026-12-11 20:23",
+   "url": "https://news.cnyes.com/news/id/6691089",
+   "desc": "",
+   "codes": [
+    "3663"
+   ]
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "tw_stock",
+   "title": "智慧創新算力中心預計2029年啟用 國科會：為台灣下階段AI發展奠定基礎",
+   "time": "2026-12-11 20:18",
+   "url": "https://news.cnyes.com/news/id/6690982",
+   "desc": "沙崙「智慧創新算力中心」今動土，國科會主委吳誠文指2029年啟用\n中心位於沙崙AI產業專區，將與2025年12月啟用的南科「國網雲端算力中心」串聯\n國科會稱將擴充自主運算能量，支援科研、產業開發與主權AI生態系",
+   "codes": [
+    "3231"
+   ]
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "tw_stock",
+   "title": "公股龍頭報喜！兆豐金前11月大賺355億EPS 2.4元改寫同期新高 非銀行獲利暴增逾4成",
+   "time": "2026-12-11 20:13",
+   "url": "https://news.cnyes.com/news/id/6691043",
+   "desc": "兆豐金前11月稅後純益355.26億年增10.79%EPS 2.4元皆創同期高。\n兆豐銀前11月稅後純益289.40億年增9.24%；息收收益年增17%，手收淨收益年增21%。\n非銀行前11月獲利75.38億元年增40.63%，占比升至20.66%；兆豐證券年增62.36%，票券、產險也雙位數成長。",
+   "codes": [
+    "2886"
+   ]
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "tw_stock",
+   "title": "碳交所ETS試行平台啟動 2027將規劃台積電等19家企業試行拍賣",
+   "time": "2026-12-11 19:56",
+   "url": "https://news.cnyes.com/news/id/6690983",
+   "desc": "碳交所、證交所啟動TW ETS試行平台，台灣碳定價邁入多元碳定價時代\n2027年起由19家企業綠色成長聯盟優先參與試行拍賣，含台積電、聯電、日月光等\n環境部指將從碳定價走向碳市場、碳金融，盼提升減碳誘因與國際競爭力",
+   "codes": [
+    "1101",
+    "2002",
+    "2303",
+    "2330",
+    "2357",
+    "3711"
+   ]
+  },
   {
    "src": "鉅亨網",
    "cat": "tw_stock",
@@ -342,53 +391,221 @@
   },
   {
    "src": "鉅亨網",
-   "cat": "tw_stock",
-   "title": "仁寶量子運算技術取得新進展 邁向真實量子電腦驗證",
-   "time": "2026-12-11 13:04",
-   "url": "https://news.cnyes.com/news/id/6684549",
+   "cat": "wd_stock",
+   "title": "鉅亨速報 - Factset 最新調查：哈莫尼黃金(HMY-US)EPS預估下修至2.62元，預估目標價為21.05元",
+   "time": "2026-12-11 20:15",
+   "url": "https://news.cnyes.com/news/id/6691117",
    "desc": "",
-   "codes": [
-    "2324",
-    "2356",
-    "2382",
-    "3231",
-    "4938"
-   ]
+   "codes": []
   },
   {
    "src": "鉅亨網",
-   "cat": "tw_stock",
-   "title": "大東電鎖定美國半導體及AIDC市場 拚明年海外營收比重達10%",
-   "time": "2026-12-11 12:49",
-   "url": "https://news.cnyes.com/news/id/6684548",
-   "desc": "亞利桑那州倉庫完工，Q4進貨，備戰明年美國半導體供應鏈與AIDC出貨\n4項產品已通過UL、CE認證，另6項年底完成，海外營收目標明年升至10%\n台電強韌電網標案累計16案、158.5億元，在手訂單百億以上；看好明年營收優於今年",
-   "codes": [
-    "1441",
-    "1623"
-   ]
-  },
-  {
-   "src": "鉅亨網",
-   "cat": "tw_stock",
-   "title": "〈房產〉房市爆冷 房仲全聯會急喊話台灣央行修訂標準並再放寬換屋管制",
-   "time": "2026-12-11 12:48",
-   "url": "https://news.cnyes.com/news/id/6690435",
-   "desc": "房仲全聯會籲央行放寬換屋切結期至3年，並檢討調升高價住宅門檻。\n吳本源指18月內售舊屋過嚴，未售出恐遭銀行收回成數並加收罰息。\n2026年前10月全台建物買賣移轉21.6萬棟，全年估26萬棟創近10年新低。",
-   "codes": [
-    "3038"
-   ]
-  },
-  {
-   "src": "鉅亨網",
-   "cat": "tw_stock",
-   "title": "〈焦點股〉凱撒衛11月營收達年月雙增 股價連2日逆勢上揚",
-   "time": "2026-12-11 12:20",
-   "url": "https://news.cnyes.com/news/id/6690397",
+   "cat": "wd_stock",
+   "title": "鉅亨速報 - Factset 最新調查：Full Truck Alliance Co Ltd - ADR(YMM-US)EPS預估上修至0.74元，預估目標價為12.50元",
+   "time": "2026-12-11 20:15",
+   "url": "https://news.cnyes.com/news/id/6691116",
    "desc": "",
+   "codes": []
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "wd_stock",
+   "title": "鉅亨速報 - Factset 最新調查：Stellantis N.V(STLA-US)EPS預估下修至0.45元，預估目標價為5.35元",
+   "time": "2026-12-11 20:15",
+   "url": "https://news.cnyes.com/news/id/6691115",
+   "desc": "",
+   "codes": []
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "wd_stock",
+   "title": "鉅亨速報 - Factset 最新調查：UDR不動產信託(UDR-US)EPS預估下修至1.48元，預估目標價為40.00元",
+   "time": "2026-12-11 20:15",
+   "url": "https://news.cnyes.com/news/id/6691114",
+   "desc": "",
+   "codes": []
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "wd_stock",
+   "title": "鉅亨速報 - Factset 最新調查：Hudbay Minerals Inc.(HBM-US)EPS預估下修至1.4元，預估目標價為31.00元",
+   "time": "2026-12-11 20:15",
+   "url": "https://news.cnyes.com/news/id/6691113",
+   "desc": "",
+   "codes": []
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "wd_stock",
+   "title": "鉅亨速報 - Factset 最新調查：JBS N.V. Class A(JBS-US)EPS預估下修至0.66元，預估目標價為18.00元",
+   "time": "2026-12-11 20:15",
+   "url": "https://news.cnyes.com/news/id/6691112",
+   "desc": "",
+   "codes": []
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "wd_stock",
+   "title": "鉅亨速報 - Factset 最新調查：泰森食品(TSN-US)EPS預估下修至3.51元，預估目標價為70.00元",
+   "time": "2026-12-11 20:15",
+   "url": "https://news.cnyes.com/news/id/6691111",
+   "desc": "",
+   "codes": []
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "wd_stock",
+   "title": "鉅亨速報 - Factset 最新調查：美洲電信(AMX-US)EPS預估下修至1.6元，預估目標價為27.29元",
+   "time": "2026-12-11 20:15",
+   "url": "https://news.cnyes.com/news/id/6691109",
+   "desc": "",
+   "codes": []
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "wd_stock",
+   "title": "鉅亨速報 - Factset 最新調查：普洛斯PLD-US的目標價調升至155元，幅度約3.33%",
+   "time": "2026-12-11 20:15",
+   "url": "https://news.cnyes.com/news/id/6691108",
+   "desc": "",
+   "codes": []
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "wd_stock",
+   "title": "鉅亨速報 - Factset 最新調查：美洲電信AMX-US的目標價調升至27.29元，幅度約4.13%",
+   "time": "2026-12-11 20:15",
+   "url": "https://news.cnyes.com/news/id/6691107",
+   "desc": "",
+   "codes": []
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "wd_stock",
+   "title": "鉅亨速報 - Factset 最新調查：Summit Therapeutics IncSMMT-US的目標價調升至35元，幅度約6.06%",
+   "time": "2026-12-11 20:15",
+   "url": "https://news.cnyes.com/news/id/6691106",
+   "desc": "",
+   "codes": []
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "wd_stock",
+   "title": "鉅亨速報 - Factset 最新調查：雅保ALB-US的目標價調降至122元，幅度約4.31%",
+   "time": "2026-12-11 20:15",
+   "url": "https://news.cnyes.com/news/id/6691105",
+   "desc": "",
+   "codes": []
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "wd_stock",
+   "title": "鉅亨速報 - Factset 最新調查：Eldorado Gold Corp.(EGO-US)EPS預估下修至2.55元，預估目標價為42.45元",
+   "time": "2026-12-11 20:15",
+   "url": "https://news.cnyes.com/news/id/6691104",
+   "desc": "",
+   "codes": []
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "wd_stock",
+   "title": "鉅亨速報 - Factset 最新調查：Paycom軟體PAYC-US的目標價調升至285元，幅度約3.64%",
+   "time": "2026-12-11 20:15",
+   "url": "https://news.cnyes.com/news/id/6691103",
+   "desc": "",
+   "codes": []
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "wd_stock",
+   "title": "鉅亨速報 - Factset 最新調查：金田(GFI-US)EPS預估下修至4.16元，預估目標價為43.17元",
+   "time": "2026-12-11 20:15",
+   "url": "https://news.cnyes.com/news/id/6691102",
+   "desc": "",
+   "codes": []
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "wd_stock",
+   "title": "鉅亨速報 - Factset 最新調查：康寧GLW-US的目標價調降至170元，幅度約4.23%",
+   "time": "2026-12-11 20:15",
+   "url": "https://news.cnyes.com/news/id/6691101",
+   "desc": "",
+   "codes": []
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "wd_stock",
+   "title": "鉅亨速報 - Factset 最新調查：波士頓地產(BXP-US)EPS預估上修至2.32元，預估目標價為70.00元",
+   "time": "2026-12-11 20:15",
+   "url": "https://news.cnyes.com/news/id/6691100",
+   "desc": "",
+   "codes": []
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "wd_stock",
+   "title": "鉅亨速報 - Factset 最新調查：Eldorado Gold Corp.EGO-US的目標價調降至42.45元，幅度約3.53%",
+   "time": "2026-12-11 20:15",
+   "url": "https://news.cnyes.com/news/id/6691099",
+   "desc": "",
+   "codes": []
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "wd_stock",
+   "title": "鉅亨速報 - Factset 最新調查：數位世代GEN-US的目標價調升至34.5元，幅度約4.55%",
+   "time": "2026-12-11 20:15",
+   "url": "https://news.cnyes.com/news/id/6691098",
+   "desc": "",
+   "codes": []
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "wd_stock",
+   "title": "鉅亨速報 - Factset 最新調查：微策略MSTR-US的目標價調降至209元，幅度約3.69%",
+   "time": "2026-12-11 20:15",
+   "url": "https://news.cnyes.com/news/id/6691097",
+   "desc": "",
+   "codes": []
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "wd_stock",
+   "title": "鉅亨速報 - Factset 最新調查：Unity Software Inc(U-US)EPS預估上修至-0.19元，預估目標價為62.63元",
+   "time": "2026-12-11 20:15",
+   "url": "https://news.cnyes.com/news/id/6691096",
+   "desc": "",
+   "codes": []
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "wd_stock",
+   "title": "鉅亨速報 - Factset 最新調查：Smurfit Westrock PLCSW-US的目標價調降至53元，幅度約3.64%",
+   "time": "2026-12-11 20:15",
+   "url": "https://news.cnyes.com/news/id/6691095",
+   "desc": "",
+   "codes": []
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "wd_stock",
+   "title": "蘋果攜手LG進軍智慧家庭市場 推出全新軟硬體追趕亞馬遜、Google",
+   "time": "2026-12-11 20:00",
+   "url": "https://news.cnyes.com/news/id/6690972",
+   "desc": "蘋果在美國開賣 7 款智慧家庭裝置，含 LG 合作視訊門鈴、警報攝影機、溫控器\nApple Home Collection 含室內外攝影機、智慧門鎖、感測器\nParks 指蘋果主控平台僅 10%，低於亞馬遜34%、Google13%；但80%用戶考慮換平台，市場2032年估達4,502億美元",
    "codes": [
-    "1817",
-    "6281"
+    "2455"
    ]
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "wd_stock",
+   "title": "聖誕老人今年恐缺席 巴克萊警告股市下行風險 國防與防禦類股成為亮點",
+   "time": "2026-12-11 19:31",
+   "url": "https://news.cnyes.com/news/id/6690977",
+   "desc": "巴克萊警告，Fed鷹派立場下，今年市場期待的「聖誕行情」恐落空，股市仍有下行風險。\n點陣圖顯示2027年可能再升息50個基點；巴克萊指市場已接近「鷹派頂峰」，預計2027年首季再升息兩次後按兵不動。\n國防與防禦性類股因安全升級需求與SAFE融資受看好。",
+   "codes": []
   },
   {
    "src": "鉅亨網",
@@ -446,227 +663,116 @@
   },
   {
    "src": "鉅亨網",
-   "cat": "wd_stock",
-   "title": "AI若崩盤 美元恐比網路泡沫時期跌得更慘！德銀揭3大原因",
-   "time": "2026-12-11 16:20",
-   "url": "https://news.cnyes.com/news/id/6690175",
-   "desc": "德銀警告，若AI熱潮退燒，美元跌幅恐較2000年代網路泡沫破裂時更大、速度更快。\n海外資金湧入美股與AI股帶動美元需求；但資金來源更不穩定，股市若轉弱恐更快波及美元。\nFed鷹派與高油價仍支撐美元，但利差優勢縮小，若油價下跌將加重美元下行壓力。",
-   "codes": []
+   "cat": "headline",
+   "title": "〈鑫科法說〉FOPLP載板明年放量、產能倍增 新合金材料切入國際大廠",
+   "time": "2026-12-11 20:23",
+   "url": "https://news.cnyes.com/news/id/6691089",
+   "desc": "",
+   "codes": [
+    "3663"
+   ]
   },
   {
    "src": "鉅亨網",
-   "cat": "wd_stock",
-   "title": "42歲祖克柏喜再當爸 喜迎第四胎",
-   "time": "2026-12-11 16:10",
-   "url": "https://news.cnyes.com/news/id/6690467",
+   "cat": "headline",
+   "title": "智慧創新算力中心預計2029年啟用 國科會：為台灣下階段AI發展奠定基礎",
+   "time": "2026-12-11 20:18",
+   "url": "https://news.cnyes.com/news/id/6690982",
+   "desc": "沙崙「智慧創新算力中心」今動土，國科會主委吳誠文指2029年啟用\n中心位於沙崙AI產業專區，將與2025年12月啟用的南科「國網雲端算力中心」串聯\n國科會稱將擴充自主運算能量，支援科研、產業開發與主權AI生態系",
+   "codes": [
+    "3231"
+   ]
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "headline",
+   "title": "公股龍頭報喜！兆豐金前11月大賺355億EPS 2.4元改寫同期新高 非銀行獲利暴增逾4成",
+   "time": "2026-12-11 20:13",
+   "url": "https://news.cnyes.com/news/id/6691043",
+   "desc": "兆豐金前11月稅後純益355.26億年增10.79%EPS 2.4元皆創同期高。\n兆豐銀前11月稅後純益289.40億年增9.24%；息收收益年增17%，手收淨收益年增21%。\n非銀行前11月獲利75.38億元年增40.63%，占比升至20.66%；兆豐證券年增62.36%，票券、產險也雙位數成長。",
+   "codes": [
+    "2886"
+   ]
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "headline",
+   "title": "",
+   "time": "2026-12-11 20:11",
+   "url": "https://news.cnyes.com/news/id/6691015",
    "desc": "",
    "codes": []
   },
   {
    "src": "鉅亨網",
-   "cat": "wd_stock",
-   "title": "德州砸近5億美元掃進334根金條 財政主計長直言不信任美元",
-   "time": "2026-12-11 16:10",
-   "url": "https://news.cnyes.com/news/id/6690361",
-   "desc": "德州動用近5億美元公共資金買入334根金條，首次以州政府名義持有實體黃金。\n資金來自275億美元「雨天基金」，此次金額不到2%，將存放在Leander金庫。\n哈芬斯稱不信任美元、盼抗貨幣貶值；Fed升息下金價恐寫逾十年最差年度表現。",
-   "codes": []
-  },
-  {
-   "src": "鉅亨網",
-   "cat": "wd_stock",
-   "title": "小摩：AI估值回調無需擔憂 電力比資料中心更具投資商機",
-   "time": "2026-12-11 16:00",
-   "url": "https://news.cnyes.com/news/id/6690717",
-   "desc": "摩根大通稱資料中心估值風險升溫，投資電力供應端更具穩健商機\nLaskowitz指AI外，商業與工業電氣化、能源安全也推升電力需求\n估至2040年全球基礎設施需投資100兆美元，私募基建資產已增至1.6兆美元",
-   "codes": []
-  },
-  {
-   "src": "鉅亨網",
-   "cat": "wd_stock",
-   "title": "微軟針對IIS嚴重漏洞緊急發布修補程式 證實已遭駭客零日攻擊",
-   "time": "2026-12-11 15:36",
-   "url": "https://news.cnyes.com/news/id/6690459",
-   "desc": "微軟為 Windows Server 的 IIS 緊急發布安全更新，修復已被現世利用的嚴重漏洞 CVE-2026-105519。\n該漏洞 CVSS 8.1，攻擊者無須帳密與互動即可繞過限制，恐致資料外洩、服務中斷或遠端執行程式碼。\nCISA 已列入 KEV，要求美國聯邦機構 12/13 前修補。",
+   "cat": "headline",
+   "title": "蘋果攜手LG進軍智慧家庭市場 推出全新軟硬體追趕亞馬遜、Google",
+   "time": "2026-12-11 20:00",
+   "url": "https://news.cnyes.com/news/id/6690972",
+   "desc": "蘋果在美國開賣 7 款智慧家庭裝置，含 LG 合作視訊門鈴、警報攝影機、溫控器\nApple Home Collection 含室內外攝影機、智慧門鎖、感測器\nParks 指蘋果主控平台僅 10%，低於亞馬遜34%、Google13%；但80%用戶考慮換平台，市場2032年估達4,502億美元",
    "codes": [
-    "6486"
+    "2455"
    ]
   },
   {
    "src": "鉅亨網",
-   "cat": "wd_stock",
-   "title": "中國宣布了！習近平將赴美出席G20峰會",
-   "time": "2026-12-11 15:34",
-   "url": "https://news.cnyes.com/news/id/6690674",
-   "desc": "",
-   "codes": []
-  },
-  {
-   "src": "鉅亨網",
-   "cat": "wd_stock",
-   "title": "《紐時》佛里曼：以色列「邪惡政府」下台了",
-   "time": "2026-12-11 14:54",
-   "url": "https://news.cnyes.com/news/id/6690466",
-   "desc": "艾森科特成功組閣，終結納坦雅胡長期執政；阿拉伯政黨雖未入閣，仍提供關鍵支持票\n佛里曼指納坦雅胡為鞏固權力，曾靠卡達資金轉交哈瑪斯、削弱最高法院，並疏遠美國民主黨與約旦、埃及\n以色列內部對新政府前景分歧；樂觀派認為在阿拉伯政黨支持下，溫和政府仍為改革帶來一線希望",
-   "codes": []
-  },
-  {
-   "src": "鉅亨網",
-   "cat": "wd_stock",
-   "title": "好市多財報報喜、關稅退款回饋降價！囤貨潮帶動計劃外消費 連1,300美元按摩椅都賣得更好",
-   "time": "2026-12-11 14:50",
-   "url": "https://news.cnyes.com/news/id/6689872",
-   "desc": "好市多Q1營收757.7億美元、EPS 5.66美元優於預期，關稅退款約4.89億美元挹注EPS 0.26美元\n全球會員續約率回升至90%，付費會員8,460萬；財務長稱將以退款降價帕瑪森起司絲、橄欖油等\n系統故障引發囤貨帶動11月銷售年增近12%，執行長估2028會計年度末賣場增至1,000家",
-   "codes": []
-  },
-  {
-   "src": "鉅亨網",
-   "cat": "wd_stock",
-   "title": "以色列政壇變天！埃森科特宣誓就任 戰爭機器暫歇？牛彈琴：談會略多於打 中東和平仍遠",
-   "time": "2026-12-11 14:48",
-   "url": "https://news.cnyes.com/news/id/6690277",
-   "desc": "以色列國會以58票贊成通過對埃森科特新政府信任投票，66歲的他宣誓就任第15任總理，尼坦雅胡結束近20年執政\n埃森科特聯合多個反對黨及阿拉伯政黨組成少數派政府，內部分歧明顯，巴勒斯坦等議題使執政基礎脆弱\n新政府主張徵兵、成立10月7日調查委員會、修補與美歐及阿拉伯關係；川普已與埃森科特通話並邀訪白宮",
+   "cat": "headline",
+   "title": "碳交所ETS試行平台啟動 2027將規劃台積電等19家企業試行拍賣",
+   "time": "2026-12-11 19:56",
+   "url": "https://news.cnyes.com/news/id/6690983",
+   "desc": "碳交所、證交所啟動TW ETS試行平台，台灣碳定價邁入多元碳定價時代\n2027年起由19家企業綠色成長聯盟優先參與試行拍賣，含台積電、聯電、日月光等\n環境部指將從碳定價走向碳市場、碳金融，盼提升減碳誘因與國際競爭力",
    "codes": [
-    "1414",
-    "4129"
-   ]
-  },
-  {
-   "src": "鉅亨網",
-   "cat": "wd_stock",
-   "title": "美警告中國軍力擴張構成「演變中的挑戰」！台灣、南海成美軍戰略焦點",
-   "time": "2026-12-11 14:11",
-   "url": "https://news.cnyes.com/news/id/6690436",
-   "desc": "美國印太司令部警告，中國加速發展先進武器系統，對美國國安及區域穩定構成不斷演變的挑戰。\n中國珠海航展展示殲-20、殲-35、無人機、人形機器人及AI軍事系統，並稱CS-200、CS-500年產能最高可達10萬架。\n美方將以日常戰備與拒止性嚇阻維持區域平衡；分析指中國跨領域整合能力升高台灣與南海風險。",
-   "codes": []
-  },
-  {
-   "src": "鉅亨網",
-   "cat": "wd_stock",
-   "title": "全球股市為何殺成一片？三大利空齊發 馬斯克直言「危機已經來了」",
-   "time": "2026-12-11 13:30",
-   "url": "https://news.cnyes.com/news/id/6690364",
-   "desc": "AI融資疑慮升溫，Nscale暫緩西維吉尼亞州資料中心，並傳出凍結招聘、延後付款。\n聯準會周三升息1碼至4%至4.25%，點陣圖暗示明年可能再升息2碼。\n美國11月核心CPI年增2.9%創2025年9月以來新高，市場憂通膨降溫緩慢。",
-   "codes": []
-  },
-  {
-   "src": "鉅亨網",
-   "cat": "wd_stock",
-   "title": "輝達利空出盡了嗎？10-Q揭監管、治理與成長風險 華爾街看法分歧",
-   "time": "2026-12-11 13:10",
-   "url": "https://news.cnyes.com/news/id/6689857",
-   "desc": "輝達10-Q確認ICFR重大缺失無須重編財報，但揭露出口管制、公司治理與新雲端客戶風險。\n美國司法部、SEC、商務部調查潛在違規；台灣一名客戶出貨合規審查，罰款恐重大。\n分析師稱新雲端業者貢獻60%營收增量，建設延誤或影響成長，股價承壓。",
-   "codes": []
-  },
-  {
-   "src": "鉅亨網",
-   "cat": "wd_stock",
-   "title": "《TIME》年度風雲人物阿莫代伊示警：絕不能讓AI自主研發AI 安全必須優先於速度",
-   "time": "2026-12-11 12:50",
-   "url": "https://news.cnyes.com/news/id/6690282",
-   "desc": "TIME年度風雲人物由Anthropic執行長Dario Amodei獲選，聚焦AI帶來的機會與風險\nAmodei強調AI發展須以安全優先，Anthropic延後下一代模型預訓練至2027年1月\nAnthropic限制Mythos公開、調派逾100人投入安全防護，並防AI自主研發下一代AI",
-   "codes": []
-  },
-  {
-   "src": "鉅亨網",
-   "cat": "wd_stock",
-   "title": "雷軍罕見缺席！小米18標準版正式發表 最強AI眼鏡Pro同步登場　盧偉冰：壓力最大一年",
-   "time": "2026-12-11 12:00",
-   "url": "https://news.cnyes.com/news/id/6689986",
-   "desc": "小米周四發表小米18標準版，搭載第六代驍龍8至尊版2奈米處理器、徠卡雙2億像素影像系統，起售價5499元\n國補後小米18標準版4999元起，盧偉冰稱手機產業壓力創新高，記憶體漲近4倍\n小米AI眼鏡Pro售價2799元，支援4K、眼動追蹤與虹膜支付；小米續推AIoT新品完善「人車家全生態」",
-   "codes": []
-  },
-  {
-   "src": "鉅亨網",
-   "cat": "wd_stock",
-   "title": "Fed鷹派升息壓平殖利率曲線 銀行股提前拉響衰退警報",
-   "time": "2026-12-11 11:50",
-   "url": "https://news.cnyes.com/news/id/6689856",
-   "desc": "Fed升息後美債長短期利差縮至約13個基點，為2024年12月來最小，若再反映2027年升息預期，曲線恐重回倒掛\n分析師Kramer指曲線趨平可能壓抑銀行放款、拖慢信用擴張，並使股市估值承壓，市場憂心升至衰退風險\nXLF與KRE等銀行ETF走弱、黃金也承壓；他認為曲線是否跌破零是後續關鍵",
-   "codes": []
-  },
-  {
-   "src": "鉅亨網",
-   "cat": "wd_stock",
-   "title": "美股「這次跌得不一樣」 華爾街怕聯準會親手終結4年牛市",
-   "time": "2026-12-11 11:34",
-   "url": "https://news.cnyes.com/news/id/6690177",
-   "desc": "美股周四全面重挫，道瓊暴跌逾1,500點，標普500跌2.9%、那指跌3%，防禦型類股也失守。\n美國CPI年增3.7%，升息押注升溫；利率期貨顯示明年1月升息機率約75%，點陣圖顯示明年恐再升兩次。\nNscale與Rowan資料中心工程暫停，市場憂AI融資與合約履行；那指較10月高點跌逾15%。",
-   "codes": []
-  },
-  {
-   "src": "鉅亨網",
-   "cat": "wd_stock",
-   "title": "Meta Muse台紐韓港同步免費上線！全球用戶破千萬 能訂餐廳、買機票甚至殺價",
-   "time": "2026-12-11 11:29",
-   "url": "https://news.cnyes.com/news/id/6690334",
-   "desc": "Meta AI 代理 Muse 10日登台，台灣、紐西蘭、韓國及香港同步上線，18歲以上可免費註冊。\nMuse 上線3個月全球用戶破1,000萬，最常用於購物，Meta盼藉此推進AI代理商業化。\nMuse並整合Facebook、Messenger等平台，可查帳單、追退款，需先取得授權。",
-   "codes": [
+    "1101",
+    "2002",
+    "2303",
+    "2330",
     "2357",
-    "2618"
+    "3711"
    ]
   },
   {
    "src": "鉅亨網",
-   "cat": "wd_stock",
-   "title": "記憶體市場供需格局生變！TrendForce：NAND Flash現貨價格單週暴跌20.46%",
-   "time": "2026-12-11 11:01",
-   "url": "https://news.cnyes.com/news/id/6690270",
-   "desc": "512Gb TLC NAND Flash均價跌至10.069美元，單週跌20.46%，三週累跌約32%。\n消費性電子需求疲軟、庫存高企與拋售降價，拖累NAND現貨與DRAM報價同步走弱。\nTrendForce指11月NAND合約價首度全線下跌，預估2027年首季合約價續跌。",
+   "cat": "headline",
+   "title": "〈麗臺法說〉前11月營收、獲利雙破歷年新高 明年衝刺自有AI方案與海外SI布局",
+   "time": "2026-12-11 19:32",
+   "url": "https://news.cnyes.com/news/id/6690985",
+   "desc": "麗臺截至11月營收與獲利雙創歷史新高，前三季EPS 6.8元，11/18完成逾8億元私募現增\n增資後第三季末每股淨值升至25.18元，年底可望站上30元，且目前維持零負債\n明年轉型整體解決方案供應商，鎖定韓國與東南亞SI夥伴，自有產品毛利率目標15%至25%",
+   "codes": [
+    "1303",
+    "2465"
+   ]
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "headline",
+   "title": "聖誕老人今年恐缺席 巴克萊警告股市下行風險 國防與防禦類股成為亮點",
+   "time": "2026-12-11 19:31",
+   "url": "https://news.cnyes.com/news/id/6690977",
+   "desc": "巴克萊警告，Fed鷹派立場下，今年市場期待的「聖誕行情」恐落空，股市仍有下行風險。\n點陣圖顯示2027年可能再升息50個基點；巴克萊指市場已接近「鷹派頂峰」，預計2027年首季再升息兩次後按兵不動。\n國防與防禦性類股因安全升級需求與SAFE融資受看好。",
    "codes": []
   },
   {
    "src": "鉅亨網",
-   "cat": "wd_stock",
-   "title": "馬斯克示警AI債務危機「已到來」！新雲業者難籌資料中心建設資金",
-   "time": "2026-12-11 11:00",
-   "url": "https://news.cnyes.com/news/id/6690108",
-   "desc": "馬斯克稱AI資料中心融資難度升高，缺乏投資級評等或主要收入來源的新型雲端業者更艱困。\n他指Meta舉債都困難，並直言AI基礎建設債務危機「已經來了」，先前也警告業者恐難營運。\nSpaceX與輝達合作開發軌道AI平台；SpaceX另宣布在4州超級電腦園區投資1,640億美元。",
-   "codes": []
+   "cat": "headline",
+   "title": "〈麗臺法說〉美BIS新令卡關出口 麗臺：聚焦企業端受影響極小、遭市場錯殺",
+   "time": "2026-12-11 19:31",
+   "url": "https://news.cnyes.com/news/id/6690960",
+   "desc": "梁傳杰稱BIS 11月19日新出口管制也約束代理商，台灣自此出貨須重拿新證明，否則海關不放行。\n麗臺主力在企業端與工作站，銷台灣輝達營收僅約1%；高階AI伺服器禁運傳聞對公司幾乎無影響。\nNeocloud多層轉包出貨恐卡關1至2個月，影響可由AI廠季報庫存與12月營收觀察。",
+   "codes": [
+    "2465"
+   ]
   },
   {
    "src": "鉅亨網",
-   "cat": "wd_stock",
-   "title": "AI融資警報撞上鷹派Fed！美股三大指數重挫逾3% 資料中心投資模式遭質疑",
-   "time": "2026-12-11 11:00",
-   "url": "https://news.cnyes.com/news/id/6689901",
-   "desc": "",
-   "codes": []
-  },
-  {
-   "src": "鉅亨網",
-   "cat": "wd_stock",
-   "title": "川普挺黃仁勳設底線！盼他儘快重返輝達：他是晶片製造天才",
-   "time": "2026-12-11 10:30",
-   "url": "https://news.cnyes.com/news/id/6690094",
-   "desc": "川普稱支持黃仁勳「總有底線」，但希望他儘快回到輝達，專注晶片業務。\n黃仁勳將出席眾院情報委員會閉門聽證會，約10天內已第3次接受國會質詢。\n輝達擬調整海外AI算力系統交付方式，保留系統所有權並加強地點與最終使用者掌握。",
-   "codes": []
-  },
-  {
-   "src": "鉅亨網",
-   "cat": "wd_stock",
-   "title": "以色列變天！艾森科特接任列總理 喊話年輕男女從軍、徹查哈瑪斯事件",
-   "time": "2026-12-11 10:20",
-   "url": "https://news.cnyes.com/news/id/6690176",
-   "desc": "以色列第38屆政府宣誓就職，正直黨主席艾森科特出任第15任總理，組閣案以58票贊成、50票反對通過。\n艾森科特承諾擴大國防軍徵兵、推動服役法與成立國家調查委員會，徹查2023年10月7日事件責任。\n他並稱將修復以色列國際形象，強化美以同盟，並打擊阿拉伯裔社群犯罪與歧視言論。",
-   "codes": []
-  },
-  {
-   "src": "鉅亨網",
-   "cat": "wd_stock",
-   "title": "AI基建燒錢潮遇逆風！馬斯克：連Meta都不好借錢 中小玩家希望渺茫",
-   "time": "2026-12-11 10:00",
-   "url": "https://news.cnyes.com/news/id/6690093",
-   "desc": "馬斯克警告：若Meta這類現金流巨頭舉債都遇阻，無投資級、無主業收入的AI公司幾乎沒希望融資。\nNscale暫停西維吉尼亞州資料中心建設，稱融資完成後擬於2027年第一季復工，並放棄收購Anyscale。\nMeta長債自2022年99.23億美元升至809.22億美元，標普11月將其展望下調至負面。",
-   "codes": []
-  },
-  {
-   "src": "鉅亨網",
-   "cat": "wd_stock",
-   "title": "雙主軸出爐！中國中央經濟工作會議定調2027：擴內需+穩就業優先　房地產轉型新模式登場",
-   "time": "2026-12-11 09:40",
-   "url": "https://news.cnyes.com/news/id/6689984",
-   "desc": "中央經濟工作會議周四落幕，部署2027年經濟工作，強調擴大內需、就業優先與積極財政、適度寬鬆貨幣政策\n會議要求促消費擴容提質、投資止跌回穩並加強AI衝擊就業監測；財政、貨幣工具將導向科技創新、六張網及中小微企業\n房市定位轉為經濟轉型任務，推動新模式與都更；另將提高退休金、補助困難群眾、強化醫療衛生",
-   "codes": []
+   "cat": "headline",
+   "title": "智慧算力中心動土 賴清德：10年內帶動千億美元公司投資、建置2GW算力設備",
+   "time": "2026-12-11 18:59",
+   "url": "https://news.cnyes.com/news/id/6690995",
+   "desc": "賴清德出席台南沙崙智慧創新算力中心動土，推動「AI新十大建設」帶動大南方新矽谷\n將推「台灣智慧國家行動方案」，10年公私協力投資1,000億美元，建置至少2GW先進算力\n方案含主權AI、強化關鍵技術與產業轉型，助中小微企業及醫療、交通、公共服務智慧化",
+   "codes": [
+    "1473",
+    "5906"
+   ]
   },
   {
    "src": "鉅亨網",
@@ -750,7 +856,7 @@
   {
    "src": "鉅亨網",
    "cat": "headline",
-   "title": "〈星展銀新總座上任〉台灣金融併購潮再起？星展總座笑回「看緣分」 親揭併購3條件",
+   "title": "〈星展銀新總座上任〉繼花旗之後金融併購潮再起？星展總座笑回「看緣分」 親揭娶親3條件",
    "time": "2026-12-11 18:33",
    "url": "https://news.cnyes.com/news/id/6672932",
    "desc": "星展銀台灣總經理黃思翰稱，未來在台併購「看緣分」，若符合策略與業務版圖會評估。\n星展集團陳淑珊揭併購三鐵律：策略方向、文化融合、價格合理。\n併購花旗消金後，星展台灣前三季總收入297億元、稅後盈餘近103億元，創新高。",
@@ -821,7 +927,7 @@
   {
    "src": "鉅亨網",
    "cat": "headline",
-   "title": "〈台幣〉股匯雙殺！外資提款逾501億落跑 央行手阻貶力守33.1元防線收33.096元",
+   "title": "〈台幣〉股匯雙殺！外資提款逾501億落跑 央行阻貶力守33.1元防線收33.096元",
    "time": "2026-12-11 17:14",
    "url": "https://news.cnyes.com/news/id/6673179",
    "desc": "美股重挫、外資提款衝擊，股匯市雙殺，台幣收33.096元、貶8.8分，台股重挫2065.73點。\n新台幣早盤最低觸及33.115元，午後外資持續匯出，一度重貶1.22角，央行調節後收斂跌幅。\n台股終場收36814.39點，成交值5761.73億；三大法人賣超707.89億，外資賣超501.88億。",
@@ -913,113 +1019,10 @@
    ]
   },
   {
-   "src": "鉅亨網",
-   "cat": "headline",
-   "title": "2026高股息ETF績效與配息雙榜揭曉！5檔跑贏大盤，這檔ETF全年殖利率衝破17%",
-   "time": "2026-12-11 16:37",
-   "url": "https://news.cnyes.com/news/id/6690790",
-   "desc": "00939今年以來報酬率56.88%居高股息ETF冠軍，00878、00918、00929也都跑贏0050。\n2026/12/10統計顯示，00918全年累計配息5.18元、殖利率17.57%，同時拿下配息王與績效雙強。",
-   "codes": [
-    "1806"
-   ]
-  },
-  {
-   "src": "鉅亨網",
-   "cat": "headline",
-   "title": "紅海復航近7成 陽明：明年歐美線長約價仍有望高於今年",
-   "time": "2026-12-11 16:35",
-   "url": "https://news.cnyes.com/news/id/6690791",
-   "desc": "陽明稱歐線現貨價12月偏高，2027年長約價有望高於今年；美國線3至4月談約，也看升。\n第一季農曆年前出貨潮升溫，1月運價可望走升，塞港問題估延續至2月。\n紅海復航與新船下水仍添供給壓力，通過紅海航班恢復至68%。",
-   "codes": [
-    "2609"
-   ]
-  },
-  {
-   "src": "鉅亨網",
-   "cat": "headline",
-   "title": "灰色地帶專口貿易，輝達若由賣轉租的影響分析",
-   "time": "2026-12-11 16:34",
-   "url": "https://news.cnyes.com/news/id/6690789",
-   "desc": "輝達為防堵先進AI晶片違規轉運至中國，宣布對海外雲端服務商改採「只租不賣」供應模式。\n新制率先用於 Vera Rubin 系統，輝達將保有整機所有權，並進行實體審查與管理。\n分析指租賃可降低Neocloud初期資金需求，但輝達短期營收與現金流恐承壓。",
-   "codes": []
-  },
-  {
-   "src": "鉅亨網",
-   "cat": "headline",
-   "title": "〈港股盤後〉恒指跌0.88% 科指逆勢升0.31% MINIMAX暴漲超22%",
-   "time": "2026-12-11 16:34",
-   "url": "https://news.cnyes.com/news/id/6690526",
-   "desc": "",
-   "codes": []
-  },
-  {
-   "src": "鉅亨網",
-   "cat": "headline",
-   "title": "〈陸股盤後〉滬指跌0.65%險守三千六大關 周線仍漲0.3% 周K三連紅",
-   "time": "2026-12-11 16:30",
-   "url": "https://news.cnyes.com/news/id/6690643",
-   "desc": "A股午後拉升後回落，三大指數終場收黑；上證守住3600點，周線漲約0.3%，連3周走漲\n盤面消費餐飲旅遊、電力與DeepSeek概念走強，貴金屬、華為算力、CPO與光刻機族群回落\n中金、中信建投與國盛稱中央經濟工作會議強化穩市、AI+、六張網與內需修復，關注兩會政策落地",
-   "codes": []
-  },
-  {
-   "src": "鉅亨網",
-   "cat": "headline",
-   "title": "升息還沒完?美股在跌甚麼？",
-   "time": "2026-12-11 16:27",
-   "url": "https://news.cnyes.com/news/id/6690769",
-   "desc": "聯準會升息一碼，點陣圖顯示明年可能再升兩碼；11月通膨降溫但核心物價仍慢慢放緩。\nAI新雲業者Nscale因融資尚未到位，預計暫停西維吉尼亞州大型資料中心工程。\n美股遭賣壓、債市長天期殖利率走低，市場開始擔心景氣放緩與企業投資延後。",
-   "codes": []
-  },
-  {
-   "src": "鉅亨網",
-   "cat": "headline",
-   "title": "AI若崩盤 美元恐比網路泡沫時期跌得更慘！德銀揭3大原因",
-   "time": "2026-12-11 16:20",
-   "url": "https://news.cnyes.com/news/id/6690175",
-   "desc": "德銀警告，若AI熱潮退燒，美元跌幅恐較2000年代網路泡沫破裂時更大、速度更快。\n海外資金湧入美股與AI股帶動美元需求；但資金來源更不穩定，股市若轉弱恐更快波及美元。\nFed鷹派與高油價仍支撐美元，但利差優勢縮小，若油價下跌將加重美元下行壓力。",
-   "codes": []
-  },
-  {
-   "src": "鉅亨網",
-   "cat": "headline",
-   "title": "達運光電看好非紅供應鏈帶旺台灣無人機產值 深化AIoT與軍民通用布局",
-   "time": "2026-12-11 16:17",
-   "url": "https://news.cnyes.com/news/id/6688140",
-   "desc": "達運光電受惠AIoT智慧安防與無人機應用雙引擎，對2026年第四季及未來營運審慎樂觀。\n11月合併營收1.57億元，月增41.03%、年增225.74%；前11月營收15.88億元，年增43.73%。\n攜手美商Markforged參加越南國防展，卡位東南亞軍民通用製造與國防後勤商機。",
-   "codes": [
-    "1303",
-    "6120",
-    "8045"
-   ]
-  },
-  {
-   "src": "鉅亨網",
-   "cat": "headline",
-   "title": "華碩攜手東海大學65台AI主機 打造全國首間RTX Spark地端AI教室",
-   "time": "2026-12-11 16:10",
-   "url": "https://news.cnyes.com/news/id/6690764",
-   "desc": "",
-   "codes": [
-    "2357",
-    "9937"
-   ]
-  },
-  {
-   "src": "鉅亨網",
-   "cat": "headline",
-   "title": "欣興護盤急  執行買回庫藏3天來已砸6.56億元買回1050張執行率35%",
-   "time": "2026-12-11 16:10",
-   "url": "https://news.cnyes.com/news/id/6690763",
-   "desc": "",
-   "codes": [
-    "3037"
-   ]
-  },
-  {
    "src": "MoneyDJ",
    "title": "《日股》AI賣壓拖累 日經重挫逾2000點",
    "time": "Fri, 11 Dec 2026 16:55:00 +0800",
-   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=f8c26af2-b58b-42f1-9bb0-7797a458c0e1&utm_source=9696665759185796675957966737&utm_medium=RSS",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=f8c26af2-b58b-42f1-9bb0-7797a458c0e1&utm_source=59165718569657966716575967&utm_medium=RSS",
    "desc": "內文連結",
    "codes": []
   },
@@ -1027,7 +1030,7 @@
    "src": "MoneyDJ",
    "title": "《台股盤後》重摔2065點、失守37K；本週下跌一成",
    "time": "Fri, 11 Dec 2026 16:06:00 +0800",
-   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=77c747eb-7658-44dc-8b22-7643cd57442b&utm_source=9696665759185796675957966737&utm_medium=RSS",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=77c747eb-7658-44dc-8b22-7643cd57442b&utm_source=59165718569657966716575967&utm_medium=RSS",
    "desc": "內文連結",
    "codes": []
   },
@@ -1035,7 +1038,7 @@
    "src": "MoneyDJ",
    "title": "12/11新台幣兌美元匯率以33.096元作收、貶值8.8分；本週貶0.35%",
    "time": "Fri, 11 Dec 2026 16:04:00 +0800",
-   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=b9a64ad0-7e63-43b4-b342-2682f6a8e6ce&utm_source=9696665759185796675957966737&utm_medium=RSS",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=b9a64ad0-7e63-43b4-b342-2682f6a8e6ce&utm_source=59165718569657966716575967&utm_medium=RSS",
    "desc": "內文連結",
    "codes": []
   },
@@ -1043,7 +1046,7 @@
    "src": "MoneyDJ",
    "title": "Anthropic上調自動化研究風險 阿莫戴質疑黃仁勳",
    "time": "Fri, 11 Dec 2026 14:13:00 +0800",
-   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=01872c34-e5ee-4837-9dc5-83551b1cb94b&utm_source=9696665759185796675957966737&utm_medium=RSS",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=01872c34-e5ee-4837-9dc5-83551b1cb94b&utm_source=59165718569657966716575967&utm_medium=RSS",
    "desc": "內文連結",
    "codes": []
   },
@@ -1051,7 +1054,7 @@
    "src": "MoneyDJ",
    "title": "韓12月前十日出口再刷新高 年增幅度放緩",
    "time": "Fri, 11 Dec 2026 13:46:00 +0800",
-   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=0c07ba77-c2ae-45af-8c25-3fd0d6966282&utm_source=9696665759185796675957966737&utm_medium=RSS",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=0c07ba77-c2ae-45af-8c25-3fd0d6966282&utm_source=59165718569657966716575967&utm_medium=RSS",
    "desc": "內文連結",
    "codes": []
   },
@@ -1059,7 +1062,7 @@
    "src": "MoneyDJ",
    "title": "供應吃緊 SSD價格連7季上漲、續創歷史新高",
    "time": "Fri, 11 Dec 2026 13:19:00 +0800",
-   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=790edab1-f00a-477a-b96a-51f29d1b75f4&utm_source=9696665759185796675957966737&utm_medium=RSS",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=790edab1-f00a-477a-b96a-51f29d1b75f4&utm_source=59165718569657966716575967&utm_medium=RSS",
    "desc": "內文連結",
    "codes": []
   },
@@ -1067,7 +1070,7 @@
    "src": "MoneyDJ",
    "title": "《DJ在線》5廠務工程廠營收創高，2027接單續看成長",
    "time": "Fri, 11 Dec 2026 13:13:00 +0800",
-   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=7a4495a8-9633-453e-be94-7feb7fa4162d&utm_source=9696665759185796675957966737&utm_medium=RSS",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=7a4495a8-9633-453e-be94-7feb7fa4162d&utm_source=59165718569657966716575967&utm_medium=RSS",
    "desc": "內文連結",
    "codes": []
   },
@@ -1075,7 +1078,7 @@
    "src": "MoneyDJ",
    "title": "美伊戰爭傷荷包 Fed續升息可能雪上加霜",
    "time": "Fri, 11 Dec 2026 12:15:00 +0800",
-   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=6c177150-4e91-479e-b435-88748fe36573&utm_source=9696665759185796675957966737&utm_medium=RSS",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=6c177150-4e91-479e-b435-88748fe36573&utm_source=59165718569657966716575967&utm_medium=RSS",
    "desc": "內文連結",
    "codes": []
   },
@@ -1083,7 +1086,7 @@
    "src": "MoneyDJ",
    "title": "新車買不起、老車修不起 美民眾陷兩難",
    "time": "Fri, 11 Dec 2026 12:13:00 +0800",
-   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=7c53aa13-8bc3-49f9-88d0-948712af2816&utm_source=9696665759185796675957966737&utm_medium=RSS",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=7c53aa13-8bc3-49f9-88d0-948712af2816&utm_source=59165718569657966716575967&utm_medium=RSS",
    "desc": "內文連結",
    "codes": []
   },
@@ -1091,7 +1094,7 @@
    "src": "MoneyDJ",
    "title": "Anthropic鉅額支出惹憂 CEO：沒新模型也能應付",
    "time": "Fri, 11 Dec 2026 12:04:00 +0800",
-   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=a603ae77-adc8-48c3-825e-01f8dee739ab&utm_source=9696665759185796675957966737&utm_medium=RSS",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=a603ae77-adc8-48c3-825e-01f8dee739ab&utm_source=59165718569657966716575967&utm_medium=RSS",
    "desc": "內文連結",
    "codes": []
   },
@@ -1099,7 +1102,7 @@
    "src": "MoneyDJ",
    "title": "新台幣兌美元匯價中午暫收33.092元，貶值8.4分",
    "time": "Fri, 11 Dec 2026 12:03:00 +0800",
-   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=6ae69f75-f5d3-41a7-be00-24de9d6ae107&utm_source=9696665759185796675957966737&utm_medium=RSS",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=6ae69f75-f5d3-41a7-be00-24de9d6ae107&utm_source=59165718569657966716575967&utm_medium=RSS",
    "desc": "內文連結",
    "codes": []
   },
@@ -1107,7 +1110,7 @@
    "src": "MoneyDJ",
    "title": "美氣象機構示警 超強聖嬰現象將延續至明年Q1",
    "time": "Fri, 11 Dec 2026 11:58:00 +0800",
-   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=b9cb20d2-c10d-4d0c-8a8b-26529f28b367&utm_source=9696665759185796675957966737&utm_medium=RSS",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=b9cb20d2-c10d-4d0c-8a8b-26529f28b367&utm_source=59165718569657966716575967&utm_medium=RSS",
    "desc": "內文連結",
    "codes": []
   },
@@ -1115,7 +1118,7 @@
    "src": "MoneyDJ",
    "title": "《DJ在線》成衣先回溫/製鞋看品牌，2027成長動能拆解",
    "time": "Fri, 11 Dec 2026 11:44:00 +0800",
-   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=df323709-1c4d-4693-ad8f-e8a6ae0976b1&utm_source=9696665759185796675957966737&utm_medium=RSS",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=df323709-1c4d-4693-ad8f-e8a6ae0976b1&utm_source=59165718569657966716575967&utm_medium=RSS",
    "desc": "內文連結",
    "codes": []
   },
@@ -1123,7 +1126,7 @@
    "src": "MoneyDJ",
    "title": "耶誕佳節難輕鬆 近四成美民眾憂能源帳單破表",
    "time": "Fri, 11 Dec 2026 11:40:00 +0800",
-   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=ff1070ae-27f0-4843-996c-391cfe6c5ff8&utm_source=9696665759185796675957966737&utm_medium=RSS",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=ff1070ae-27f0-4843-996c-391cfe6c5ff8&utm_source=59165718569657966716575967&utm_medium=RSS",
    "desc": "內文連結",
    "codes": []
   },
@@ -1131,7 +1134,7 @@
    "src": "MoneyDJ",
    "title": "川普轟Fed利率政策瘋狂 批華許沒勇氣帶頭降息",
    "time": "Fri, 11 Dec 2026 11:15:00 +0800",
-   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=7532569c-2791-4101-be7b-87def2381803&utm_source=9696665759185796675957966737&utm_medium=RSS",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=7532569c-2791-4101-be7b-87def2381803&utm_source=59165718569657966716575967&utm_medium=RSS",
    "desc": "內文連結",
    "codes": []
   },
@@ -1139,7 +1142,7 @@
    "src": "MoneyDJ",
    "title": "好市多財報穩 會員費收入、同店銷售皆成長",
    "time": "Fri, 11 Dec 2026 10:51:00 +0800",
-   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=0d4fdd66-eeff-486a-bb96-7a0356439437&utm_source=9696665759185796675957966737&utm_medium=RSS",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=0d4fdd66-eeff-486a-bb96-7a0356439437&utm_source=59165718569657966716575967&utm_medium=RSS",
    "desc": "內文連結",
    "codes": []
   },
@@ -1147,7 +1150,7 @@
    "src": "MoneyDJ",
    "title": "《日股早盤》AI/半導體慘 日經摔1925點；MLCC挫",
    "time": "Fri, 11 Dec 2026 10:42:00 +0800",
-   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=ae58037b-3aca-432b-849f-438262f98faf&utm_source=9696665759185796675957966737&utm_medium=RSS",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=ae58037b-3aca-432b-849f-438262f98faf&utm_source=59165718569657966716575967&utm_medium=RSS",
    "desc": "內文連結",
    "codes": []
   },
@@ -1155,7 +1158,7 @@
    "src": "MoneyDJ",
    "title": "亞馬遜向Relativity Space下訂至少28次火箭發射",
    "time": "Fri, 11 Dec 2026 10:37:00 +0800",
-   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=c548ef39-92b7-4686-9739-455b32e57369&utm_source=9696665759185796675957966737&utm_medium=RSS",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=c548ef39-92b7-4686-9739-455b32e57369&utm_source=59165718569657966716575967&utm_medium=RSS",
    "desc": "內文連結",
    "codes": []
   },
@@ -1163,7 +1166,7 @@
    "src": "MoneyDJ",
    "title": "Planet Labs財測遜、難撐高估值 盤後崩16%",
    "time": "Fri, 11 Dec 2026 10:12:00 +0800",
-   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=cf2233ce-3f2f-4d7a-9ba1-2bdd37e86ffb&utm_source=9696665759185796675957966737&utm_medium=RSS",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=cf2233ce-3f2f-4d7a-9ba1-2bdd37e86ffb&utm_source=59165718569657966716575967&utm_medium=RSS",
    "desc": "內文連結",
    "codes": []
   },
@@ -1171,7 +1174,7 @@
    "src": "MoneyDJ",
    "title": "藏壽司純益腰斬、財測遠遜預期 股價摔",
    "time": "Fri, 11 Dec 2026 10:04:00 +0800",
-   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=9aa38de3-ef54-4bed-b1c0-7e51382d03e4&utm_source=9696665759185796675957966737&utm_medium=RSS",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=9aa38de3-ef54-4bed-b1c0-7e51382d03e4&utm_source=59165718569657966716575967&utm_medium=RSS",
    "desc": "內文連結",
    "codes": []
   },
@@ -2653,15 +2656,6 @@
  "inst": {
   "date": "2026-12-11",
   "rows": {
-   "2355": {
-    "code": "2355",
-    "name": "敬鵬",
-    "mkt": "上市",
-    "foreign": 5284,
-    "trust": 0,
-    "dealer": -653,
-    "total": 4632
-   },
    "2344": {
     "code": "2344",
     "name": "華邦電",
@@ -2784,9 +2778,9 @@
     "name": "緯穎",
     "mkt": "上市",
     "foreign": 1071,
-    "trust": -104,
+    "trust": -103,
     "dealer": -115,
-    "total": 852
+    "total": 853
    },
    "6743": {
     "code": "6743",
@@ -2874,18 +2868,18 @@
     "name": "南電",
     "mkt": "上市",
     "foreign": 1123,
-    "trust": -447,
+    "trust": -443,
     "dealer": -227,
-    "total": 448
+    "total": 452
    },
    "3653": {
     "code": "3653",
     "name": "健策",
     "mkt": "上市",
     "foreign": 53,
-    "trust": 324,
+    "trust": 330,
     "dealer": -4,
-    "total": 373
+    "total": 379
    },
    "3051": {
     "code": "3051",
@@ -2905,14 +2899,23 @@
     "dealer": -11,
     "total": 312
    },
+   "2886": {
+    "code": "2886",
+    "name": "兆豐金",
+    "mkt": "上市",
+    "foreign": -4362,
+    "trust": 3282,
+    "dealer": 1392,
+    "total": 312
+   },
    "2345": {
     "code": "2345",
     "name": "智邦",
     "mkt": "上市",
     "foreign": 407,
-    "trust": -29,
+    "trust": -24,
     "dealer": -85,
-    "total": 293
+    "total": 298
    },
    "7765": {
     "code": "7765",
@@ -3004,6 +3007,15 @@
     "dealer": -14,
     "total": 178
    },
+   "6472": {
+    "code": "6472",
+    "name": "保瑞",
+    "mkt": "上市",
+    "foreign": 47,
+    "trust": 152,
+    "dealer": -24,
+    "total": 175
+   },
    "2254": {
     "code": "2254",
     "name": "巨鎧精密-創",
@@ -3018,9 +3030,9 @@
     "name": "華城",
     "mkt": "上市",
     "foreign": 214,
-    "trust": -61,
+    "trust": -58,
     "dealer": -18,
-    "total": 135
+    "total": 138
    },
    "4155": {
     "code": "4155",
@@ -3031,6 +3043,15 @@
     "dealer": -8,
     "total": 132
    },
+   "2395": {
+    "code": "2395",
+    "name": "研華",
+    "mkt": "上市",
+    "foreign": 24,
+    "trust": 150,
+    "dealer": -43,
+    "total": 131
+   },
    "6405": {
     "code": "6405",
     "name": "悅城",
@@ -3040,14 +3061,14 @@
     "dealer": -1,
     "total": 101
    },
-   "2395": {
-    "code": "2395",
-    "name": "研華",
+   "3661": {
+    "code": "3661",
+    "name": "世芯-KY",
     "mkt": "上市",
-    "foreign": 24,
-    "trust": 108,
-    "dealer": -43,
-    "total": 89
+    "foreign": 214,
+    "trust": 22,
+    "dealer": -142,
+    "total": 94
    },
    "2527": {
     "code": "2527",
@@ -3057,15 +3078,6 @@
     "trust": 0,
     "dealer": -41,
     "total": 85
-   },
-   "3661": {
-    "code": "3661",
-    "name": "世芯-KY",
-    "mkt": "上市",
-    "foreign": 214,
-    "trust": 12,
-    "dealer": -142,
-    "total": 84
    },
    "2031": {
     "code": "2031",
@@ -3112,15 +3124,6 @@
     "dealer": -47,
     "total": 36
    },
-   "1623": {
-    "code": "1623",
-    "name": "大東電",
-    "mkt": "上市",
-    "foreign": 35,
-    "trust": 0,
-    "dealer": 1,
-    "total": 35
-   },
    "6782": {
     "code": "6782",
     "name": "視陽",
@@ -3138,15 +3141,6 @@
     "trust": 0,
     "dealer": -2,
     "total": 24
-   },
-   "6472": {
-    "code": "6472",
-    "name": "保瑞",
-    "mkt": "上市",
-    "foreign": 47,
-    "trust": 0,
-    "dealer": -24,
-    "total": 23
    },
    "2357": {
     "code": "2357",
@@ -3274,15 +3268,6 @@
     "dealer": 1,
     "total": -4
    },
-   "1817": {
-    "code": "1817",
-    "name": "凱撒衛",
-    "mkt": "上市",
-    "foreign": 0,
-    "trust": 0,
-    "dealer": -4,
-    "total": -4
-   },
    "9919": {
     "code": "9919",
     "name": "康那香",
@@ -3301,15 +3286,6 @@
     "dealer": -6,
     "total": -5
    },
-   "4582": {
-    "code": "4582",
-    "name": "聚恆-創",
-    "mkt": "上市",
-    "foreign": 6,
-    "trust": 0,
-    "dealer": -11,
-    "total": -5
-   },
    "1315": {
     "code": "1315",
     "name": "達新",
@@ -3317,6 +3293,15 @@
     "foreign": 4,
     "trust": 0,
     "dealer": -9,
+    "total": -5
+   },
+   "4582": {
+    "code": "4582",
+    "name": "聚恆-創",
+    "mkt": "上市",
+    "foreign": 6,
+    "trust": 0,
+    "dealer": -11,
     "total": -5
    },
    "6201": {
@@ -3391,15 +3376,6 @@
     "dealer": -123,
     "total": -13
    },
-   "6281": {
-    "code": "6281",
-    "name": "全國電",
-    "mkt": "上市",
-    "foreign": -6,
-    "trust": 0,
-    "dealer": -8,
-    "total": -14
-   },
    "1325": {
     "code": "1325",
     "name": "恆大",
@@ -3417,15 +3393,6 @@
     "trust": 0,
     "dealer": -1,
     "total": -15
-   },
-   "3038": {
-    "code": "3038",
-    "name": "全台",
-    "mkt": "上市",
-    "foreign": -42,
-    "trust": 0,
-    "dealer": 26,
-    "total": -16
    },
    "6957": {
     "code": "6957",
@@ -3453,15 +3420,6 @@
     "trust": 0,
     "dealer": -7,
     "total": -18
-   },
-   "1414": {
-    "code": "1414",
-    "name": "東和",
-    "mkt": "上市",
-    "foreign": -17,
-    "trust": 0,
-    "dealer": -2,
-    "total": -19
    },
    "3025": {
     "code": "3025",
@@ -3534,6 +3492,15 @@
     "trust": -37,
     "dealer": -22,
     "total": -26
+   },
+   "2727": {
+    "code": "2727",
+    "name": "王品",
+    "mkt": "上市",
+    "foreign": -15,
+    "trust": 0,
+    "dealer": -11,
+    "total": -27
    },
    "6504": {
     "code": "6504",
@@ -3787,15 +3754,6 @@
     "dealer": -4,
     "total": -111
    },
-   "2886": {
-    "code": "2886",
-    "name": "兆豐金",
-    "mkt": "上市",
-    "foreign": -4362,
-    "trust": 2854,
-    "dealer": 1392,
-    "total": -116
-   },
    "1218": {
     "code": "1218",
     "name": "泰山",
@@ -3823,6 +3781,15 @@
     "dealer": 6,
     "total": -122
    },
+   "6446": {
+    "code": "6446",
+    "name": "藥華藥",
+    "mkt": "上市",
+    "foreign": -328,
+    "trust": 209,
+    "dealer": -3,
+    "total": -122
+   },
    "1513": {
     "code": "1513",
     "name": "中興電",
@@ -3840,15 +3807,6 @@
     "trust": 30,
     "dealer": -5,
     "total": -134
-   },
-   "3017": {
-    "code": "3017",
-    "name": "奇鋐",
-    "mkt": "上市",
-    "foreign": 119,
-    "trust": -212,
-    "dealer": -47,
-    "total": -140
    },
    "1702": {
     "code": "1702",
@@ -3895,14 +3853,14 @@
     "dealer": -1,
     "total": -173
    },
-   "6446": {
-    "code": "6446",
-    "name": "藥華藥",
+   "3017": {
+    "code": "3017",
+    "name": "奇鋐",
     "mkt": "上市",
-    "foreign": -328,
-    "trust": 136,
-    "dealer": -3,
-    "total": -195
+    "foreign": 119,
+    "trust": -279,
+    "dealer": -47,
+    "total": -207
    },
    "3702": {
     "code": "3702",
@@ -4062,9 +4020,18 @@
     "name": "貿聯-KY",
     "mkt": "上市",
     "foreign": 159,
-    "trust": -482,
+    "trust": -481,
     "dealer": -34,
-    "total": -356
+    "total": -355
+   },
+   "2379": {
+    "code": "2379",
+    "name": "瑞昱",
+    "mkt": "上市",
+    "foreign": 1283,
+    "trust": -1758,
+    "dealer": 52,
+    "total": -423
    },
    "1476": {
     "code": "1476",
@@ -4092,15 +4059,6 @@
     "trust": 0,
     "dealer": -210,
     "total": -448
-   },
-   "2379": {
-    "code": "2379",
-    "name": "瑞昱",
-    "mkt": "上市",
-    "foreign": 1283,
-    "trust": -1872,
-    "dealer": 52,
-    "total": -537
    },
    "2030": {
     "code": "2030",
@@ -4183,24 +4141,6 @@
     "dealer": -164,
     "total": -897
    },
-   "6271": {
-    "code": "6271",
-    "name": "同欣電",
-    "mkt": "上市",
-    "foreign": -784,
-    "trust": 82,
-    "dealer": -200,
-    "total": -902
-   },
-   "6456": {
-    "code": "6456",
-    "name": "GIS-KY",
-    "mkt": "上市",
-    "foreign": -915,
-    "trust": 0,
-    "dealer": -79,
-    "total": -994
-   },
    "2882": {
     "code": "2882",
     "name": "國泰金",
@@ -4209,6 +4149,15 @@
     "trust": 493,
     "dealer": 99,
     "total": -996
+   },
+   "6285": {
+    "code": "6285",
+    "name": "啟碁",
+    "mkt": "上市",
+    "foreign": -2291,
+    "trust": 1569,
+    "dealer": -321,
+    "total": -1044
    },
    "2605": {
     "code": "2605",
@@ -4341,9 +4290,9 @@
     "name": "聯發科",
     "mkt": "上市",
     "foreign": -1551,
-    "trust": -427,
+    "trust": -430,
     "dealer": -196,
-    "total": -2175
+    "total": -2178
    },
    "2449": {
     "code": "2449",
@@ -4359,9 +4308,9 @@
     "name": "上銀",
     "mkt": "上市",
     "foreign": -2147,
-    "trust": 101,
+    "trust": 106,
     "dealer": -288,
-    "total": -2334
+    "total": -2329
    },
    "2337": {
     "code": "2337",
@@ -4381,15 +4330,6 @@
     "dealer": 52,
     "total": -2383
    },
-   "6285": {
-    "code": "6285",
-    "name": "啟碁",
-    "mkt": "上市",
-    "foreign": -2291,
-    "trust": 83,
-    "dealer": -321,
-    "total": -2530
-   },
    "2609": {
     "code": "2609",
     "name": "陽明",
@@ -4398,15 +4338,6 @@
     "trust": -2261,
     "dealer": -330,
     "total": -2791
-   },
-   "2308": {
-    "code": "2308",
-    "name": "台達電",
-    "mkt": "上市",
-    "foreign": -821,
-    "trust": -1900,
-    "dealer": -276,
-    "total": -2997
    },
    "2610": {
     "code": "2610",
@@ -4417,23 +4348,14 @@
     "dealer": -693,
     "total": -3291
    },
-   "8150": {
-    "code": "8150",
-    "name": "南茂",
+   "2308": {
+    "code": "2308",
+    "name": "台達電",
     "mkt": "上市",
-    "foreign": -3329,
-    "trust": 1,
-    "dealer": -136,
-    "total": -3464
-   },
-   "9945": {
-    "code": "9945",
-    "name": "潤泰新",
-    "mkt": "上市",
-    "foreign": -3347,
-    "trust": 8,
-    "dealer": -474,
-    "total": -3813
+    "foreign": -821,
+    "trust": -2341,
+    "dealer": -276,
+    "total": -3438
    },
    "1802": {
     "code": "1802",
@@ -4516,6 +4438,15 @@
     "dealer": -234,
     "total": -6686
    },
+   "2002": {
+    "code": "2002",
+    "name": "中鋼",
+    "mkt": "上市",
+    "foreign": -5566,
+    "trust": -68,
+    "dealer": -1353,
+    "total": -6988
+   },
    "2330": {
     "code": "2330",
     "name": "台積電",
@@ -4579,6 +4510,15 @@
     "dealer": -2931,
     "total": -12325
    },
+   "1101": {
+    "code": "1101",
+    "name": "台泥",
+    "mkt": "上市",
+    "foreign": -14997,
+    "trust": -54,
+    "dealer": 897,
+    "total": -14154
+   },
    "1303": {
     "code": "1303",
     "name": "南亞",
@@ -4596,15 +4536,6 @@
     "trust": -9127,
     "dealer": 2708,
     "total": -17113
-   },
-   "3481": {
-    "code": "3481",
-    "name": "群創",
-    "mkt": "上市",
-    "foreign": -13564,
-    "trust": -116,
-    "dealer": -6151,
-    "total": -19831
    },
    "1259": {
     "code": "1259",
@@ -4840,15 +4771,6 @@
     "dealer": -46,
     "total": -50
    },
-   "4129": {
-    "code": "4129",
-    "name": "聯合",
-    "mkt": "上櫃",
-    "foreign": -73,
-    "trust": 0,
-    "dealer": -3,
-    "total": -76
-   },
    "4153": {
     "code": "4153",
     "name": "鈺緯",
@@ -5011,15 +4933,6 @@
     "dealer": 22,
     "total": -191
    },
-   "6147": {
-    "code": "6147",
-    "name": "頎邦",
-    "mkt": "上櫃",
-    "foreign": -1201,
-    "trust": 3004,
-    "dealer": -492,
-    "total": 1311
-   },
    "6150": {
     "code": "6150",
     "name": "撼訊",
@@ -5127,15 +5040,6 @@
     "trust": 0,
     "dealer": 7,
     "total": 97
-   },
-   "6486": {
-    "code": "6486",
-    "name": "互動",
-    "mkt": "上櫃",
-    "foreign": 26,
-    "trust": 0,
-    "dealer": 0,
-    "total": 26
    },
    "6488": {
     "code": "6488",
@@ -5347,6 +5251,15 @@
     "total": -1401
    },
    {
+    "code": "2886",
+    "name": "兆豐金",
+    "mkt": "上市",
+    "foreign": -4362,
+    "trust": 3282,
+    "dealer": 1392,
+    "total": 312
+   },
+   {
     "code": "6147",
     "name": "頎邦",
     "mkt": "上櫃",
@@ -5354,15 +5267,6 @@
     "trust": 3004,
     "dealer": -492,
     "total": 1311
-   },
-   {
-    "code": "2886",
-    "name": "兆豐金",
-    "mkt": "上市",
-    "foreign": -4362,
-    "trust": 2854,
-    "dealer": 1392,
-    "total": -116
    },
    {
     "code": "2316",
@@ -5399,6 +5303,15 @@
     "trust": 1887,
     "dealer": 309,
     "total": 2631
+   },
+   {
+    "code": "6285",
+    "name": "啟碁",
+    "mkt": "上市",
+    "foreign": -2291,
+    "trust": 1569,
+    "dealer": -321,
+    "total": -1044
    },
    {
     "code": "2606",
@@ -5471,15 +5384,6 @@
     "trust": 1066,
     "dealer": 2637,
     "total": 1168
-   },
-   {
-    "code": "2377",
-    "name": "微星",
-    "mkt": "上市",
-    "foreign": -1279,
-    "trust": 1048,
-    "dealer": -36,
-    "total": -267
    }
   ],
   "topForeignBuy": [
@@ -5650,9 +5554,9 @@
     "name": "瑞昱",
     "mkt": "上市",
     "foreign": 1283,
-    "trust": -1872,
+    "trust": -1758,
     "dealer": 52,
-    "total": -537
+    "total": -423
    },
    {
     "code": "2368",
@@ -5747,13 +5651,13 @@
     "total": -1566
    },
    {
-    "code": "2609",
-    "name": "陽明",
+    "code": "2308",
+    "name": "台達電",
     "mkt": "上市",
-    "foreign": -200,
-    "trust": -2261,
-    "dealer": -330,
-    "total": -2791
+    "foreign": -821,
+    "trust": -2341,
+    "dealer": -276,
+    "total": -3438
    }
   ],
   "topForeignSell": [
@@ -5883,9 +5787,9 @@
    "reg": "美",
    "ok": true,
    "date": "2026-12-11",
-   "last": 77.62,
-   "chg": -5.24,
-   "chg5": -6.65,
+   "last": 77.18,
+   "chg": -5.77,
+   "chg5": -7.18,
    "stateTxt": "收盤"
   },
   {
@@ -5894,9 +5798,9 @@
    "reg": "歐",
    "ok": true,
    "date": "2026-12-11",
-   "last": 83.73,
-   "chg": -7.15,
-   "chg5": -8.62,
+   "last": 83.24,
+   "chg": -7.7,
+   "chg5": -9.16,
    "stateTxt": "收盤"
   },
   {
@@ -5960,9 +5864,9 @@
    "reg": "美",
    "ok": true,
    "date": "2026-12-11",
-   "last": 5.54,
-   "chg": 1.19,
-   "chg5": -0.68,
+   "last": 5.53,
+   "chg": 1.08,
+   "chg5": -0.79,
    "stateTxt": "收盤"
   },
   {
@@ -6153,7 +6057,7 @@
     "XOM",
     "CVX"
    ],
-   "avg": -3.72,
+   "avg": -3.99,
    "usUp": 0,
    "usN": 4,
    "tw": [
@@ -6218,7 +6122,7 @@
     "FCX",
     "SCCO"
    ],
-   "avg": -2.86,
+   "avg": -2.89,
    "usUp": 1,
    "usN": 3,
    "tw": [
@@ -6469,6 +6373,43 @@
   }
  ],
  "stocks": {
+  "6505": {
+   "date": "26/12/11",
+   "close": 77.5,
+   "chg": -7.41,
+   "ma": {
+    "ma5": 82.6,
+    "ma10": 85.48,
+    "ma20": 85.17
+   },
+   "top": 85.48,
+   "gapPct": 10.3,
+   "line": "離三線太遠",
+   "rows": [
+    "26/12/11 81.1 81.7 75.8 77.5 25360",
+    "26/12/10 82.8 84.2 81.8 83.7 7195",
+    "26/12/09 85.2 85.4 81.1 81.4 9162",
+    "26/12/08 85.6 87.7 85 85.2 9217",
+    "26/12/07 87 89.6 85.1 85.2 25770",
+    "26/12/04 89.8 90 85.3 85.9 10218",
+    "26/12/03 86.6 90.6 86.2 90.1 7929",
+    "26/12/02 91.7 93.3 85 85.7 12500",
+    "26/12/01 89.4 91.3 88.5 90 10665",
+    "26/11/30 88.1 91 87.5 90.1 10963",
+    "26/11/27 85.3 88.7 85.3 86.3 14484",
+    "26/11/26 81.5 86.7 80.7 85.9 21526",
+    "26/11/25 79.3 83.5 77.4 80.6 33424",
+    "26/11/24 89.4 89.6 79.6 80.3 82668",
+    "26/11/23 81.1 85.6 79 81.7 21308",
+    "26/11/20 83.7 83.8 79.7 80.6 18213",
+    "26/11/19 89.5 89.5 83.5 84.3 16793",
+    "26/11/18 90.8 91.5 86.7 89.8 14206",
+    "26/11/17 89.6 91.9 87.4 89.6 20888",
+    "26/11/16 92.7 92.7 89.4 89.6 11132",
+    "26/11/13 91.7 94.3 91.2 92.5 13266"
+   ],
+   "src": "Yahoo（未經網站 stock 函式核對）"
+  },
   "2618": {
    "date": "26/12/11",
    "close": 42.7,
