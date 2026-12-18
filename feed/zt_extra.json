@@ -1,6 +1,52 @@
 {
- "generated": "2026-12-18T09:33",
+ "generated": "2026-12-18T10:58",
  "news": [
+  {
+   "src": "鉅亨網",
+   "cat": "tw_stock",
+   "title": "緯創林憲銘：資金取得與AI發展速度有落差 NeoCloud未來1至2年進入整頓期",
+   "time": "2026-12-18 10:40",
+   "url": "https://news.cnyes.com/news/id/6697864",
+   "desc": "",
+   "codes": [
+    "3231"
+   ]
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "tw_stock",
+   "title": "2026尾牙舉辦率創14年新高！員工最愛抽現金汽車 最怕老闆「這件事」",
+   "time": "2026-12-18 10:31",
+   "url": "https://news.cnyes.com/news/id/6697850",
+   "desc": "yes123調查：2026年93.9%企業擬發年終，平均1.53個月，創18年新高；79.4%上班族預估可領年終。\n92.2%企業將辦尾牙、創14年新高；金融保險與會計統計業年終3.25個月居冠，大眾傳播與公關廣告業最低。\n若年終不如預期71.1%勞工萌生辭意；尾牙最期待現金獎品，最怕老闆致詞冗長。",
+   "codes": []
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "tw_stock",
+   "title": "王品全台大展店 在竹北開包棟複合店、多品牌進駐車站",
+   "time": "2026-12-18 10:07",
+   "url": "https://news.cnyes.com/news/id/6697813",
+   "desc": "王品12月一口氣開出6品牌共10家餐廳，年底全台店數將破380家，創集團新高。\n展店涵蓋火鍋、鐵板燒、排餐，並在竹北「包棟」開石二鍋、聚、陶板屋，石二鍋設升級版自助吧。\n和牛涮、西堤進駐南港車站，西堤台北南港車站店將於12下旬試營運，搶攻軌道經濟。",
+   "codes": [
+    "2101",
+    "2727",
+    "3038"
+   ]
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "tw_stock",
+   "title": "〈台北金融科技展〉逛展領好康！合庫祭展期限定50元數位券吸客 數帳綁定再送紀念品",
+   "time": "2026-12-18 09:47",
+   "url": "https://news.cnyes.com/news/id/6697737",
+   "desc": "合庫金旗下合庫銀參與2026台北金融科技展財金公司聯合展區，主打支援政府、地方政策發放數位券成果。\n展期12月18、19日於台北世貿一館，現場發50元體驗數位券，掃碼可在全台適用店家折抵。\n民眾登入合庫行動網銀APP綁定E Pay或追蹤官方LINE，可兌換紀念品，推廣數位金融應用。",
+   "codes": [
+    "3038",
+    "4129",
+    "5880"
+   ]
+  },
   {
    "src": "鉅亨網",
    "cat": "tw_stock",
@@ -339,48 +385,69 @@
   },
   {
    "src": "鉅亨網",
-   "cat": "tw_stock",
-   "title": "萬事達卡搶攻高端消費 世界傳奇卡年餐飲折抵最高2.4萬元、亞太1300家通用",
-   "time": "2026-12-17 19:02",
-   "url": "https://news.cnyes.com/news/id/6697038",
-   "desc": "",
-   "codes": [
-    "4994",
-    "5347"
-   ]
-  },
-  {
-   "src": "鉅亨網",
-   "cat": "tw_stock",
-   "title": "台灣捲入美查輝達晶片出口名單！經部急發3點聲明滅火：研議加嚴出口規範",
-   "time": "2026-12-17 18:58",
-   "url": "https://news.cnyes.com/news/id/6697035",
-   "desc": "美國國會調查輝達是否涉內控缺失、違反出口管制，並要求商務部提供出口至含台灣在內10國紀錄。\n經濟部證實台美已建出口管制合作與資料分享機制，且數起相關案件已進入司法調查。\n經濟部將跨部會研議擴大高階晶片與伺服器出口管制，並持續與美方溝通履行ART承諾。",
+   "cat": "wd_stock",
+   "title": "富國銀行2027年8檔半導體首選出爐！超微與博通入列 美光為何遭降評？",
+   "time": "2026-12-18 10:30",
+   "url": "https://news.cnyes.com/news/id/6697574",
+   "desc": "富國分析師看好超微、博通列2027年半導體首選，調降美光評等至中立，目標價由1400美元降至860美元。\n超微看好MI400與機櫃級Helios放量，富國稱有助提升資料中心運算晶片與機櫃級AI系統市占。\n博通AI晶片營收預估上看1440億美元；美光恐因HBM合約重訂後、供給增加，毛利率面臨觸頂風險。",
    "codes": []
   },
   {
    "src": "鉅亨網",
-   "cat": "tw_stock",
-   "title": "商總舉辦首屆台灣服務業博覽會 許舒博：成立全球台商平台建立產業供應鏈",
-   "time": "2026-12-17 18:58",
-   "url": "https://news.cnyes.com/news/id/6697037",
-   "desc": "商總今在南港展覽館為「2026台灣服務業國際博覽會」揭幕，並慶祝成立80周年，席開近500桌、約5,000人出席。\n商總啟動「世界台商聯合交流合作平台」，結合全球六大洲台商組織，盼促海外台商回台合作、協助台企拓展國際市場。\n展會邀全球14國近70位國際買主，商總估商機至少上看數億元。",
+   "cat": "wd_stock",
+   "title": "史上最大「三巫日」登場！7.6兆美元選擇權到期 花旗：未必引發美股大震盪",
+   "time": "2026-12-18 10:20",
+   "url": "https://news.cnyes.com/news/id/6697767",
+   "desc": "史上最大期權到期將於週五登場，涵蓋指數、個股與ETF，名義價值約7.6兆美元。\n花旗與市場人士稱，三巫日影響可能有限，未平倉集中在7,800點附近，期權到期通常抑制波動。\n市場轉看12月31日年末到期，摩根士丹利估做市商伽瑪曝險為2010年來最負面，約80億美元/1%變動。",
+   "codes": []
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "wd_stock",
+   "title": "瑞銀揭示2027年七大投資悖論：AI愈進步企業未必愈賺錢 市場波動恐進一步升高",
+   "time": "2026-12-18 10:10",
+   "url": "https://news.cnyes.com/news/id/6697792",
+   "desc": "瑞銀提2027年AI七大悖論：生產力提升未必帶動企業獲利，利潤恐轉向消費者與新進者。\nAI擴張將碰上電力、資料中心等實體瓶頸，並可能加劇就業壓力、財富不均與政治反彈。\n技術快速演進使資產過時風險升高，疊加供應鏈區域化與交易趨同，市場波動恐加劇。",
+   "codes": []
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "wd_stock",
+   "title": "Netflix拿下2030、2034年足球世界盃美國轉播權 賽事將採訂閱制播出",
+   "time": "2026-12-18 10:00",
+   "url": "https://news.cnyes.com/news/id/6697605",
+   "desc": "Netflix取得2030、2034年世界盃美國英語與西語轉播權，接下來兩屆賽事將在各訂閱方案播出。\nFIFA主席Infantino稱合作具里程碑意義，Netflix並將與社區及商業場所辦免費觀賽派對。\nFox失去美國英語轉播權並稱失望；FIFA先前稱2026年美國世界盃平均每場觀眾達1,350萬。",
    "codes": [
-    "2101",
-    "4129",
+    "4977",
     "5347"
    ]
   },
   {
    "src": "鉅亨網",
-   "cat": "tw_stock",
-   "title": "〈房產〉「利率緊、信用鬆」格局下 購屋自備款壓力降低有利換屋族",
-   "time": "2026-12-17 18:56",
-   "url": "https://news.cnyes.com/news/id/6697036",
-   "desc": "央行升息半碼，重貼現率由2%升至2.125%，終結利率連十凍。\n房市信用管制大鬆綁，取消第二戶貸款成數上限，豪宅門檻上調至北市8000萬、新北7000萬、其他5000萬。\n業者稱有助換屋族與建商減壓，但房貸成本續升，千萬房貸月付約多643元。",
-   "codes": [
-    "9940"
-   ]
+   "cat": "wd_stock",
+   "title": "中國外交部引述「美國不支持台灣領導人」 美國務院打臉：川普沒這樣說 對台政策未變",
+   "time": "2026-12-18 09:50",
+   "url": "https://news.cnyes.com/news/id/6697729",
+   "desc": "美國國務院稱，中國外交部引述川普談台灣說法不準確，美國對台政策沒有改變。\n川普與習近平15日G20後在佛州共進晚餐，川普16日稱台灣議題「沒有談很多」。\n台灣等待川普批准140億美元新軍售案；北京一再要求美國停對台軍售與官方接觸。",
+   "codes": []
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "wd_stock",
+   "title": "每客只賺2.7美元 買不到一杯咖啡 全球航空業步入微利時代",
+   "time": "2026-12-18 09:48",
+   "url": "https://news.cnyes.com/news/id/6697646",
+   "desc": "全球航空業仍然具有韌性，但航空公司賺錢已經愈發困難。\n2027年全球航空業營收預估增長8.4%，達到創紀錄的1.315兆美元。\n淨利潤將由今年預測的216億美元進一步降至139億美元，降幅超過35.64%，淨利潤率僅1.1%。",
+   "codes": []
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "wd_stock",
+   "title": "幫小川普付婚禮！俄羅斯富商遭歐盟制裁 資產凍結禁入境",
+   "time": "2026-12-18 09:40",
+   "url": "https://news.cnyes.com/news/id/6697675",
+   "desc": "歐盟第22輪制裁俄商Kremlev，因其與俄政府關聯及涉小川普巴哈馬婚禮金援。\nKremlev將面臨資產凍結與旅行禁令；其涉足IBA、Rolf等商業利益也遭鎖定。\n歐盟同步擴大打擊俄能源、影子艦隊、軍工與加密貨幣，並延長制裁期限至2029年底。",
+   "codes": []
   },
   {
    "src": "鉅亨網",
@@ -598,66 +665,97 @@
   },
   {
    "src": "鉅亨網",
-   "cat": "wd_stock",
-   "title": "縮水近40%！2026年房地產科技創投融資驟降　建築科技成資本避險主線",
-   "time": "2026-12-18 06:00",
-   "url": "https://news.cnyes.com/news/id/6697372",
-   "desc": "2026全球房地產科技投融資降溫，401家企業完成416起融資94.3億美元，全年估100億至120億，低於去年167億\n資本分化聚焦早期小案與成熟企業；AI軟體降價、房市承壓及退出估值不確定性升高，投資人紀律轉緊\n建築科技吸金約18億美元居首，房地產金融、能源基設、風險情報與保險科技同步獲資本佈局",
+   "cat": "headline",
+   "title": "緯創林憲銘：資金取得與AI發展速度有落差 NeoCloud未來1至2年進入整頓期",
+   "time": "2026-12-18 10:40",
+   "url": "https://news.cnyes.com/news/id/6697864",
+   "desc": "",
+   "codes": [
+    "3231"
+   ]
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "headline",
+   "title": "富國銀行2027年8檔半導體首選出爐！超微與博通入列 美光為何遭降評？",
+   "time": "2026-12-18 10:30",
+   "url": "https://news.cnyes.com/news/id/6697574",
+   "desc": "富國分析師看好超微、博通列2027年半導體首選，調降美光評等至中立，目標價由1400美元降至860美元。\n超微看好MI400與機櫃級Helios放量，富國稱有助提升資料中心運算晶片與機櫃級AI系統市占。\n博通AI晶片營收預估上看1440億美元；美光恐因HBM合約重訂後、供給增加，毛利率面臨觸頂風險。",
    "codes": []
   },
   {
    "src": "鉅亨網",
-   "cat": "wd_stock",
-   "title": "黃仁勳風暴延燒商務部 盧特尼克聽證7大重點一次看",
-   "time": "2026-12-18 05:51",
-   "url": "https://news.cnyes.com/news/id/6697538",
-   "desc": "盧特尼克首度就輝達晶片流入中國案作證，與華倫等議員激烈交鋒，並稱出口管制比拜登時期更嚴格。\n他稱黃樂與其夫康偉「很快」將遭起訴，但司法部長布蘭奇說未授權他這樣說，也不清楚是否屬實。\n商務部擬推新規，要求晶片加裝位置驗證軟體，晶片一進中國就停用；國會也將請貝森特、葛里爾與輝達董事作證。",
+   "cat": "headline",
+   "title": "史上最大「三巫日」登場！7.6兆美元選擇權到期 花旗：未必引發美股大震盪",
+   "time": "2026-12-18 10:20",
+   "url": "https://news.cnyes.com/news/id/6697767",
+   "desc": "史上最大期權到期將於週五登場，涵蓋指數、個股與ETF，名義價值約7.6兆美元。\n花旗與市場人士稱，三巫日影響可能有限，未平倉集中在7,800點附近，期權到期通常抑制波動。\n市場轉看12月31日年末到期，摩根士丹利估做市商伽瑪曝險為2010年來最負面，約80億美元/1%變動。",
    "codes": []
   },
   {
    "src": "鉅亨網",
-   "cat": "wd_stock",
-   "title": "〈紐約匯市〉美元回落 日元升破162關卡 英央意外按兵不動英鎊走揚",
-   "time": "2026-12-18 05:50",
-   "url": "https://news.cnyes.com/news/id/6697256",
-   "desc": "美元指數回落至106.04，主因股市反彈降低避險需求，歐元、澳幣同步走強。\n英國央行5比4決議利率維持4.0%不變，英鎊先跌至20個月新低後反彈至1.28美元。\n日元升破162關卡後回到161.47，日本銀行週五將公布利率決策，市場關注官員談話。",
+   "cat": "headline",
+   "title": "瑞銀揭示2027年七大投資悖論：AI愈進步企業未必愈賺錢 市場波動恐進一步升高",
+   "time": "2026-12-18 10:10",
+   "url": "https://news.cnyes.com/news/id/6697792",
+   "desc": "瑞銀提2027年AI七大悖論：生產力提升未必帶動企業獲利，利潤恐轉向消費者與新進者。\nAI擴張將碰上電力、資料中心等實體瓶頸，並可能加劇就業壓力、財富不均與政治反彈。\n技術快速演進使資產過時風險升高，疊加供應鏈區域化與交易趨同，市場波動恐加劇。",
    "codes": []
   },
   {
    "src": "鉅亨網",
-   "cat": "wd_stock",
-   "title": "盧特尼克國會被圍剿！甩鍋貝森特 黃仁勳情婦恐遭起訴",
-   "time": "2026-12-18 05:50",
-   "url": "https://news.cnyes.com/news/id/6697554",
-   "desc": "盧特尼克在參院作證時遭兩黨圍剿，指輝達先進AI晶片流入中國，稱黃仁勳不應被起訴但建議司法部調查\n他表示Megaspeed前主管Alice Huang及其夫康偉預料「很快」遭起訴；司法部長稱未授權他宣布起訴\n議員質疑商務部延遲17個月未將Megaspeed列黑名單，盧特尼克歸咎貝森特、葛里爾及拜登政府",
+   "cat": "headline",
+   "title": "王品全台大展店 在竹北開包棟複合店、多品牌進駐車站",
+   "time": "2026-12-18 10:07",
+   "url": "https://news.cnyes.com/news/id/6697813",
+   "desc": "王品12月一口氣開出6品牌共10家餐廳，年底全台店數將破380家，創集團新高。\n展店涵蓋火鍋、鐵板燒、排餐，並在竹北「包棟」開石二鍋、聚、陶板屋，石二鍋設升級版自助吧。\n和牛涮、西堤進駐南港車站，西堤台北南港車站店將於12下旬試營運，搶攻軌道經濟。",
+   "codes": [
+    "2101",
+    "2727",
+    "3038"
+   ]
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "headline",
+   "title": "Netflix拿下2030、2034年足球世界盃美國轉播權 賽事將採訂閱制播出",
+   "time": "2026-12-18 10:00",
+   "url": "https://news.cnyes.com/news/id/6697605",
+   "desc": "Netflix取得2030、2034年世界盃美國英語與西語轉播權，接下來兩屆賽事將在各訂閱方案播出。\nFIFA主席Infantino稱合作具里程碑意義，Netflix並將與社區及商業場所辦免費觀賽派對。\nFox失去美國英語轉播權並稱失望；FIFA先前稱2026年美國世界盃平均每場觀眾達1,350萬。",
+   "codes": [
+    "4977",
+    "5347"
+   ]
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "headline",
+   "title": "中國外交部引述「美國不支持台灣領導人」 美國務院打臉：川普沒這樣說 對台政策未變",
+   "time": "2026-12-18 09:50",
+   "url": "https://news.cnyes.com/news/id/6697729",
+   "desc": "美國國務院稱，中國外交部引述川普談台灣說法不準確，美國對台政策沒有改變。\n川普與習近平15日G20後在佛州共進晚餐，川普16日稱台灣議題「沒有談很多」。\n台灣等待川普批准140億美元新軍售案；北京一再要求美國停對台軍售與官方接觸。",
    "codes": []
   },
   {
    "src": "鉅亨網",
-   "cat": "wd_stock",
-   "title": "美銀估明年AI支出「減速不減少」 揭露5大首選晶片股",
-   "time": "2026-12-18 05:40",
-   "url": "https://news.cnyes.com/news/id/6696430",
-   "desc": "美銀預測AI資本支出增速或於2027年初放緩，但仍看好2027年中精選轉折點題材。\nArya稱費半已較高點跌40%，可能再跌10%至15%至8,000至8,500點，2027年Q1觸底。\n美銀首選AVGO、MU、SNPS、MRVL、COHR；NVDA仍買進但目標價由280美元降至180美元。",
+   "cat": "headline",
+   "title": "每客只賺2.7美元 買不到一杯咖啡 全球航空業步入微利時代",
+   "time": "2026-12-18 09:48",
+   "url": "https://news.cnyes.com/news/id/6697646",
+   "desc": "全球航空業仍然具有韌性，但航空公司賺錢已經愈發困難。\n2027年全球航空業營收預估增長8.4%，達到創紀錄的1.315兆美元。\n淨利潤將由今年預測的216億美元進一步降至139億美元，降幅超過35.64%，淨利潤率僅1.1%。",
    "codes": []
   },
   {
    "src": "鉅亨網",
-   "cat": "wd_stock",
-   "title": "〈美股盤後〉輝達飆近12%！費半大漲8%那指強彈4% 科技股領軍反彈",
-   "time": "2026-12-18 05:35",
-   "url": "https://news.cnyes.com/news/id/6697257",
-   "desc": "美股週四大反彈，道瓊漲2.21%、那指漲4.14%，費半暴漲8.65%，科技與半導體股領漲。\n輝達大漲11.9%，帶動晶片股走揚；市場亦關注其國安與美國晶片出口管制審查。\n美國初領失業金降至18.1萬，VIX跌至一週低點，但對AI交易與Fed升息的不確定仍在。",
-   "codes": []
-  },
-  {
-   "src": "鉅亨網",
-   "cat": "wd_stock",
-   "title": "盧特尼克護航見效！輝達飆漲10% 市值單日增3000億美元",
-   "time": "2026-12-18 05:22",
-   "url": "https://news.cnyes.com/news/id/6697559",
-   "desc": "盧特尼克替黃仁勳護航，稱不認為其危害國安或明知Megaspeed走私晶片應遭起訴。\n輝達股價周四飆10%，若維持漲幅市值單日可增逾3000億美元，收復連周動盪後跌勢。\n商務部已准輝達賣約12.7萬顆H200晶片給中國實體，並研擬晶片定位追蹤與停用規則。",
-   "codes": []
+   "cat": "headline",
+   "title": "〈台北金融科技展〉逛展領好康！合庫祭展期限定50元數位券吸客 數帳綁定再送紀念品",
+   "time": "2026-12-18 09:47",
+   "url": "https://news.cnyes.com/news/id/6697737",
+   "desc": "合庫金旗下合庫銀參與2026台北金融科技展財金公司聯合展區，主打支援政府、地方政策發放數位券成果。\n展期12月18、19日於台北世貿一館，現場發50元體驗數位券，掃碼可在全台適用店家折抵。\n民眾登入合庫行動網銀APP綁定E Pay或追蹤官方LINE，可兌換紀念品，推廣數位金融應用。",
+   "codes": [
+    "3038",
+    "4129",
+    "5880"
+   ]
   },
   {
    "src": "鉅亨網",
@@ -909,91 +1007,69 @@
    "codes": []
   },
   {
-   "src": "鉅亨網",
-   "cat": "headline",
-   "title": "川普對華許「目前感到失望」不滿聯準會升息",
-   "time": "2026-12-18 07:00",
-   "url": "https://news.cnyes.com/news/id/6697555",
-   "desc": "川普週四在美國商業論壇表示，對聯準會升息不滿，並稱主席華許「到目前為止，我感到失望」。\n聯準會上週為抑制通膨今年第二度升息，官員預測明年可能再升息2至3次，投資人預期1月續升。\n川普任內主張維持低利率，認為可減少政府利息支出、壓低房貸並提振經濟。",
+   "src": "MoneyDJ",
+   "title": "日本PCB產額暴增4成、連25個月增長；軟板續增",
+   "time": "Fri, 18 Dec 2026 10:06:00 +0800",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=49604541-b01c-4cea-9b36-ff65cb6c6c55&utm_source=965796672657966756579637&utm_medium=RSS",
+   "desc": "內文連結",
    "codes": []
   },
   {
-   "src": "鉅亨網",
-   "cat": "headline",
-   "title": "〈貴金屬盤後〉美元走弱+空頭回補 金價從兩周低點反彈 現貨金重返3700美元",
-   "time": "2026-12-18 06:44",
-   "url": "https://news.cnyes.com/news/id/6696704",
-   "desc": "黃金周四反彈逾1%，現貨漲1.3%至每盎司3,706.70美元，期貨收漲2.6%至3,734.60美元。\n美元指數走弱與空頭回補支撐金價，但市場仍預期Fed明年1月升息85%，限制漲幅。\n瑞士11月黃金出口增16%至125.8公噸；白銀、白金、鈀金也同步上漲。",
+   "src": "MoneyDJ",
+   "title": "Nike Q2財報踢鐵板 大中華區營收暴跌29%",
+   "time": "Fri, 18 Dec 2026 10:05:00 +0800",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=eee9ffbc-fd51-48f0-8a39-0921124b7265&utm_source=965796672657966756579637&utm_medium=RSS",
+   "desc": "內文連結",
+   "codes": [
+    "2204",
+    "6435"
+   ]
+  },
+  {
+   "src": "MoneyDJ",
+   "title": "強敵環伺 傳微軟Copilot新增訂戶季減逾六成",
+   "time": "Fri, 18 Dec 2026 09:37:00 +0800",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=1e4f355c-69b4-4394-8f6c-f4092da09c85&utm_source=965796672657966756579637&utm_medium=RSS",
+   "desc": "內文連結",
    "codes": []
   },
   {
-   "src": "鉅亨網",
-   "cat": "headline",
-   "title": "火燒到董事會！參院要輝達董事長作證 晶片走私調查升級",
-   "time": "2026-12-18 06:40",
-   "url": "https://news.cnyes.com/news/id/6697586",
-   "desc": "參院銀行委員會將要求輝達董事長與董事作證，晶片流入中國調查擴大至公司治理層級。\n調查聚焦輝達AI晶片流入中國及新加坡Megaspeed疑似轉運案，黃仁勳曾遭質詢。\n盧特尼克稱不認為黃仁勳應被起訴；輝達股價周四因其護航漲約10%。",
+   "src": "MoneyDJ",
+   "title": "逾4年來首見、外資連7週減碼日股；日本散戶加碼",
+   "time": "Fri, 18 Dec 2026 09:35:00 +0800",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=8cbff176-c35c-4c3f-a8d9-231c7415d894&utm_source=965796672657966756579637&utm_medium=RSS",
+   "desc": "內文連結",
    "codes": []
   },
   {
-   "src": "鉅亨網",
-   "cat": "headline",
-   "title": "投資人賠29億美元！比特幣暴跌 川普家族加密企業翻車",
-   "time": "2026-12-18 06:30",
-   "url": "https://news.cnyes.com/news/id/6697543",
-   "desc": "川普家族支持的兩家企業受比特幣大跌重創，投資人損失約29億美元，但川普家族仍獲利數億美元\n營運Truth Social的川普媒體本月稱將出售比特幣償債；其借貸規模相對資產偏高，部分貸款利率達8.15%\nAmerican Bitcoin稱比特幣低於挖礦成本，將關閉一半礦機，股價今年已跌83%",
+   "src": "MoneyDJ",
+   "title": "川普稱降息有助政府還債 直言華許令人失望",
+   "time": "Fri, 18 Dec 2026 09:25:00 +0800",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=6bb8e145-7a78-4507-b546-7e447994f381&utm_source=965796672657966756579637&utm_medium=RSS",
+   "desc": "內文連結",
    "codes": []
   },
   {
-   "src": "鉅亨網",
-   "cat": "headline",
-   "title": "〈財報〉美光Q1超預期 營收年增逾4倍 盤後卻跌逾5%",
-   "time": "2026-12-18 06:22",
-   "url": "https://news.cnyes.com/news/id/6697258",
-   "desc": "美光Q1營收636.1億美元、調整後EPS 39.93美元，均優於預期，淨利暴增至472億美元。\nQ2財測營收680億美元、EPS 43.15美元也高於預估，但股價盤後仍跌逾5%。\nAI帶動DRAM/HBM需求飆升，美光啟動擴產；董事會加碼庫藏股360億美元。",
+   "src": "MoneyDJ",
+   "title": "Agility人形機器人客戶增3成、商機看俏 股價飆",
+   "time": "Fri, 18 Dec 2026 09:10:00 +0800",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=ffbfc1be-03df-48dc-b9d5-3f453d3d07b4&utm_source=965796672657966756579637&utm_medium=RSS",
+   "desc": "內文連結",
    "codes": []
   },
   {
-   "src": "鉅亨網",
-   "cat": "headline",
-   "title": "川普嗆一再否決卻被自家人打臉！兩院壓倒性推翻 艾普斯坦法案生效",
-   "time": "2026-12-18 06:20",
-   "url": "https://news.cnyes.com/news/id/6697544",
-   "desc": "美國國會以415票對5票、98票對1票推翻川普否決，艾普斯坦透明法案正式成為法律。\n川普稱司法部已公布數百萬頁文件，周三深夜否決後還放話若重送將「一再否決」。\n新法允受害者、州檢察長與議員起訴司法部；司法部批評其「違憲」，法律戰恐延續。",
-   "codes": []
-  },
-  {
-   "src": "鉅亨網",
-   "cat": "headline",
-   "title": "英國央行意外不升息！5比4驚險過關 ECB升至2.75%",
-   "time": "2026-12-18 06:10",
-   "url": "https://news.cnyes.com/news/id/6697556",
-   "desc": "歐洲央行升息1碼，存款利率升至2.75%，為今年第3次升息，12月23日起生效。\n英國央行以5票對4票維持利率4%不變，市場原預期升至4.25%，決策出乎意料。\n英國央行下修明年通膨預測至4%，英鎊小跌、英債殖利率升；與聯準會政策分歧浮現。",
-   "codes": []
-  },
-  {
-   "src": "鉅亨網",
-   "cat": "headline",
-   "title": "縮水近40%！2026年房地產科技創投融資驟降　建築科技成資本避險主線",
-   "time": "2026-12-18 06:00",
-   "url": "https://news.cnyes.com/news/id/6697372",
-   "desc": "2026全球房地產科技投融資降溫，401家企業完成416起融資94.3億美元，全年估100億至120億，低於去年167億\n資本分化聚焦早期小案與成熟企業；AI軟體降價、房市承壓及退出估值不確定性升高，投資人紀律轉緊\n建築科技吸金約18億美元居首，房地產金融、能源基設、風險情報與保險科技同步獲資本佈局",
-   "codes": []
-  },
-  {
-   "src": "鉅亨網",
-   "cat": "headline",
-   "title": "黃仁勳風暴延燒商務部 盧特尼克聽證7大重點一次看",
-   "time": "2026-12-18 05:51",
-   "url": "https://news.cnyes.com/news/id/6697538",
-   "desc": "盧特尼克首度就輝達晶片流入中國案作證，與華倫等議員激烈交鋒，並稱出口管制比拜登時期更嚴格。\n他稱黃樂與其夫康偉「很快」將遭起訴，但司法部長布蘭奇說未授權他這樣說，也不清楚是否屬實。\n商務部擬推新規，要求晶片加裝位置驗證軟體，晶片一進中國就停用；國會也將請貝森特、葛里爾與輝達董事作證。",
+   "src": "MoneyDJ",
+   "title": "盧特尼克：美擬強制追蹤AI晶片 違規輸中須停用",
+   "time": "Fri, 18 Dec 2026 08:46:00 +0800",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=f1058f47-2668-4b07-8e4e-7dba6eec7529&utm_source=965796672657966756579637&utm_medium=RSS",
+   "desc": "內文連結",
    "codes": []
   },
   {
    "src": "MoneyDJ",
    "title": "盧特尼克替黃仁勳解圍、貝森特暗示鬆綁 輝達飆",
    "time": "Fri, 18 Dec 2026 08:33:00 +0800",
-   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=090d18dc-1100-4d6e-a643-ca1922aafbb9&utm_source=18969657181857676657961668&utm_medium=RSS",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=090d18dc-1100-4d6e-a643-ca1922aafbb9&utm_source=965796672657966756579637&utm_medium=RSS",
    "desc": "內文連結",
    "codes": []
   },
@@ -1001,7 +1077,7 @@
    "src": "MoneyDJ",
    "title": "莫德納mRNA膀胱癌疫苗傳喜訊 盤中狂飆近28%",
    "time": "Fri, 18 Dec 2026 08:32:00 +0800",
-   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=de0509d5-1f37-447a-951f-8825adb38595&utm_source=18969657181857676657961668&utm_medium=RSS",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=de0509d5-1f37-447a-951f-8825adb38595&utm_source=965796672657966756579637&utm_medium=RSS",
    "desc": "內文連結",
    "codes": []
   },
@@ -1009,7 +1085,7 @@
    "src": "MoneyDJ",
    "title": "日本通膨續升溫 核心CPI年增率12個月來最大",
    "time": "Fri, 18 Dec 2026 08:17:00 +0800",
-   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=0782b254-5a9a-468f-879b-199c9e4116b9&utm_source=18969657181857676657961668&utm_medium=RSS",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=0782b254-5a9a-468f-879b-199c9e4116b9&utm_source=965796672657966756579637&utm_medium=RSS",
    "desc": "內文連結",
    "codes": []
   },
@@ -1017,7 +1093,7 @@
    "src": "MoneyDJ",
    "title": "美光財測優但示警監管、消費者需求風險 盤後摔",
    "time": "Fri, 18 Dec 2026 08:00:00 +0800",
-   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=36ac88c3-5369-4a04-9f8f-d403c452bbbe&utm_source=18969657181857676657961668&utm_medium=RSS",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=36ac88c3-5369-4a04-9f8f-d403c452bbbe&utm_source=965796672657966756579637&utm_medium=RSS",
    "desc": "內文連結",
    "codes": []
   },
@@ -1025,7 +1101,7 @@
    "src": "MoneyDJ",
    "title": "《歐股》AI股強彈、原物料股助攻 終結連五黑",
    "time": "Fri, 18 Dec 2026 07:25:00 +0800",
-   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=c7a8a40e-f77a-4b5f-bc36-1bda02d79441&utm_source=18969657181857676657961668&utm_medium=RSS",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=c7a8a40e-f77a-4b5f-bc36-1bda02d79441&utm_source=965796672657966756579637&utm_medium=RSS",
    "desc": "內文連結",
    "codes": []
   },
@@ -1033,7 +1109,7 @@
    "src": "MoneyDJ",
    "title": "東京住宅銷售意外增長、房價漲；近畿房價飆史高",
    "time": "Fri, 18 Dec 2026 07:17:00 +0800",
-   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=5c0db390-e465-465a-a6aa-1088185a25db&utm_source=18969657181857676657961668&utm_medium=RSS",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=5c0db390-e465-465a-a6aa-1088185a25db&utm_source=965796672657966756579637&utm_medium=RSS",
    "desc": "內文連結",
    "codes": []
   },
@@ -1041,7 +1117,7 @@
    "src": "MoneyDJ",
    "title": "《美股》盧特尼克作證、輝達帶頭飆 費半漲逾8%",
    "time": "Fri, 18 Dec 2026 07:00:00 +0800",
-   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=60efe015-d063-4af8-ab07-350956cd90de&utm_source=18969657181857676657961668&utm_medium=RSS",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=60efe015-d063-4af8-ab07-350956cd90de&utm_source=965796672657966756579637&utm_medium=RSS",
    "desc": "內文連結",
    "codes": []
   },
@@ -1049,7 +1125,7 @@
    "src": "MoneyDJ",
    "title": "《美債》美股回神資金撤出 10年債殖利率叩關5%",
    "time": "Fri, 18 Dec 2026 06:59:00 +0800",
-   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=517993ba-117e-4bc0-8278-2111b5e46563&utm_source=18969657181857676657961668&utm_medium=RSS",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=517993ba-117e-4bc0-8278-2111b5e46563&utm_source=965796672657966756579637&utm_medium=RSS",
    "desc": "內文連結",
    "codes": []
   },
@@ -1057,7 +1133,7 @@
    "src": "MoneyDJ",
    "title": "Switch 2日本銷量續增、7個月高；PS5暴增6成",
    "time": "Fri, 18 Dec 2026 06:20:00 +0800",
-   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=02f052ff-6124-4d69-aa2b-5f7164e9581a&utm_source=18969657181857676657961668&utm_medium=RSS",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=02f052ff-6124-4d69-aa2b-5f7164e9581a&utm_source=965796672657966756579637&utm_medium=RSS",
    "desc": "內文連結",
    "codes": []
   },
@@ -1065,7 +1141,7 @@
    "src": "MoneyDJ",
    "title": "《農產品》美元漲勢鬆動 CBOT農產品收高",
    "time": "Fri, 18 Dec 2026 06:17:00 +0800",
-   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=79e3ea4e-dab9-4f54-92aa-112ab9bcc809&utm_source=18969657181857676657961668&utm_medium=RSS",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=79e3ea4e-dab9-4f54-92aa-112ab9bcc809&utm_source=965796672657966756579637&utm_medium=RSS",
    "desc": "內文連結",
    "codes": []
   },
@@ -1073,7 +1149,7 @@
    "src": "MoneyDJ",
    "title": "《貴金屬》空頭回補 COMEX黃金上漲2.6%",
    "time": "Fri, 18 Dec 2026 06:17:00 +0800",
-   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=8ba46d81-5ac4-4c6c-94ea-6c3c917f2c39&utm_source=18969657181857676657961668&utm_medium=RSS",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=8ba46d81-5ac4-4c6c-94ea-6c3c917f2c39&utm_source=965796672657966756579637&utm_medium=RSS",
    "desc": "內文連結",
    "codes": []
   },
@@ -1081,7 +1157,7 @@
    "src": "MoneyDJ",
    "title": "《金屬》AI與科技股反彈 LME期銅上漲3.3%",
    "time": "Fri, 18 Dec 2026 06:17:00 +0800",
-   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=e85cb506-178d-478d-b114-3ab4d5966cd2&utm_source=18969657181857676657961668&utm_medium=RSS",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=e85cb506-178d-478d-b114-3ab4d5966cd2&utm_source=965796672657966756579637&utm_medium=RSS",
    "desc": "內文連結",
    "codes": []
   },
@@ -1089,63 +1165,7 @@
    "src": "MoneyDJ",
    "title": "《油價》擔憂供應中斷 NYMEX原油上漲4%",
    "time": "Fri, 18 Dec 2026 06:16:00 +0800",
-   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=2c634a89-21da-4c8b-8a92-a518fb4085d1&utm_source=18969657181857676657961668&utm_medium=RSS",
-   "desc": "內文連結",
-   "codes": []
-  },
-  {
-   "src": "MoneyDJ",
-   "title": "央行升息半碼 選擇性信用管制祭四大鬆綁",
-   "time": "Thu, 17 Dec 2026 17:06:00 +0800",
-   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=f80d06de-b988-400c-9af9-92debe93d2e3&utm_source=18969657181857676657961668&utm_medium=RSS",
-   "desc": "內文連結",
-   "codes": []
-  },
-  {
-   "src": "MoneyDJ",
-   "title": "《日股》AI/半導體領漲收高，日經強漲2.99%",
-   "time": "Thu, 17 Dec 2026 16:25:00 +0800",
-   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=6fd231ff-51ac-433b-9f6e-6a9e7a71f160&utm_source=18969657181857676657961668&utm_medium=RSS",
-   "desc": "內文連結",
-   "codes": []
-  },
-  {
-   "src": "MoneyDJ",
-   "title": "《台股盤後》收漲1400點/日K連二紅 重返38K及10日線",
-   "time": "Thu, 17 Dec 2026 15:53:00 +0800",
-   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=e8e772cb-e4ec-462d-a88a-63f29a0b8aa9&utm_source=18969657181857676657961668&utm_medium=RSS",
-   "desc": "內文連結",
-   "codes": []
-  },
-  {
-   "src": "MoneyDJ",
-   "title": "Salesforce遭降評 企業恐削減傳統軟體支出",
-   "time": "Thu, 17 Dec 2026 13:53:00 +0800",
-   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=26c88555-4e63-498f-8ca0-8acaf4a63f39&utm_source=18969657181857676657961668&utm_medium=RSS",
-   "desc": "內文連結",
-   "codes": []
-  },
-  {
-   "src": "MoneyDJ",
-   "title": "Anthropic急要算力？傳首度幫AI基建商分攤利息",
-   "time": "Thu, 17 Dec 2026 13:52:00 +0800",
-   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=abc71f9f-2002-4456-9088-9b78a5b007e4&utm_source=18969657181857676657961668&utm_medium=RSS",
-   "desc": "內文連結",
-   "codes": []
-  },
-  {
-   "src": "MoneyDJ",
-   "title": "外資續減碼日股；日人大賣海外短債、史上第3高",
-   "time": "Thu, 17 Dec 2026 13:20:00 +0800",
-   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=601b2f17-f20a-433a-931b-7ceb17fd3997&utm_source=18969657181857676657961668&utm_medium=RSS",
-   "desc": "內文連結",
-   "codes": []
-  },
-  {
-   "src": "MoneyDJ",
-   "title": "歐洲精品股摔至四年新低 2027復甦前景不明",
-   "time": "Thu, 17 Dec 2026 12:34:00 +0800",
-   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=b3da94b9-0d63-4819-ab98-ab0a421225d1&utm_source=18969657181857676657961668&utm_medium=RSS",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=2c634a89-21da-4c8b-8a92-a518fb4085d1&utm_source=965796672657966756579637&utm_medium=RSS",
    "desc": "內文連結",
    "codes": []
   },
@@ -2713,1154 +2733,1271 @@
   }
  ],
  "inst": {
-  "date": "2026-12-17",
+  "date": "2026-12-16",
   "rows": {
-   "2344": {
-    "code": "2344",
-    "name": "華邦電",
-    "mkt": "上市",
-    "foreign": -10153,
-    "trust": 25092,
-    "dealer": 396,
-    "total": 15334
-   },
-   "2317": {
-    "code": "2317",
-    "name": "鴻海",
-    "mkt": "上市",
-    "foreign": 4636,
-    "trust": 67,
-    "dealer": 733,
-    "total": 5435
-   },
-   "2615": {
-    "code": "2615",
-    "name": "萬海",
-    "mkt": "上市",
-    "foreign": 5144,
-    "trust": -239,
-    "dealer": 191,
-    "total": 5096
-   },
-   "2881": {
-    "code": "2881",
-    "name": "富邦金",
-    "mkt": "上市",
-    "foreign": 4902,
-    "trust": 955,
-    "dealer": -801,
-    "total": 5055
-   },
-   "6285": {
-    "code": "6285",
-    "name": "啟碁",
-    "mkt": "上市",
-    "foreign": 2296,
-    "trust": 1889,
-    "dealer": -73,
-    "total": 4112
-   },
-   "2464": {
-    "code": "2464",
-    "name": "盟立",
-    "mkt": "上市",
-    "foreign": 4009,
-    "trust": 20,
-    "dealer": 22,
-    "total": 4051
-   },
-   "2610": {
-    "code": "2610",
-    "name": "華航",
-    "mkt": "上市",
-    "foreign": 660,
-    "trust": 2884,
-    "dealer": 33,
-    "total": 3578
-   },
-   "8926": {
-    "code": "8926",
-    "name": "台汽電",
-    "mkt": "上市",
-    "foreign": -1170,
-    "trust": 4358,
-    "dealer": 18,
-    "total": 3206
-   },
-   "2301": {
-    "code": "2301",
-    "name": "光寶科",
-    "mkt": "上市",
-    "foreign": 2764,
-    "trust": 382,
-    "dealer": 28,
-    "total": 3174
-   },
-   "1795": {
-    "code": "1795",
-    "name": "美時",
-    "mkt": "上市",
-    "foreign": 2104,
-    "trust": 826,
-    "dealer": -42,
-    "total": 2887
-   },
-   "5388": {
-    "code": "5388",
-    "name": "中磊",
-    "mkt": "上市",
-    "foreign": 2627,
-    "trust": -3,
-    "dealer": -7,
-    "total": 2616
-   },
-   "2323": {
-    "code": "2323",
-    "name": "中環",
-    "mkt": "上市",
-    "foreign": 1906,
-    "trust": 0,
-    "dealer": 397,
-    "total": 2303
-   },
-   "2449": {
-    "code": "2449",
-    "name": "京元電子",
-    "mkt": "上市",
-    "foreign": 765,
-    "trust": 1284,
-    "dealer": 154,
-    "total": 2203
-   },
-   "6505": {
-    "code": "6505",
-    "name": "台塑化",
-    "mkt": "上市",
-    "foreign": 2098,
-    "trust": -437,
-    "dealer": 195,
-    "total": 1856
-   },
-   "2603": {
-    "code": "2603",
-    "name": "長榮",
-    "mkt": "上市",
-    "foreign": 151,
-    "trust": 1379,
-    "dealer": 277,
-    "total": 1807
-   },
-   "2371": {
-    "code": "2371",
-    "name": "大同",
-    "mkt": "上市",
-    "foreign": 1623,
-    "trust": 0,
-    "dealer": 172,
-    "total": 1795
-   },
-   "2548": {
-    "code": "2548",
-    "name": "華固",
-    "mkt": "上市",
-    "foreign": -1435,
-    "trust": 3219,
-    "dealer": -12,
-    "total": 1771
-   },
-   "8422": {
-    "code": "8422",
-    "name": "可寧衛*",
-    "mkt": "上市",
-    "foreign": 1599,
-    "trust": -6,
-    "dealer": 4,
-    "total": 1597
-   },
-   "1477": {
-    "code": "1477",
-    "name": "聚陽",
-    "mkt": "上市",
-    "foreign": 665,
-    "trust": 645,
-    "dealer": 77,
-    "total": 1387
-   },
-   "1605": {
-    "code": "1605",
-    "name": "華新",
-    "mkt": "上市",
-    "foreign": 1332,
-    "trust": -40,
-    "dealer": 66,
-    "total": 1358
-   },
-   "2395": {
-    "code": "2395",
-    "name": "研華",
-    "mkt": "上市",
-    "foreign": 1022,
-    "trust": 196,
-    "dealer": 121,
-    "total": 1339
-   },
-   "3022": {
-    "code": "3022",
-    "name": "威強電",
-    "mkt": "上市",
-    "foreign": 1278,
-    "trust": 0,
-    "dealer": -2,
-    "total": 1275
-   },
-   "4938": {
-    "code": "4938",
-    "name": "和碩",
-    "mkt": "上市",
-    "foreign": 1113,
-    "trust": -31,
-    "dealer": 158,
-    "total": 1240
-   },
    "2303": {
     "code": "2303",
     "name": "聯電",
     "mkt": "上市",
-    "foreign": 1685,
-    "trust": -1141,
-    "dealer": 688,
-    "total": 1231
+    "foreign": 17684,
+    "trust": -2817,
+    "dealer": 1032,
+    "total": 15899
    },
-   "2382": {
-    "code": "2382",
-    "name": "廣達",
+   "2883": {
+    "code": "2883",
+    "name": "凱基金",
     "mkt": "上市",
-    "foreign": -929,
-    "trust": 2096,
-    "dealer": -19,
-    "total": 1149
-   },
-   "2049": {
-    "code": "2049",
-    "name": "上銀",
-    "mkt": "上市",
-    "foreign": 829,
-    "trust": 65,
-    "dealer": 193,
-    "total": 1087
-   },
-   "9933": {
-    "code": "9933",
-    "name": "中鼎",
-    "mkt": "上市",
-    "foreign": 525,
-    "trust": 723,
-    "dealer": -209,
-    "total": 1040
-   },
-   "2454": {
-    "code": "2454",
-    "name": "聯發科",
-    "mkt": "上市",
-    "foreign": 1550,
-    "trust": -560,
-    "dealer": 16,
-    "total": 1007
-   },
-   "3044": {
-    "code": "3044",
-    "name": "健鼎",
-    "mkt": "上市",
-    "foreign": 581,
-    "trust": 326,
-    "dealer": 34,
-    "total": 941
-   },
-   "1711": {
-    "code": "1711",
-    "name": "永光",
-    "mkt": "上市",
-    "foreign": 855,
-    "trust": 0,
-    "dealer": 65,
-    "total": 921
-   },
-   "3006": {
-    "code": "3006",
-    "name": "晶豪科",
-    "mkt": "上市",
-    "foreign": 993,
-    "trust": 26,
-    "dealer": -139,
-    "total": 880
-   },
-   "2308": {
-    "code": "2308",
-    "name": "台達電",
-    "mkt": "上市",
-    "foreign": 481,
-    "trust": 344,
-    "dealer": 38,
-    "total": 862
-   },
-   "2345": {
-    "code": "2345",
-    "name": "智邦",
-    "mkt": "上市",
-    "foreign": -350,
-    "trust": 1135,
-    "dealer": -16,
-    "total": 769
-   },
-   "1519": {
-    "code": "1519",
-    "name": "華城",
-    "mkt": "上市",
-    "foreign": 481,
-    "trust": 184,
-    "dealer": 90,
-    "total": 755
+    "foreign": -32188,
+    "trust": 40020,
+    "dealer": 4975,
+    "total": 12807
    },
    "6770": {
     "code": "6770",
     "name": "力積電",
     "mkt": "上市",
-    "foreign": 209,
-    "trust": 206,
-    "dealer": 334,
-    "total": 748
+    "foreign": 12511,
+    "trust": -203,
+    "dealer": -1302,
+    "total": 11006
    },
-   "6672": {
-    "code": "6672",
-    "name": "騰輝電子-KY",
+   "1802": {
+    "code": "1802",
+    "name": "台玻",
     "mkt": "上市",
-    "foreign": 653,
-    "trust": -5,
-    "dealer": 67,
-    "total": 716
-   },
-   "3035": {
-    "code": "3035",
-    "name": "智原",
-    "mkt": "上市",
-    "foreign": 356,
-    "trust": 31,
-    "dealer": 326,
-    "total": 713
-   },
-   "6166": {
-    "code": "6166",
-    "name": "凌華",
-    "mkt": "上市",
-    "foreign": 594,
-    "trust": 0,
+    "foreign": 4797,
+    "trust": 2883,
     "dealer": 111,
-    "total": 705
+    "total": 7791
    },
-   "3711": {
-    "code": "3711",
-    "name": "日月光投控",
+   "2317": {
+    "code": "2317",
+    "name": "鴻海",
     "mkt": "上市",
-    "foreign": -12,
-    "trust": 536,
-    "dealer": 161,
-    "total": 685
-   },
-   "6472": {
-    "code": "6472",
-    "name": "保瑞",
-    "mkt": "上市",
-    "foreign": 412,
-    "trust": 272,
-    "dealer": -5,
-    "total": 678
-   },
-   "2468": {
-    "code": "2468",
-    "name": "華經",
-    "mkt": "上市",
-    "foreign": 643,
-    "trust": 0,
-    "dealer": 0,
-    "total": 643
-   },
-   "2405": {
-    "code": "2405",
-    "name": "輔信",
-    "mkt": "上市",
-    "foreign": 638,
-    "trust": 0,
-    "dealer": 0,
-    "total": 638
-   },
-   "7765": {
-    "code": "7765",
-    "name": "中華資安",
-    "mkt": "上市",
-    "foreign": 562,
-    "trust": 0,
-    "dealer": 69,
-    "total": 631
-   },
-   "3045": {
-    "code": "3045",
-    "name": "台灣大",
-    "mkt": "上市",
-    "foreign": 3518,
-    "trust": -3254,
-    "dealer": 342,
-    "total": 606
-   },
-   "1597": {
-    "code": "1597",
-    "name": "直得",
-    "mkt": "上市",
-    "foreign": 603,
-    "trust": 0,
-    "dealer": 3,
-    "total": 605
-   },
-   "3376": {
-    "code": "3376",
-    "name": "新日興",
-    "mkt": "上市",
-    "foreign": 529,
-    "trust": -1,
-    "dealer": 41,
-    "total": 569
-   },
-   "4526": {
-    "code": "4526",
-    "name": "東台",
-    "mkt": "上市",
-    "foreign": 583,
-    "trust": 0,
-    "dealer": -15,
-    "total": 568
-   },
-   "1536": {
-    "code": "1536",
-    "name": "和大",
-    "mkt": "上市",
-    "foreign": 538,
-    "trust": 0,
-    "dealer": 15,
-    "total": 552
-   },
-   "3661": {
-    "code": "3661",
-    "name": "世芯-KY",
-    "mkt": "上市",
-    "foreign": 386,
-    "trust": 142,
-    "dealer": 17,
-    "total": 545
-   },
-   "6446": {
-    "code": "6446",
-    "name": "藥華藥",
-    "mkt": "上市",
-    "foreign": 437,
-    "trust": 58,
-    "dealer": 2,
-    "total": 497
-   },
-   "3037": {
-    "code": "3037",
-    "name": "欣興",
-    "mkt": "上市",
-    "foreign": 400,
-    "trust": 158,
-    "dealer": -75,
-    "total": 483
-   },
-   "6239": {
-    "code": "6239",
-    "name": "力成",
-    "mkt": "上市",
-    "foreign": 405,
-    "trust": -44,
-    "dealer": 96,
-    "total": 456
-   },
-   "2330": {
-    "code": "2330",
-    "name": "台積電",
-    "mkt": "上市",
-    "foreign": -837,
-    "trust": 481,
-    "dealer": 782,
-    "total": 426
-   },
-   "2630": {
-    "code": "2630",
-    "name": "亞航",
-    "mkt": "上市",
-    "foreign": 422,
-    "trust": 0,
-    "dealer": -15,
-    "total": 407
-   },
-   "3583": {
-    "code": "3583",
-    "name": "辛耘",
-    "mkt": "上市",
-    "foreign": 396,
-    "trust": -1,
-    "dealer": 2,
-    "total": 398
-   },
-   "6278": {
-    "code": "6278",
-    "name": "台表科",
-    "mkt": "上市",
-    "foreign": 385,
-    "trust": -21,
-    "dealer": 3,
-    "total": 367
-   },
-   "4927": {
-    "code": "4927",
-    "name": "泰鼎-KY",
-    "mkt": "上市",
-    "foreign": 311,
-    "trust": 0,
-    "dealer": 31,
-    "total": 342
-   },
-   "2340": {
-    "code": "2340",
-    "name": "台亞",
-    "mkt": "上市",
-    "foreign": 250,
-    "trust": 0,
-    "dealer": 87,
-    "total": 337
-   },
-   "2451": {
-    "code": "2451",
-    "name": "創見",
-    "mkt": "上市",
-    "foreign": -123,
-    "trust": 371,
-    "dealer": 80,
-    "total": 328
-   },
-   "6205": {
-    "code": "6205",
-    "name": "詮欣",
-    "mkt": "上市",
-    "foreign": 317,
-    "trust": 0,
-    "dealer": 0,
-    "total": 317
-   },
-   "1609": {
-    "code": "1609",
-    "name": "大亞",
-    "mkt": "上市",
-    "foreign": 304,
-    "trust": 0,
-    "dealer": 7,
-    "total": 311
-   },
-   "3532": {
-    "code": "3532",
-    "name": "台勝科",
-    "mkt": "上市",
-    "foreign": -76,
-    "trust": 286,
-    "dealer": 85,
-    "total": 295
-   },
-   "6579": {
-    "code": "6579",
-    "name": "研揚",
-    "mkt": "上市",
-    "foreign": 224,
-    "trust": 0,
-    "dealer": 3,
-    "total": 227
-   },
-   "2375": {
-    "code": "2375",
-    "name": "凱美",
-    "mkt": "上市",
-    "foreign": 223,
-    "trust": 0,
-    "dealer": 3,
-    "total": 226
-   },
-   "3051": {
-    "code": "3051",
-    "name": "力特",
-    "mkt": "上市",
-    "foreign": 226,
-    "trust": 0,
-    "dealer": -4,
-    "total": 222
-   },
-   "2207": {
-    "code": "2207",
-    "name": "和泰車",
-    "mkt": "上市",
-    "foreign": 91,
-    "trust": 128,
-    "dealer": 0,
-    "total": 219
-   },
-   "2254": {
-    "code": "2254",
-    "name": "巨鎧精密-創",
-    "mkt": "上市",
-    "foreign": 216,
-    "trust": 0,
-    "dealer": -1,
-    "total": 216
-   },
-   "2421": {
-    "code": "2421",
-    "name": "建準",
-    "mkt": "上市",
-    "foreign": 227,
-    "trust": -7,
-    "dealer": -11,
-    "total": 209
-   },
-   "3356": {
-    "code": "3356",
-    "name": "奇偶",
-    "mkt": "上市",
-    "foreign": 207,
-    "trust": 0,
-    "dealer": -4,
-    "total": 203
-   },
-   "2542": {
-    "code": "2542",
-    "name": "興富發",
-    "mkt": "上市",
-    "foreign": 862,
-    "trust": -658,
-    "dealer": -10,
-    "total": 194
-   },
-   "1210": {
-    "code": "1210",
-    "name": "大成",
-    "mkt": "上市",
-    "foreign": 0,
-    "trust": 162,
-    "dealer": 18,
-    "total": 180
-   },
-   "2539": {
-    "code": "2539",
-    "name": "櫻花建",
-    "mkt": "上市",
-    "foreign": 162,
-    "trust": -1,
-    "dealer": 0,
-    "total": 161
-   },
-   "6235": {
-    "code": "6235",
-    "name": "華孚",
-    "mkt": "上市",
-    "foreign": 141,
-    "trust": 0,
-    "dealer": 0,
-    "total": 141
-   },
-   "3715": {
-    "code": "3715",
-    "name": "定穎投控",
-    "mkt": "上市",
-    "foreign": 264,
-    "trust": 0,
-    "dealer": -132,
-    "total": 132
-   },
-   "6412": {
-    "code": "6412",
-    "name": "群電",
-    "mkt": "上市",
-    "foreign": 125,
-    "trust": -1,
-    "dealer": 0,
-    "total": 124
-   },
-   "2337": {
-    "code": "2337",
-    "name": "旺宏",
-    "mkt": "上市",
-    "foreign": -155,
-    "trust": 121,
-    "dealer": 151,
-    "total": 117
-   },
-   "6585": {
-    "code": "6585",
-    "name": "鼎基",
-    "mkt": "上市",
-    "foreign": 116,
-    "trust": 0,
-    "dealer": -2,
-    "total": 114
-   },
-   "1513": {
-    "code": "1513",
-    "name": "中興電",
-    "mkt": "上市",
-    "foreign": 17,
-    "trust": -6,
-    "dealer": 100,
-    "total": 110
-   },
-   "3550": {
-    "code": "3550",
-    "name": "聯穎",
-    "mkt": "上市",
-    "foreign": 108,
-    "trust": 0,
-    "dealer": 0,
-    "total": 108
-   },
-   "2356": {
-    "code": "2356",
-    "name": "英業達",
-    "mkt": "上市",
-    "foreign": -423,
-    "trust": 85,
-    "dealer": 444,
-    "total": 107
-   },
-   "2404": {
-    "code": "2404",
-    "name": "漢唐",
-    "mkt": "上市",
-    "foreign": 126,
-    "trust": -29,
-    "dealer": 1,
-    "total": 98
-   },
-   "1503": {
-    "code": "1503",
-    "name": "士電",
-    "mkt": "上市",
-    "foreign": 335,
-    "trust": -223,
-    "dealer": -15,
-    "total": 97
-   },
-   "6658": {
-    "code": "6658",
-    "name": "聯策",
-    "mkt": "上市",
-    "foreign": 96,
-    "trust": 0,
-    "dealer": 0,
-    "total": 96
-   },
-   "3443": {
-    "code": "3443",
-    "name": "創意",
-    "mkt": "上市",
-    "foreign": -376,
-    "trust": 456,
-    "dealer": 14,
-    "total": 94
-   },
-   "2408": {
-    "code": "2408",
-    "name": "南亞科",
-    "mkt": "上市",
-    "foreign": -502,
-    "trust": 190,
-    "dealer": 404,
-    "total": 92
-   },
-   "7823": {
-    "code": "7823",
-    "name": "奧義賽博-KY創",
-    "mkt": "上市",
-    "foreign": 85,
-    "trust": 0,
-    "dealer": -2,
-    "total": 83
-   },
-   "2390": {
-    "code": "2390",
-    "name": "云辰",
-    "mkt": "上市",
-    "foreign": 78,
-    "trust": 0,
-    "dealer": 5,
-    "total": 83
-   },
-   "3703": {
-    "code": "3703",
-    "name": "欣陸",
-    "mkt": "上市",
-    "foreign": 85,
-    "trust": 0,
-    "dealer": -14,
-    "total": 71
-   },
-   "4585": {
-    "code": "4585",
-    "name": "達明",
-    "mkt": "上市",
-    "foreign": 69,
-    "trust": 0,
-    "dealer": -5,
-    "total": 64
-   },
-   "6272": {
-    "code": "6272",
-    "name": "驊陞",
-    "mkt": "上市",
-    "foreign": 61,
-    "trust": 0,
-    "dealer": 2,
-    "total": 63
+    "foreign": 12154,
+    "trust": 260,
+    "dealer": -5585,
+    "total": 6830
    },
    "2885": {
     "code": "2885",
     "name": "元大金",
     "mkt": "上市",
-    "foreign": 1606,
-    "trust": -2150,
-    "dealer": 605,
-    "total": 62
+    "foreign": 6141,
+    "trust": -1473,
+    "dealer": 1672,
+    "total": 6340
    },
-   "7721": {
-    "code": "7721",
-    "name": "微程式",
+   "2881": {
+    "code": "2881",
+    "name": "富邦金",
     "mkt": "上市",
-    "foreign": 54,
+    "foreign": -136,
+    "trust": 2748,
+    "dealer": 3708,
+    "total": 6320
+   },
+   "2337": {
+    "code": "2337",
+    "name": "旺宏",
+    "mkt": "上市",
+    "foreign": 4364,
+    "trust": 457,
+    "dealer": -646,
+    "total": 4175
+   },
+   "2618": {
+    "code": "2618",
+    "name": "長榮航",
+    "mkt": "上市",
+    "foreign": 22901,
+    "trust": -20066,
+    "dealer": 1123,
+    "total": 3959
+   },
+   "2344": {
+    "code": "2344",
+    "name": "華邦電",
+    "mkt": "上市",
+    "foreign": 3102,
+    "trust": 101,
+    "dealer": 420,
+    "total": 3623
+   },
+   "2812": {
+    "code": "2812",
+    "name": "台中銀",
+    "mkt": "上市",
+    "foreign": 3105,
+    "trust": 35,
+    "dealer": -5,
+    "total": 3135
+   },
+   "2301": {
+    "code": "2301",
+    "name": "光寶科",
+    "mkt": "上市",
+    "foreign": 2405,
+    "trust": 570,
+    "dealer": 72,
+    "total": 3047
+   },
+   "1795": {
+    "code": "1795",
+    "name": "美時",
+    "mkt": "上市",
+    "foreign": 1935,
+    "trust": 784,
+    "dealer": 94,
+    "total": 2812
+   },
+   "6285": {
+    "code": "6285",
+    "name": "啟碁",
+    "mkt": "上市",
+    "foreign": -459,
+    "trust": 2792,
+    "dealer": 458,
+    "total": 2791
+   },
+   "4958": {
+    "code": "4958",
+    "name": "臻鼎-KY",
+    "mkt": "上市",
+    "foreign": 2978,
+    "trust": -563,
+    "dealer": 367,
+    "total": 2782
+   },
+   "2610": {
+    "code": "2610",
+    "name": "華航",
+    "mkt": "上市",
+    "foreign": -6232,
+    "trust": 8024,
+    "dealer": 773,
+    "total": 2565
+   },
+   "3231": {
+    "code": "3231",
+    "name": "緯創",
+    "mkt": "上市",
+    "foreign": 8639,
+    "trust": -7834,
+    "dealer": 1747,
+    "total": 2552
+   },
+   "8422": {
+    "code": "8422",
+    "name": "可寧衛*",
+    "mkt": "上市",
+    "foreign": 2237,
     "trust": 0,
-    "dealer": 0,
-    "total": 54
+    "dealer": 58,
+    "total": 2295
    },
-   "4739": {
-    "code": "4739",
-    "name": "康普",
+   "2382": {
+    "code": "2382",
+    "name": "廣達",
     "mkt": "上市",
-    "foreign": 48,
+    "foreign": 268,
+    "trust": 1024,
+    "dealer": 874,
+    "total": 2166
+   },
+   "2548": {
+    "code": "2548",
+    "name": "華固",
+    "mkt": "上市",
+    "foreign": -1673,
+    "trust": 3830,
+    "dealer": -36,
+    "total": 2121
+   },
+   "5388": {
+    "code": "5388",
+    "name": "中磊",
+    "mkt": "上市",
+    "foreign": 1679,
+    "trust": -10,
+    "dealer": 219,
+    "total": 1888
+   },
+   "3045": {
+    "code": "3045",
+    "name": "台灣大",
+    "mkt": "上市",
+    "foreign": 3391,
+    "trust": -2715,
+    "dealer": 1041,
+    "total": 1717
+   },
+   "2376": {
+    "code": "2376",
+    "name": "技嘉",
+    "mkt": "上市",
+    "foreign": -4162,
+    "trust": 5735,
+    "dealer": 14,
+    "total": 1587
+   },
+   "4919": {
+    "code": "4919",
+    "name": "新唐",
+    "mkt": "上市",
+    "foreign": 1422,
+    "trust": -13,
+    "dealer": 161,
+    "total": 1570
+   },
+   "5880": {
+    "code": "5880",
+    "name": "合庫金",
+    "mkt": "上市",
+    "foreign": -134,
+    "trust": 56,
+    "dealer": 1582,
+    "total": 1504
+   },
+   "3715": {
+    "code": "3715",
+    "name": "定穎投控",
+    "mkt": "上市",
+    "foreign": 1036,
     "trust": 0,
-    "dealer": 5,
-    "total": 53
+    "dealer": 443,
+    "total": 1479
    },
-   "6515": {
-    "code": "6515",
-    "name": "穎崴",
+   "2371": {
+    "code": "2371",
+    "name": "大同",
     "mkt": "上市",
-    "foreign": -38,
-    "trust": 89,
+    "foreign": 1268,
+    "trust": 0,
+    "dealer": 196,
+    "total": 1464
+   },
+   "3702": {
+    "code": "3702",
+    "name": "大聯大",
+    "mkt": "上市",
+    "foreign": -13972,
+    "trust": 15482,
+    "dealer": -52,
+    "total": 1458
+   },
+   "2449": {
+    "code": "2449",
+    "name": "京元電子",
+    "mkt": "上市",
+    "foreign": 5486,
+    "trust": -5152,
+    "dealer": 1078,
+    "total": 1413
+   },
+   "2451": {
+    "code": "2451",
+    "name": "創見",
+    "mkt": "上市",
+    "foreign": 426,
+    "trust": 866,
+    "dealer": 14,
+    "total": 1305
+   },
+   "6257": {
+    "code": "6257",
+    "name": "矽格",
+    "mkt": "上市",
+    "foreign": -693,
+    "trust": 1826,
+    "dealer": 115,
+    "total": 1247
+   },
+   "2468": {
+    "code": "2468",
+    "name": "華經",
+    "mkt": "上市",
+    "foreign": 1127,
+    "trust": 0,
+    "dealer": 7,
+    "total": 1134
+   },
+   "1229": {
+    "code": "1229",
+    "name": "聯華",
+    "mkt": "上市",
+    "foreign": -4034,
+    "trust": 5024,
+    "dealer": 57,
+    "total": 1047
+   },
+   "1477": {
+    "code": "1477",
+    "name": "聚陽",
+    "mkt": "上市",
+    "foreign": 191,
+    "trust": 683,
+    "dealer": 140,
+    "total": 1014
+   },
+   "3006": {
+    "code": "3006",
+    "name": "晶豪科",
+    "mkt": "上市",
+    "foreign": 937,
+    "trust": 0,
     "dealer": 2,
-    "total": 53
+    "total": 939
    },
-   "4766": {
-    "code": "4766",
-    "name": "南寶",
+   "2356": {
+    "code": "2356",
+    "name": "英業達",
     "mkt": "上市",
-    "foreign": 39,
+    "foreign": -300,
+    "trust": 295,
+    "dealer": 930,
+    "total": 925
+   },
+   "2454": {
+    "code": "2454",
+    "name": "聯發科",
+    "mkt": "上市",
+    "foreign": 381,
+    "trust": 79,
+    "dealer": 276,
+    "total": 735
+   },
+   "8926": {
+    "code": "8926",
+    "name": "台汽電",
+    "mkt": "上市",
+    "foreign": -3105,
+    "trust": 3793,
+    "dealer": 44,
+    "total": 733
+   },
+   "3450": {
+    "code": "3450",
+    "name": "聯鈞",
+    "mkt": "上市",
+    "foreign": 701,
     "trust": 0,
-    "dealer": 4,
-    "total": 43
+    "dealer": 16,
+    "total": 716
    },
-   "6224": {
-    "code": "6224",
-    "name": "聚鼎",
+   "2395": {
+    "code": "2395",
+    "name": "研華",
     "mkt": "上市",
-    "foreign": 38,
+    "foreign": -13,
+    "trust": 542,
+    "dealer": 107,
+    "total": 637
+   },
+   "2308": {
+    "code": "2308",
+    "name": "台達電",
+    "mkt": "上市",
+    "foreign": 1755,
+    "trust": 330,
+    "dealer": -1454,
+    "total": 631
+   },
+   "2049": {
+    "code": "2049",
+    "name": "上銀",
+    "mkt": "上市",
+    "foreign": 620,
+    "trust": 47,
+    "dealer": -79,
+    "total": 588
+   },
+   "4927": {
+    "code": "4927",
+    "name": "泰鼎-KY",
+    "mkt": "上市",
+    "foreign": 517,
     "trust": 0,
-    "dealer": -1,
-    "total": 37
+    "dealer": 51,
+    "total": 568
    },
-   "6782": {
-    "code": "6782",
-    "name": "視陽",
+   "3583": {
+    "code": "3583",
+    "name": "辛耘",
     "mkt": "上市",
-    "foreign": 32,
+    "foreign": 509,
     "trust": 0,
     "dealer": 3,
-    "total": 35
+    "total": 512
    },
-   "9911": {
-    "code": "9911",
-    "name": "櫻花",
+   "3037": {
+    "code": "3037",
+    "name": "欣興",
     "mkt": "上市",
-    "foreign": 27,
-    "trust": 0,
-    "dealer": 0,
-    "total": 27
+    "foreign": 1362,
+    "trust": -1509,
+    "dealer": 643,
+    "total": 496
    },
-   "9906": {
-    "code": "9906",
-    "name": "欣巴巴",
+   "9933": {
+    "code": "9933",
+    "name": "中鼎",
     "mkt": "上市",
-    "foreign": 23,
+    "foreign": -743,
+    "trust": 1409,
+    "dealer": -190,
+    "total": 476
+   },
+   "1303": {
+    "code": "1303",
+    "name": "南亞",
+    "mkt": "上市",
+    "foreign": -3417,
+    "trust": -22,
+    "dealer": 3911,
+    "total": 472
+   },
+   "6213": {
+    "code": "6213",
+    "name": "聯茂",
+    "mkt": "上市",
+    "foreign": 734,
+    "trust": -323,
+    "dealer": 56,
+    "total": 467
+   },
+   "1513": {
+    "code": "1513",
+    "name": "中興電",
+    "mkt": "上市",
+    "foreign": 210,
+    "trust": 4,
+    "dealer": 213,
+    "total": 427
+   },
+   "3665": {
+    "code": "3665",
+    "name": "貿聯-KY",
+    "mkt": "上市",
+    "foreign": 1428,
+    "trust": -1070,
+    "dealer": 69,
+    "total": 427
+   },
+   "6472": {
+    "code": "6472",
+    "name": "保瑞",
+    "mkt": "上市",
+    "foreign": 147,
+    "trust": 89,
+    "dealer": 176,
+    "total": 413
+   },
+   "4938": {
+    "code": "4938",
+    "name": "和碩",
+    "mkt": "上市",
+    "foreign": -768,
+    "trust": 430,
+    "dealer": 712,
+    "total": 374
+   },
+   "3017": {
+    "code": "3017",
+    "name": "奇鋐",
+    "mkt": "上市",
+    "foreign": -71,
+    "trust": 278,
+    "dealer": 165,
+    "total": 372
+   },
+   "3532": {
+    "code": "3532",
+    "name": "台勝科",
+    "mkt": "上市",
+    "foreign": 165,
+    "trust": 215,
+    "dealer": -11,
+    "total": 369
+   },
+   "3022": {
+    "code": "3022",
+    "name": "威強電",
+    "mkt": "上市",
+    "foreign": 293,
+    "trust": -3,
+    "dealer": 18,
+    "total": 308
+   },
+   "6166": {
+    "code": "6166",
+    "name": "凌華",
+    "mkt": "上市",
+    "foreign": 300,
+    "trust": 1,
+    "dealer": 3,
+    "total": 304
+   },
+   "6669": {
+    "code": "6669",
+    "name": "緯穎",
+    "mkt": "上市",
+    "foreign": -1627,
+    "trust": 1885,
+    "dealer": 38,
+    "total": 295
+   },
+   "4977": {
+    "code": "4977",
+    "name": "眾達-KY",
+    "mkt": "上市",
+    "foreign": 256,
     "trust": 0,
-    "dealer": 0,
-    "total": 23
+    "dealer": 24,
+    "total": 279
+   },
+   "6239": {
+    "code": "6239",
+    "name": "力成",
+    "mkt": "上市",
+    "foreign": 678,
+    "trust": -160,
+    "dealer": -243,
+    "total": 276
+   },
+   "1503": {
+    "code": "1503",
+    "name": "士電",
+    "mkt": "上市",
+    "foreign": 386,
+    "trust": -219,
+    "dealer": 89,
+    "total": 256
+   },
+   "2254": {
+    "code": "2254",
+    "name": "巨鎧精密-創",
+    "mkt": "上市",
+    "foreign": 224,
+    "trust": 0,
+    "dealer": 1,
+    "total": 225
+   },
+   "2345": {
+    "code": "2345",
+    "name": "智邦",
+    "mkt": "上市",
+    "foreign": -642,
+    "trust": 551,
+    "dealer": 313,
+    "total": 222
    },
    "3596": {
     "code": "3596",
     "name": "智易",
     "mkt": "上市",
-    "foreign": -577,
-    "trust": 595,
-    "dealer": 5,
-    "total": 22
+    "foreign": -614,
+    "trust": 818,
+    "dealer": 9,
+    "total": 213
+   },
+   "1597": {
+    "code": "1597",
+    "name": "直得",
+    "mkt": "上市",
+    "foreign": 193,
+    "trust": 0,
+    "dealer": 6,
+    "total": 198
+   },
+   "1711": {
+    "code": "1711",
+    "name": "永光",
+    "mkt": "上市",
+    "foreign": 109,
+    "trust": 0,
+    "dealer": 83,
+    "total": 192
+   },
+   "6672": {
+    "code": "6672",
+    "name": "騰輝電子-KY",
+    "mkt": "上市",
+    "foreign": 107,
+    "trust": 0,
+    "dealer": 80,
+    "total": 187
+   },
+   "1609": {
+    "code": "1609",
+    "name": "大亞",
+    "mkt": "上市",
+    "foreign": -32,
+    "trust": 0,
+    "dealer": 218,
+    "total": 186
+   },
+   "1536": {
+    "code": "1536",
+    "name": "和大",
+    "mkt": "上市",
+    "foreign": 96,
+    "trust": 0,
+    "dealer": 80,
+    "total": 175
+   },
+   "6412": {
+    "code": "6412",
+    "name": "群電",
+    "mkt": "上市",
+    "foreign": 178,
+    "trust": -6,
+    "dealer": 2,
+    "total": 174
+   },
+   "6782": {
+    "code": "6782",
+    "name": "視陽",
+    "mkt": "上市",
+    "foreign": 151,
+    "trust": 0,
+    "dealer": 10,
+    "total": 161
+   },
+   "2539": {
+    "code": "2539",
+    "name": "櫻花建",
+    "mkt": "上市",
+    "foreign": 151,
+    "trust": 0,
+    "dealer": 2,
+    "total": 153
+   },
+   "6442": {
+    "code": "6442",
+    "name": "光聖",
+    "mkt": "上市",
+    "foreign": 182,
+    "trust": -1,
+    "dealer": -32,
+    "total": 149
+   },
+   "2498": {
+    "code": "2498",
+    "name": "宏達電",
+    "mkt": "上市",
+    "foreign": 104,
+    "trust": 1,
+    "dealer": 41,
+    "total": 146
+   },
+   "2375": {
+    "code": "2375",
+    "name": "凱美",
+    "mkt": "上市",
+    "foreign": 143,
+    "trust": 0,
+    "dealer": 0,
+    "total": 143
+   },
+   "3044": {
+    "code": "3044",
+    "name": "健鼎",
+    "mkt": "上市",
+    "foreign": -51,
+    "trust": -15,
+    "dealer": 204,
+    "total": 139
+   },
+   "8046": {
+    "code": "8046",
+    "name": "南電",
+    "mkt": "上市",
+    "foreign": 1013,
+    "trust": -1561,
+    "dealer": 685,
+    "total": 136
+   },
+   "2542": {
+    "code": "2542",
+    "name": "興富發",
+    "mkt": "上市",
+    "foreign": -2647,
+    "trust": 2630,
+    "dealer": 153,
+    "total": 135
+   },
+   "2327": {
+    "code": "2327",
+    "name": "國巨*",
+    "mkt": "上市",
+    "foreign": 3243,
+    "trust": -4184,
+    "dealer": 1076,
+    "total": 135
+   },
+   "3711": {
+    "code": "3711",
+    "name": "日月光投控",
+    "mkt": "上市",
+    "foreign": 1375,
+    "trust": -2164,
+    "dealer": 920,
+    "total": 131
+   },
+   "1519": {
+    "code": "1519",
+    "name": "華城",
+    "mkt": "上市",
+    "foreign": -4,
+    "trust": 44,
+    "dealer": 78,
+    "total": 118
+   },
+   "2101": {
+    "code": "2101",
+    "name": "南港",
+    "mkt": "上市",
+    "foreign": 99,
+    "trust": 0,
+    "dealer": 9,
+    "total": 108
+   },
+   "6243": {
+    "code": "6243",
+    "name": "迅杰",
+    "mkt": "上市",
+    "foreign": 102,
+    "trust": 0,
+    "dealer": 0,
+    "total": 102
    },
    "3535": {
     "code": "3535",
     "name": "晶彩科",
     "mkt": "上市",
-    "foreign": 16,
+    "foreign": 82,
+    "trust": 0,
+    "dealer": 13,
+    "total": 96
+   },
+   "6579": {
+    "code": "6579",
+    "name": "研揚",
+    "mkt": "上市",
+    "foreign": 85,
+    "trust": 0,
+    "dealer": 3,
+    "total": 89
+   },
+   "6235": {
+    "code": "6235",
+    "name": "華孚",
+    "mkt": "上市",
+    "foreign": 88,
+    "trust": 0,
+    "dealer": -1,
+    "total": 88
+   },
+   "6451": {
+    "code": "6451",
+    "name": "訊芯-KY",
+    "mkt": "上市",
+    "foreign": 81,
+    "trust": 0,
+    "dealer": 4,
+    "total": 85
+   },
+   "1476": {
+    "code": "1476",
+    "name": "儒鴻",
+    "mkt": "上市",
+    "foreign": -283,
+    "trust": 271,
+    "dealer": 93,
+    "total": 82
+   },
+   "6515": {
+    "code": "6515",
+    "name": "穎崴",
+    "mkt": "上市",
+    "foreign": 40,
+    "trust": 42,
+    "dealer": -2,
+    "total": 81
+   },
+   "2030": {
+    "code": "2030",
+    "name": "彰源",
+    "mkt": "上市",
+    "foreign": 55,
+    "trust": 0,
+    "dealer": 23,
+    "total": 78
+   },
+   "2501": {
+    "code": "2501",
+    "name": "國建",
+    "mkt": "上市",
+    "foreign": -2006,
+    "trust": 1980,
+    "dealer": 100,
+    "total": 74
+   },
+   "9911": {
+    "code": "9911",
+    "name": "櫻花",
+    "mkt": "上市",
+    "foreign": 56,
+    "trust": -2,
+    "dealer": 19,
+    "total": 73
+   },
+   "3008": {
+    "code": "3008",
+    "name": "大立光",
+    "mkt": "上市",
+    "foreign": 25,
+    "trust": -20,
+    "dealer": 65,
+    "total": 71
+   },
+   "4739": {
+    "code": "4739",
+    "name": "康普",
+    "mkt": "上市",
+    "foreign": 59,
+    "trust": 0,
+    "dealer": 11,
+    "total": 70
+   },
+   "2009": {
+    "code": "2009",
+    "name": "第一銅",
+    "mkt": "上市",
+    "foreign": 64,
     "trust": 0,
     "dealer": 5,
-    "total": 21
+    "total": 70
    },
-   "1436": {
-    "code": "1436",
-    "name": "華友聯",
+   "4720": {
+    "code": "4720",
+    "name": "德淵",
     "mkt": "上市",
-    "foreign": 7,
+    "foreign": 69,
     "trust": 0,
+    "dealer": 0,
+    "total": 69
+   },
+   "3376": {
+    "code": "3376",
+    "name": "新日興",
+    "mkt": "上市",
+    "foreign": -302,
+    "trust": 0,
+    "dealer": 364,
+    "total": 63
+   },
+   "2207": {
+    "code": "2207",
+    "name": "和泰車",
+    "mkt": "上市",
+    "foreign": -88,
+    "trust": 127,
     "dealer": 14,
-    "total": 21
+    "total": 53
    },
-   "2482": {
-    "code": "2482",
-    "name": "連宇",
+   "1708": {
+    "code": "1708",
+    "name": "東鹼",
     "mkt": "上市",
-    "foreign": 18,
+    "foreign": 48,
+    "trust": 0,
+    "dealer": -2,
+    "total": 46
+   },
+   "6272": {
+    "code": "6272",
+    "name": "驊陞",
+    "mkt": "上市",
+    "foreign": 49,
+    "trust": 0,
+    "dealer": -3,
+    "total": 46
+   },
+   "3406": {
+    "code": "3406",
+    "name": "玉晶光",
+    "mkt": "上市",
+    "foreign": -37,
+    "trust": 52,
+    "dealer": 28,
+    "total": 42
+   },
+   "4585": {
+    "code": "4585",
+    "name": "達明",
+    "mkt": "上市",
+    "foreign": 37,
+    "trust": 0,
+    "dealer": 4,
+    "total": 42
+   },
+   "6695": {
+    "code": "6695",
+    "name": "芯鼎",
+    "mkt": "上市",
+    "foreign": 36,
     "trust": 0,
     "dealer": 0,
-    "total": 18
+    "total": 36
    },
-   "3530": {
-    "code": "3530",
-    "name": "晶相光",
+   "6224": {
+    "code": "6224",
+    "name": "聚鼎",
     "mkt": "上市",
-    "foreign": 17,
+    "foreign": 31,
     "trust": 0,
-    "dealer": 0,
-    "total": 17
+    "dealer": 1,
+    "total": 32
    },
-   "1432": {
-    "code": "1432",
-    "name": "大魯閣",
+   "4526": {
+    "code": "4526",
+    "name": "東台",
     "mkt": "上市",
-    "foreign": 16,
+    "foreign": 35,
     "trust": 0,
-    "dealer": 0,
-    "total": 16
+    "dealer": -5,
+    "total": 29
    },
-   "3130": {
-    "code": "3130",
-    "name": "一零四",
+   "1316": {
+    "code": "1316",
+    "name": "上曜",
     "mkt": "上市",
-    "foreign": 16,
+    "foreign": 28,
     "trust": 0,
-    "dealer": 0,
-    "total": 16
-   },
-   "6918": {
-    "code": "6918",
-    "name": "愛派司",
-    "mkt": "上市",
-    "foreign": 11,
-    "trust": 0,
-    "dealer": 2,
-    "total": 13
+    "dealer": -1,
+    "total": 27
    },
    "1806": {
     "code": "1806",
     "name": "冠軍",
     "mkt": "上市",
-    "foreign": 12,
+    "foreign": 26,
     "trust": 0,
     "dealer": 0,
-    "total": 12
+    "total": 26
    },
-   "6133": {
-    "code": "6133",
-    "name": "金橋",
+   "3038": {
+    "code": "3038",
+    "name": "全台",
     "mkt": "上市",
-    "foreign": 10,
+    "foreign": 24,
+    "trust": 0,
+    "dealer": -3,
+    "total": 21
+   },
+   "7788": {
+    "code": "7788",
+    "name": "松川精密",
+    "mkt": "上市",
+    "foreign": -3,
+    "trust": 0,
+    "dealer": 20,
+    "total": 17
+   },
+   "6415": {
+    "code": "6415",
+    "name": "矽力*-KY",
+    "mkt": "上市",
+    "foreign": -76,
+    "trust": 87,
+    "dealer": 5,
+    "total": 16
+   },
+   "2397": {
+    "code": "2397",
+    "name": "友通",
+    "mkt": "上市",
+    "foreign": 16,
+    "trust": 0,
+    "dealer": -1,
+    "total": 15
+   },
+   "3130": {
+    "code": "3130",
+    "name": "一零四",
+    "mkt": "上市",
+    "foreign": 11,
     "trust": 0,
     "dealer": 0,
+    "total": 11
+   },
+   "3661": {
+    "code": "3661",
+    "name": "世芯-KY",
+    "mkt": "上市",
+    "foreign": -159,
+    "trust": 48,
+    "dealer": 121,
     "total": 10
    },
    "6534": {
     "code": "6534",
     "name": "正瀚-創",
     "mkt": "上市",
-    "foreign": 9,
+    "foreign": 11,
     "trust": 0,
     "dealer": -2,
-    "total": 7
+    "total": 9
    },
-   "2030": {
-    "code": "2030",
-    "name": "彰源",
+   "3518": {
+    "code": "3518",
+    "name": "柏騰",
     "mkt": "上市",
-    "foreign": 6,
+    "foreign": -7,
+    "trust": 0,
+    "dealer": 15,
+    "total": 8
+   },
+   "6205": {
+    "code": "6205",
+    "name": "詮欣",
+    "mkt": "上市",
+    "foreign": 8,
     "trust": 0,
     "dealer": 0,
-    "total": 6
+    "total": 8
    },
-   "6794": {
-    "code": "6794",
-    "name": "向榮生技",
+   "4807": {
+    "code": "4807",
+    "name": "日成-KY",
     "mkt": "上市",
-    "foreign": 6,
+    "foreign": 7,
+    "trust": 0,
+    "dealer": 1,
+    "total": 8
+   },
+   "6918": {
+    "code": "6918",
+    "name": "愛派司",
+    "mkt": "上市",
+    "foreign": 8,
     "trust": 0,
     "dealer": 0,
-    "total": 6
+    "total": 8
    },
-   "3607": {
-    "code": "3607",
-    "name": "谷崧",
+   "9906": {
+    "code": "9906",
+    "name": "欣巴巴",
     "mkt": "上市",
-    "foreign": 4,
-    "trust": 0,
-    "dealer": 2,
-    "total": 6
-   },
-   "3038": {
-    "code": "3038",
-    "name": "全台",
-    "mkt": "上市",
-    "foreign": 6,
+    "foreign": 9,
     "trust": 0,
     "dealer": -1,
-    "total": 5
+    "total": 8
+   },
+   "1234": {
+    "code": "1234",
+    "name": "黑松",
+    "mkt": "上市",
+    "foreign": 8,
+    "trust": 0,
+    "dealer": 0,
+    "total": 8
    },
    "5215": {
     "code": "5215",
     "name": "科嘉-KY",
     "mkt": "上市",
-    "foreign": 8,
-    "trust": 0,
-    "dealer": -3,
-    "total": 5
-   },
-   "6243": {
-    "code": "6243",
-    "name": "迅杰",
-    "mkt": "上市",
-    "foreign": 4,
+    "foreign": 6,
     "trust": 0,
     "dealer": 0,
+    "total": 6
+   },
+   "2421": {
+    "code": "2421",
+    "name": "建準",
+    "mkt": "上市",
+    "foreign": -59,
+    "trust": -5,
+    "dealer": 70,
+    "total": 6
+   },
+   "7823": {
+    "code": "7823",
+    "name": "奧義賽博-KY創",
+    "mkt": "上市",
+    "foreign": 5,
+    "trust": 0,
+    "dealer": 0,
+    "total": 5
+   },
+   "6446": {
+    "code": "6446",
+    "name": "藥華藥",
+    "mkt": "上市",
+    "foreign": -126,
+    "trust": 90,
+    "dealer": 40,
     "total": 4
    },
-   "1473": {
-    "code": "1473",
-    "name": "台南",
+   "2524": {
+    "code": "2524",
+    "name": "京城",
+    "mkt": "上市",
+    "foreign": 5,
+    "trust": 0,
+    "dealer": -2,
+    "total": 3
+   },
+   "6655": {
+    "code": "6655",
+    "name": "科定",
     "mkt": "上市",
     "foreign": 3,
     "trust": 0,
     "dealer": 0,
     "total": 3
    },
+   "2227": {
+    "code": "2227",
+    "name": "裕日車",
+    "mkt": "上市",
+    "foreign": 4,
+    "trust": 0,
+    "dealer": -1,
+    "total": 3
+   },
+   "6426": {
+    "code": "6426",
+    "name": "統新",
+    "mkt": "上市",
+    "foreign": 60,
+    "trust": 0,
+    "dealer": -58,
+    "total": 2
+   },
+   "1423": {
+    "code": "1423",
+    "name": "利華",
+    "mkt": "上市",
+    "foreign": 2,
+    "trust": 0,
+    "dealer": 0,
+    "total": 2
+   },
+   "1468": {
+    "code": "1468",
+    "name": "昶和",
+    "mkt": "上市",
+    "foreign": 0,
+    "trust": 0,
+    "dealer": 2,
+    "total": 2
+   },
+   "5283": {
+    "code": "5283",
+    "name": "禾聯碩",
+    "mkt": "上市",
+    "foreign": 2,
+    "trust": 0,
+    "dealer": 0,
+    "total": 2
+   },
+   "1109": {
+    "code": "1109",
+    "name": "信大",
+    "mkt": "上市",
+    "foreign": -3,
+    "trust": 0,
+    "dealer": 4,
+    "total": 1
+   },
    "8464": {
     "code": "8464",
     "name": "億豐",
     "mkt": "上市",
     "foreign": -205,
-    "trust": 208,
-    "dealer": 0,
-    "total": 3
+    "trust": 205,
+    "dealer": 1,
+    "total": 1
    },
-   "6934": {
-    "code": "6934",
-    "name": "心誠鎂",
+   "6958": {
+    "code": "6958",
+    "name": "日盛台駿",
     "mkt": "上市",
     "foreign": 1,
     "trust": 0,
     "dealer": 0,
     "total": 1
    },
-   "1235": {
-    "code": "1235",
-    "name": "興泰",
+   "1512": {
+    "code": "1512",
+    "name": "瑞利",
     "mkt": "上市",
     "foreign": 0,
     "trust": 0,
     "dealer": 0,
     "total": 0
    },
-   "1236": {
-    "code": "1236",
-    "name": "宏亞",
+   "6934": {
+    "code": "6934",
+    "name": "心誠鎂",
+    "mkt": "上市",
+    "foreign": 0,
+    "trust": 0,
+    "dealer": 0,
+    "total": 0
+   },
+   "5906": {
+    "code": "5906",
+    "name": "台南-KY",
+    "mkt": "上市",
+    "foreign": 0,
+    "trust": 0,
+    "dealer": 0,
+    "total": 0
+   },
+   "2482": {
+    "code": "2482",
+    "name": "連宇",
+    "mkt": "上市",
+    "foreign": -1,
+    "trust": 0,
+    "dealer": 0,
+    "total": -1
+   },
+   "3530": {
+    "code": "3530",
+    "name": "晶相光",
     "mkt": "上市",
     "foreign": 0,
     "trust": 0,
     "dealer": -1,
     "total": -1
    },
-   "1512": {
-    "code": "1512",
-    "name": "瑞利",
+   "3308": {
+    "code": "3308",
+    "name": "聯德",
+    "mkt": "上市",
+    "foreign": 2,
+    "trust": 0,
+    "dealer": -3,
+    "total": -1
+   },
+   "9918": {
+    "code": "9918",
+    "name": "欣天然",
     "mkt": "上市",
     "foreign": -1,
     "trust": 0,
     "dealer": 0,
     "total": -1
    },
-   "1558": {
-    "code": "1558",
-    "name": "伸興",
-    "mkt": "上市",
-    "foreign": -1,
-    "trust": 0,
-    "dealer": -1,
-    "total": -2
-   },
-   "1468": {
-    "code": "1468",
-    "name": "昶和",
-    "mkt": "上市",
-    "foreign": -1,
-    "trust": 0,
-    "dealer": -1,
-    "total": -2
-   },
-   "1423": {
-    "code": "1423",
-    "name": "利華",
-    "mkt": "上市",
-    "foreign": -2,
-    "trust": 0,
-    "dealer": 0,
-    "total": -2
-   },
-   "2524": {
-    "code": "2524",
-    "name": "京城",
-    "mkt": "上市",
-    "foreign": -3,
-    "trust": 0,
-    "dealer": 1,
-    "total": -2
-   },
-   "2227": {
-    "code": "2227",
-    "name": "裕日車",
-    "mkt": "上市",
-    "foreign": -2,
-    "trust": 0,
-    "dealer": 0,
-    "total": -2
-   },
-   "9918": {
-    "code": "9918",
-    "name": "欣天然",
+   "1432": {
+    "code": "1432",
+    "name": "大魯閣",
     "mkt": "上市",
     "foreign": -2,
     "trust": 0,
@@ -3871,1778 +4008,1661 @@
     "code": "1516",
     "name": "川飛",
     "mkt": "上市",
-    "foreign": -2,
-    "trust": 0,
-    "dealer": 0,
-    "total": -2
-   },
-   "1109": {
-    "code": "1109",
-    "name": "信大",
-    "mkt": "上市",
-    "foreign": -2,
-    "trust": 0,
-    "dealer": 0,
-    "total": -2
-   },
-   "4994": {
-    "code": "4994",
-    "name": "傳奇",
-    "mkt": "上市",
     "foreign": -3,
     "trust": 0,
     "dealer": 0,
     "total": -3
    },
-   "3308": {
-    "code": "3308",
-    "name": "聯德",
+   "1236": {
+    "code": "1236",
+    "name": "宏亞",
     "mkt": "上市",
-    "foreign": -5,
+    "foreign": -4,
     "trust": 0,
     "dealer": 1,
-    "total": -4
+    "total": -3
    },
-   "6655": {
-    "code": "6655",
-    "name": "科定",
+   "1473": {
+    "code": "1473",
+    "name": "台南",
     "mkt": "上市",
     "foreign": -4,
     "trust": 0,
     "dealer": 0,
     "total": -4
    },
-   "7803": {
-    "code": "7803",
-    "name": "雲象科技-創",
+   "3443": {
+    "code": "3443",
+    "name": "創意",
     "mkt": "上市",
-    "foreign": -3,
-    "trust": 0,
-    "dealer": -2,
-    "total": -5
-   },
-   "3008": {
-    "code": "3008",
-    "name": "大立光",
-    "mkt": "上市",
-    "foreign": -9,
-    "trust": 2,
-    "dealer": 2,
+    "foreign": -69,
+    "trust": 180,
+    "dealer": -118,
     "total": -6
    },
-   "1342": {
-    "code": "1342",
-    "name": "八貫",
+   "2850": {
+    "code": "2850",
+    "name": "新產",
+    "mkt": "上市",
+    "foreign": 480,
+    "trust": -495,
+    "dealer": 9,
+    "total": -6
+   },
+   "2461": {
+    "code": "2461",
+    "name": "光群雷",
     "mkt": "上市",
     "foreign": -6,
     "trust": 0,
     "dealer": 0,
     "total": -6
    },
-   "1234": {
-    "code": "1234",
-    "name": "黑松",
+   "1210": {
+    "code": "1210",
+    "name": "大成",
     "mkt": "上市",
-    "foreign": 0,
-    "trust": 0,
-    "dealer": -7,
-    "total": -7
+    "foreign": -224,
+    "trust": 160,
+    "dealer": 55,
+    "total": -9
    },
-   "6426": {
-    "code": "6426",
-    "name": "統新",
+   "6585": {
+    "code": "6585",
+    "name": "鼎基",
     "mkt": "上市",
-    "foreign": -11,
+    "foreign": -13,
     "trust": 0,
-    "dealer": 2,
-    "total": -8
+    "dealer": 4,
+    "total": -9
    },
    "7689": {
     "code": "7689",
     "name": "大鵬科CLMX",
     "mkt": "上市",
-    "foreign": -4,
+    "foreign": -5,
     "trust": 0,
     "dealer": -5,
-    "total": -9
+    "total": -10
    },
-   "6958": {
-    "code": "6958",
-    "name": "日盛台駿",
+   "6794": {
+    "code": "6794",
+    "name": "向榮生技",
     "mkt": "上市",
-    "foreign": -16,
-    "trust": 0,
-    "dealer": 5,
-    "total": -11
-   },
-   "3702": {
-    "code": "3702",
-    "name": "大聯大",
-    "mkt": "上市",
-    "foreign": -14166,
-    "trust": 13736,
-    "dealer": 418,
-    "total": -11
-   },
-   "6695": {
-    "code": "6695",
-    "name": "芯鼎",
-    "mkt": "上市",
-    "foreign": -18,
+    "foreign": -11,
     "trust": 0,
     "dealer": 0,
+    "total": -11
+   },
+   "2390": {
+    "code": "2390",
+    "name": "云辰",
+    "mkt": "上市",
+    "foreign": -7,
+    "trust": 0,
+    "dealer": -6,
+    "total": -13
+   },
+   "1558": {
+    "code": "1558",
+    "name": "伸興",
+    "mkt": "上市",
+    "foreign": -13,
+    "trust": 0,
+    "dealer": -1,
+    "total": -14
+   },
+   "6658": {
+    "code": "6658",
+    "name": "聯策",
+    "mkt": "上市",
+    "foreign": -17,
+    "trust": 0,
+    "dealer": 1,
+    "total": -15
+   },
+   "4766": {
+    "code": "4766",
+    "name": "南寶",
+    "mkt": "上市",
+    "foreign": -10,
+    "trust": -1,
+    "dealer": -5,
+    "total": -16
+   },
+   "3607": {
+    "code": "3607",
+    "name": "谷崧",
+    "mkt": "上市",
+    "foreign": -13,
+    "trust": 0,
+    "dealer": -5,
     "total": -18
-   },
-   "2461": {
-    "code": "2461",
-    "name": "光群雷",
-    "mkt": "上市",
-    "foreign": 19,
-    "trust": 0,
-    "dealer": -38,
-    "total": -19
-   },
-   "6691": {
-    "code": "6691",
-    "name": "洋基工程",
-    "mkt": "上市",
-    "foreign": -28,
-    "trust": -1,
-    "dealer": 1,
-    "total": -27
-   },
-   "5283": {
-    "code": "5283",
-    "name": "禾聯碩",
-    "mkt": "上市",
-    "foreign": -31,
-    "trust": 0,
-    "dealer": 0,
-    "total": -31
-   },
-   "3705": {
-    "code": "3705",
-    "name": "永信",
-    "mkt": "上市",
-    "foreign": -32,
-    "trust": 0,
-    "dealer": 0,
-    "total": -32
-   },
-   "3653": {
-    "code": "3653",
-    "name": "健策",
-    "mkt": "上市",
-    "foreign": -306,
-    "trust": 267,
-    "dealer": -6,
-    "total": -45
-   },
-   "4720": {
-    "code": "4720",
-    "name": "德淵",
-    "mkt": "上市",
-    "foreign": -49,
-    "trust": 0,
-    "dealer": 2,
-    "total": -47
-   },
-   "2498": {
-    "code": "2498",
-    "name": "宏達電",
-    "mkt": "上市",
-    "foreign": -42,
-    "trust": 0,
-    "dealer": -6,
-    "total": -48
-   },
-   "3406": {
-    "code": "3406",
-    "name": "玉晶光",
-    "mkt": "上市",
-    "foreign": -57,
-    "trust": -35,
-    "dealer": 32,
-    "total": -60
-   },
-   "6451": {
-    "code": "6451",
-    "name": "訊芯-KY",
-    "mkt": "上市",
-    "foreign": -77,
-    "trust": -1,
-    "dealer": 16,
-    "total": -62
-   },
-   "2491": {
-    "code": "2491",
-    "name": "吉祥全",
-    "mkt": "上市",
-    "foreign": -62,
-    "trust": 0,
-    "dealer": 0,
-    "total": -62
-   },
-   "2258": {
-    "code": "2258",
-    "name": "鴻華先進-創",
-    "mkt": "上市",
-    "foreign": -65,
-    "trust": 0,
-    "dealer": -3,
-    "total": -68
-   },
-   "2009": {
-    "code": "2009",
-    "name": "第一銅",
-    "mkt": "上市",
-    "foreign": -54,
-    "trust": 0,
-    "dealer": -14,
-    "total": -68
-   },
-   "1459": {
-    "code": "1459",
-    "name": "聯發",
-    "mkt": "上市",
-    "foreign": -51,
-    "trust": 0,
-    "dealer": -18,
-    "total": -69
-   },
-   "2545": {
-    "code": "2545",
-    "name": "皇翔",
-    "mkt": "上市",
-    "foreign": -50,
-    "trust": 0,
-    "dealer": -22,
-    "total": -72
-   },
-   "9940": {
-    "code": "9940",
-    "name": "信義",
-    "mkt": "上市",
-    "foreign": -82,
-    "trust": 0,
-    "dealer": 1,
-    "total": -81
-   },
-   "7788": {
-    "code": "7788",
-    "name": "松川精密",
-    "mkt": "上市",
-    "foreign": -79,
-    "trust": 0,
-    "dealer": -5,
-    "total": -85
-   },
-   "2530": {
-    "code": "2530",
-    "name": "華建",
-    "mkt": "上市",
-    "foreign": -114,
-    "trust": 0,
-    "dealer": 28,
-    "total": -86
-   },
-   "1316": {
-    "code": "1316",
-    "name": "上曜",
-    "mkt": "上市",
-    "foreign": -101,
-    "trust": 0,
-    "dealer": 0,
-    "total": -101
-   },
-   "1808": {
-    "code": "1808",
-    "name": "潤隆",
-    "mkt": "上市",
-    "foreign": -109,
-    "trust": 0,
-    "dealer": 0,
-    "total": -109
-   },
-   "3017": {
-    "code": "3017",
-    "name": "奇鋐",
-    "mkt": "上市",
-    "foreign": -592,
-    "trust": 499,
-    "dealer": -17,
-    "total": -110
-   },
-   "6177": {
-    "code": "6177",
-    "name": "達麗",
-    "mkt": "上市",
-    "foreign": -86,
-    "trust": 2,
-    "dealer": -27,
-    "total": -111
-   },
-   "9934": {
-    "code": "9934",
-    "name": "成霖",
-    "mkt": "上市",
-    "foreign": -116,
-    "trust": 0,
-    "dealer": -3,
-    "total": -119
-   },
-   "1229": {
-    "code": "1229",
-    "name": "聯華",
-    "mkt": "上市",
-    "foreign": -4367,
-    "trust": 4337,
-    "dealer": -89,
-    "total": -119
-   },
-   "2528": {
-    "code": "2528",
-    "name": "皇普",
-    "mkt": "上市",
-    "foreign": -137,
-    "trust": 0,
-    "dealer": 6,
-    "total": -131
-   },
-   "3518": {
-    "code": "3518",
-    "name": "柏騰",
-    "mkt": "上市",
-    "foreign": -131,
-    "trust": 0,
-    "dealer": 0,
-    "total": -131
-   },
-   "2397": {
-    "code": "2397",
-    "name": "友通",
-    "mkt": "上市",
-    "foreign": -131,
-    "trust": 0,
-    "dealer": 0,
-    "total": -131
    },
    "2520": {
     "code": "2520",
     "name": "冠德",
     "mkt": "上市",
-    "foreign": -119,
+    "foreign": 34,
     "trust": 0,
-    "dealer": -17,
-    "total": -136
-   },
-   "3450": {
-    "code": "3450",
-    "name": "聯鈞",
-    "mkt": "上市",
-    "foreign": 107,
-    "trust": -234,
-    "dealer": -17,
-    "total": -145
-   },
-   "2204": {
-    "code": "2204",
-    "name": "中華",
-    "mkt": "上市",
-    "foreign": -151,
-    "trust": 0,
-    "dealer": 0,
-    "total": -151
-   },
-   "1560": {
-    "code": "1560",
-    "name": "中砂",
-    "mkt": "上市",
-    "foreign": 106,
-    "trust": -300,
-    "dealer": 40,
-    "total": -155
-   },
-   "5531": {
-    "code": "5531",
-    "name": "鄉林",
-    "mkt": "上市",
-    "foreign": -157,
-    "trust": 0,
-    "dealer": 0,
-    "total": -157
-   },
-   "1708": {
-    "code": "1708",
-    "name": "東鹼",
-    "mkt": "上市",
-    "foreign": -159,
-    "trust": 0,
-    "dealer": 0,
-    "total": -159
-   },
-   "6949": {
-    "code": "6949",
-    "name": "沛爾*-創",
-    "mkt": "上市",
-    "foreign": 1984,
-    "trust": -2,
-    "dealer": -2191,
-    "total": -209
-   },
-   "6415": {
-    "code": "6415",
-    "name": "矽力*-KY",
-    "mkt": "上市",
-    "foreign": -225,
-    "trust": -4,
-    "dealer": 19,
-    "total": -210
-   },
-   "1476": {
-    "code": "1476",
-    "name": "儒鴻",
-    "mkt": "上市",
-    "foreign": -762,
-    "trust": 525,
-    "dealer": 21,
-    "total": -217
-   },
-   "3167": {
-    "code": "3167",
-    "name": "大量",
-    "mkt": "上市",
-    "foreign": 389,
-    "trust": -637,
-    "dealer": 25,
-    "total": -224
-   },
-   "2501": {
-    "code": "2501",
-    "name": "國建",
-    "mkt": "上市",
-    "foreign": -2381,
-    "trust": 2238,
-    "dealer": -118,
-    "total": -261
-   },
-   "6442": {
-    "code": "6442",
-    "name": "光聖",
-    "mkt": "上市",
-    "foreign": -278,
-    "trust": 0,
-    "dealer": 15,
-    "total": -263
-   },
-   "6805": {
-    "code": "6805",
-    "name": "富世達",
-    "mkt": "上市",
-    "foreign": -59,
-    "trust": -258,
-    "dealer": 40,
-    "total": -277
-   },
-   "6257": {
-    "code": "6257",
-    "name": "矽格",
-    "mkt": "上市",
-    "foreign": -920,
-    "trust": 529,
-    "dealer": 112,
-    "total": -279
-   },
-   "1103": {
-    "code": "1103",
-    "name": "嘉泥",
-    "mkt": "上市",
-    "foreign": -249,
-    "trust": 0,
-    "dealer": -42,
-    "total": -291
-   },
-   "2383": {
-    "code": "2383",
-    "name": "台光電",
-    "mkt": "上市",
-    "foreign": -570,
-    "trust": 186,
-    "dealer": 85,
-    "total": -299
-   },
-   "3665": {
-    "code": "3665",
-    "name": "貿聯-KY",
-    "mkt": "上市",
-    "foreign": -283,
-    "trust": -146,
-    "dealer": 45,
-    "total": -385
-   },
-   "2360": {
-    "code": "2360",
-    "name": "致茂",
-    "mkt": "上市",
-    "foreign": -472,
-    "trust": 83,
-    "dealer": 0,
-    "total": -389
-   },
-   "6669": {
-    "code": "6669",
-    "name": "緯穎",
-    "mkt": "上市",
-    "foreign": -2376,
-    "trust": 1925,
-    "dealer": 6,
-    "total": -445
-   },
-   "1907": {
-    "code": "1907",
-    "name": "永豐餘",
-    "mkt": "上市",
-    "foreign": -432,
-    "trust": 0,
-    "dealer": -28,
-    "total": -460
-   },
-   "3701": {
-    "code": "3701",
-    "name": "大眾控",
-    "mkt": "上市",
-    "foreign": -496,
-    "trust": 0,
-    "dealer": 16,
-    "total": -479
-   },
-   "2101": {
-    "code": "2101",
-    "name": "南港",
-    "mkt": "上市",
-    "foreign": -495,
-    "trust": 0,
-    "dealer": -17,
-    "total": -511
-   },
-   "6614": {
-    "code": "6614",
-    "name": "資拓宏宇",
-    "mkt": "上市",
-    "foreign": -575,
-    "trust": 0,
-    "dealer": 1,
-    "total": -574
-   },
-   "4919": {
-    "code": "4919",
-    "name": "新唐",
-    "mkt": "上市",
-    "foreign": -943,
-    "trust": -3,
-    "dealer": 354,
-    "total": -591
-   },
-   "8046": {
-    "code": "8046",
-    "name": "南電",
-    "mkt": "上市",
-    "foreign": -289,
-    "trust": -365,
-    "dealer": 10,
-    "total": -644
-   },
-   "2455": {
-    "code": "2455",
-    "name": "全新",
-    "mkt": "上市",
-    "foreign": 665,
-    "trust": -1486,
-    "dealer": 172,
-    "total": -649
-   },
-   "2327": {
-    "code": "2327",
-    "name": "國巨*",
-    "mkt": "上市",
-    "foreign": -345,
-    "trust": -27,
-    "dealer": -305,
-    "total": -677
-   },
-   "6196": {
-    "code": "6196",
-    "name": "帆宣",
-    "mkt": "上市",
-    "foreign": -744,
-    "trust": 33,
-    "dealer": -2,
-    "total": -713
-   },
-   "1303": {
-    "code": "1303",
-    "name": "南亞",
-    "mkt": "上市",
-    "foreign": -1655,
-    "trust": -615,
-    "dealer": 1474,
-    "total": -796
-   },
-   "3189": {
-    "code": "3189",
-    "name": "景碩",
-    "mkt": "上市",
-    "foreign": -1955,
-    "trust": 624,
-    "dealer": 466,
-    "total": -865
-   },
-   "6213": {
-    "code": "6213",
-    "name": "聯茂",
-    "mkt": "上市",
-    "foreign": -947,
-    "trust": -26,
-    "dealer": 29,
-    "total": -944
-   },
-   "2492": {
-    "code": "2492",
-    "name": "華新科",
-    "mkt": "上市",
-    "foreign": -1190,
-    "trust": -5,
-    "dealer": 201,
-    "total": -995
-   },
-   "2890": {
-    "code": "2890",
-    "name": "永豐金",
-    "mkt": "上市",
-    "foreign": -5221,
-    "trust": 3560,
-    "dealer": 216,
-    "total": -1445
-   },
-   "2892": {
-    "code": "2892",
-    "name": "第一金",
-    "mkt": "上市",
-    "foreign": 2863,
-    "trust": -4946,
-    "dealer": 523,
-    "total": -1560
-   },
-   "3026": {
-    "code": "3026",
-    "name": "禾伸堂",
-    "mkt": "上市",
-    "foreign": -1139,
-    "trust": -606,
-    "dealer": 27,
-    "total": -1717
-   },
-   "2812": {
-    "code": "2812",
-    "name": "台中銀",
-    "mkt": "上市",
-    "foreign": -2291,
-    "trust": -10,
-    "dealer": -1,
-    "total": -2302
-   },
-   "1802": {
-    "code": "1802",
-    "name": "台玻",
-    "mkt": "上市",
-    "foreign": -2527,
-    "trust": -3,
-    "dealer": 180,
-    "total": -2351
-   },
-   "2368": {
-    "code": "2368",
-    "name": "金像電",
-    "mkt": "上市",
-    "foreign": -2705,
-    "trust": 212,
-    "dealer": 23,
-    "total": -2471
-   },
-   "2886": {
-    "code": "2886",
-    "name": "兆豐金",
-    "mkt": "上市",
-    "foreign": -1989,
-    "trust": -1707,
-    "dealer": 417,
-    "total": -3279
-   },
-   "2880": {
-    "code": "2880",
-    "name": "華南金",
-    "mkt": "上市",
-    "foreign": 4347,
-    "trust": -8562,
-    "dealer": 373,
-    "total": -3842
+    "dealer": -52,
+    "total": -18
    },
    "1216": {
     "code": "1216",
     "name": "統一",
     "mkt": "上市",
-    "foreign": 644,
-    "trust": -4959,
-    "dealer": 386,
-    "total": -3929
+    "foreign": 3140,
+    "trust": -3700,
+    "dealer": 542,
+    "total": -19
    },
-   "2618": {
-    "code": "2618",
-    "name": "長榮航",
+   "7803": {
+    "code": "7803",
+    "name": "雲象科技-創",
     "mkt": "上市",
-    "foreign": 3282,
-    "trust": -8142,
-    "dealer": 703,
-    "total": -4157
+    "foreign": -21,
+    "trust": 0,
+    "dealer": 2,
+    "total": -19
    },
-   "4958": {
-    "code": "4958",
-    "name": "臻鼎-KY",
+   "2491": {
+    "code": "2491",
+    "name": "吉祥全",
     "mkt": "上市",
-    "foreign": -3924,
-    "trust": -759,
-    "dealer": 230,
-    "total": -4453
+    "foreign": -22,
+    "trust": 0,
+    "dealer": 0,
+    "total": -22
    },
-   "2883": {
-    "code": "2883",
-    "name": "凱基金",
+   "9934": {
+    "code": "9934",
+    "name": "成霖",
     "mkt": "上市",
-    "foreign": -19239,
-    "trust": 10578,
-    "dealer": 605,
-    "total": -8055
+    "foreign": -26,
+    "trust": 0,
+    "dealer": 0,
+    "total": -26
+   },
+   "1436": {
+    "code": "1436",
+    "name": "華友聯",
+    "mkt": "上市",
+    "foreign": -25,
+    "trust": 0,
+    "dealer": -3,
+    "total": -28
+   },
+   "2404": {
+    "code": "2404",
+    "name": "漢唐",
+    "mkt": "上市",
+    "foreign": 37,
+    "trust": -64,
+    "dealer": -7,
+    "total": -34
+   },
+   "7721": {
+    "code": "7721",
+    "name": "微程式",
+    "mkt": "上市",
+    "foreign": -37,
+    "trust": 0,
+    "dealer": 0,
+    "total": -37
+   },
+   "6133": {
+    "code": "6133",
+    "name": "金橋",
+    "mkt": "上市",
+    "foreign": -39,
+    "trust": 0,
+    "dealer": 1,
+    "total": -38
+   },
+   "3705": {
+    "code": "3705",
+    "name": "永信",
+    "mkt": "上市",
+    "foreign": -39,
+    "trust": 0,
+    "dealer": -3,
+    "total": -42
+   },
+   "1459": {
+    "code": "1459",
+    "name": "聯發",
+    "mkt": "上市",
+    "foreign": -41,
+    "trust": 0,
+    "dealer": -3,
+    "total": -44
+   },
+   "1342": {
+    "code": "1342",
+    "name": "八貫",
+    "mkt": "上市",
+    "foreign": -43,
+    "trust": 0,
+    "dealer": -1,
+    "total": -44
+   },
+   "3356": {
+    "code": "3356",
+    "name": "奇偶",
+    "mkt": "上市",
+    "foreign": -48,
+    "trust": 0,
+    "dealer": -1,
+    "total": -49
+   },
+   "6691": {
+    "code": "6691",
+    "name": "洋基工程",
+    "mkt": "上市",
+    "foreign": -75,
+    "trust": 11,
+    "dealer": 6,
+    "total": -58
+   },
+   "2340": {
+    "code": "2340",
+    "name": "台亞",
+    "mkt": "上市",
+    "foreign": -202,
+    "trust": 0,
+    "dealer": 143,
+    "total": -59
+   },
+   "6278": {
+    "code": "6278",
+    "name": "台表科",
+    "mkt": "上市",
+    "foreign": 3145,
+    "trust": -3354,
+    "dealer": 143,
+    "total": -66
+   },
+   "2405": {
+    "code": "2405",
+    "name": "輔信",
+    "mkt": "上市",
+    "foreign": -69,
+    "trust": 0,
+    "dealer": 1,
+    "total": -68
+   },
+   "2545": {
+    "code": "2545",
+    "name": "皇翔",
+    "mkt": "上市",
+    "foreign": -74,
+    "trust": 0,
+    "dealer": 3,
+    "total": -71
+   },
+   "2528": {
+    "code": "2528",
+    "name": "皇普",
+    "mkt": "上市",
+    "foreign": -37,
+    "trust": 0,
+    "dealer": -48,
+    "total": -85
+   },
+   "1103": {
+    "code": "1103",
+    "name": "嘉泥",
+    "mkt": "上市",
+    "foreign": -94,
+    "trust": 0,
+    "dealer": 2,
+    "total": -92
+   },
+   "3051": {
+    "code": "3051",
+    "name": "力特",
+    "mkt": "上市",
+    "foreign": -108,
+    "trust": 0,
+    "dealer": 5,
+    "total": -103
+   },
+   "6805": {
+    "code": "6805",
+    "name": "富世達",
+    "mkt": "上市",
+    "foreign": 669,
+    "trust": -784,
+    "dealer": 12,
+    "total": -103
+   },
+   "6196": {
+    "code": "6196",
+    "name": "帆宣",
+    "mkt": "上市",
+    "foreign": -30,
+    "trust": -74,
+    "dealer": 0,
+    "total": -104
+   },
+   "3550": {
+    "code": "3550",
+    "name": "聯穎",
+    "mkt": "上市",
+    "foreign": -104,
+    "trust": 0,
+    "dealer": -2,
+    "total": -106
+   },
+   "1907": {
+    "code": "1907",
+    "name": "永豐餘",
+    "mkt": "上市",
+    "foreign": -88,
+    "trust": -69,
+    "dealer": 48,
+    "total": -109
+   },
+   "1808": {
+    "code": "1808",
+    "name": "潤隆",
+    "mkt": "上市",
+    "foreign": -116,
+    "trust": 0,
+    "dealer": 7,
+    "total": -109
+   },
+   "1560": {
+    "code": "1560",
+    "name": "中砂",
+    "mkt": "上市",
+    "foreign": 288,
+    "trust": -411,
+    "dealer": 10,
+    "total": -113
+   },
+   "2330": {
+    "code": "2330",
+    "name": "台積電",
+    "mkt": "上市",
+    "foreign": -3230,
+    "trust": 493,
+    "dealer": 2623,
+    "total": -113
+   },
+   "2204": {
+    "code": "2204",
+    "name": "中華",
+    "mkt": "上市",
+    "foreign": -155,
+    "trust": 0,
+    "dealer": 19,
+    "total": -136
+   },
+   "2727": {
+    "code": "2727",
+    "name": "王品",
+    "mkt": "上市",
+    "foreign": -139,
+    "trust": 0,
+    "dealer": 2,
+    "total": -137
+   },
+   "2258": {
+    "code": "2258",
+    "name": "鴻華先進-創",
+    "mkt": "上市",
+    "foreign": -136,
+    "trust": 0,
+    "dealer": -12,
+    "total": -148
+   },
+   "5531": {
+    "code": "5531",
+    "name": "鄉林",
+    "mkt": "上市",
+    "foreign": -175,
+    "trust": 0,
+    "dealer": 2,
+    "total": -173
+   },
+   "3703": {
+    "code": "3703",
+    "name": "欣陸",
+    "mkt": "上市",
+    "foreign": -194,
+    "trust": 0,
+    "dealer": 10,
+    "total": -184
+   },
+   "7765": {
+    "code": "7765",
+    "name": "中華資安",
+    "mkt": "上市",
+    "foreign": -136,
+    "trust": 0,
+    "dealer": -65,
+    "total": -200
+   },
+   "2530": {
+    "code": "2530",
+    "name": "華建",
+    "mkt": "上市",
+    "foreign": -213,
+    "trust": 0,
+    "dealer": 5,
+    "total": -208
+   },
+   "2360": {
+    "code": "2360",
+    "name": "致茂",
+    "mkt": "上市",
+    "foreign": -466,
+    "trust": -47,
+    "dealer": 292,
+    "total": -221
+   },
+   "3653": {
+    "code": "3653",
+    "name": "健策",
+    "mkt": "上市",
+    "foreign": -569,
+    "trust": 237,
+    "dealer": 101,
+    "total": -231
+   },
+   "2368": {
+    "code": "2368",
+    "name": "金像電",
+    "mkt": "上市",
+    "foreign": 1244,
+    "trust": -1708,
+    "dealer": 228,
+    "total": -237
+   },
+   "3701": {
+    "code": "3701",
+    "name": "大眾控",
+    "mkt": "上市",
+    "foreign": -223,
+    "trust": 0,
+    "dealer": -25,
+    "total": -248
+   },
+   "6614": {
+    "code": "6614",
+    "name": "資拓宏宇",
+    "mkt": "上市",
+    "foreign": -209,
+    "trust": 0,
+    "dealer": -42,
+    "total": -251
+   },
+   "6177": {
+    "code": "6177",
+    "name": "達麗",
+    "mkt": "上市",
+    "foreign": -330,
+    "trust": 0,
+    "dealer": 3,
+    "total": -327
+   },
+   "6949": {
+    "code": "6949",
+    "name": "沛爾*-創",
+    "mkt": "上市",
+    "foreign": -333,
+    "trust": 0,
+    "dealer": -6,
+    "total": -339
+   },
+   "1605": {
+    "code": "1605",
+    "name": "華新",
+    "mkt": "上市",
+    "foreign": -1007,
+    "trust": 41,
+    "dealer": 603,
+    "total": -362
+   },
+   "2383": {
+    "code": "2383",
+    "name": "台光電",
+    "mkt": "上市",
+    "foreign": -468,
+    "trust": -40,
+    "dealer": 133,
+    "total": -375
+   },
+   "2455": {
+    "code": "2455",
+    "name": "全新",
+    "mkt": "上市",
+    "foreign": 1120,
+    "trust": -1784,
+    "dealer": 196,
+    "total": -468
+   },
+   "2464": {
+    "code": "2464",
+    "name": "盟立",
+    "mkt": "上市",
+    "foreign": -858,
+    "trust": 80,
+    "dealer": 211,
+    "total": -567
+   },
+   "2408": {
+    "code": "2408",
+    "name": "南亞科",
+    "mkt": "上市",
+    "foreign": -3057,
+    "trust": 86,
+    "dealer": 2382,
+    "total": -588
+   },
+   "2880": {
+    "code": "2880",
+    "name": "華南金",
+    "mkt": "上市",
+    "foreign": 1937,
+    "trust": -6375,
+    "dealer": 3618,
+    "total": -821
+   },
+   "3026": {
+    "code": "3026",
+    "name": "禾伸堂",
+    "mkt": "上市",
+    "foreign": -895,
+    "trust": -23,
+    "dealer": -3,
+    "total": -921
+   },
+   "3167": {
+    "code": "3167",
+    "name": "大量",
+    "mkt": "上市",
+    "foreign": 1,
+    "trust": -930,
+    "dealer": 6,
+    "total": -923
+   },
+   "2323": {
+    "code": "2323",
+    "name": "中環",
+    "mkt": "上市",
+    "foreign": -1278,
+    "trust": 0,
+    "dealer": 249,
+    "total": -1029
+   },
+   "2492": {
+    "code": "2492",
+    "name": "華新科",
+    "mkt": "上市",
+    "foreign": -1632,
+    "trust": 0,
+    "dealer": 337,
+    "total": -1294
+   },
+   "3189": {
+    "code": "3189",
+    "name": "景碩",
+    "mkt": "上市",
+    "foreign": 4210,
+    "trust": -5796,
+    "dealer": 0,
+    "total": -1586
+   },
+   "6505": {
+    "code": "6505",
+    "name": "台塑化",
+    "mkt": "上市",
+    "foreign": 10060,
+    "trust": -11732,
+    "dealer": 23,
+    "total": -1649
+   },
+   "2603": {
+    "code": "2603",
+    "name": "長榮",
+    "mkt": "上市",
+    "foreign": -7961,
+    "trust": 4947,
+    "dealer": 400,
+    "total": -2614
+   },
+   "2615": {
+    "code": "2615",
+    "name": "萬海",
+    "mkt": "上市",
+    "foreign": -3391,
+    "trust": 712,
+    "dealer": -575,
+    "total": -3254
+   },
+   "2630": {
+    "code": "2630",
+    "name": "亞航",
+    "mkt": "上市",
+    "foreign": -3297,
+    "trust": 0,
+    "dealer": 14,
+    "total": -3283
    },
    "2313": {
     "code": "2313",
     "name": "華通",
     "mkt": "上市",
-    "foreign": -14469,
-    "trust": 6012,
-    "dealer": -407,
-    "total": -8864
-   },
-   "3231": {
-    "code": "3231",
-    "name": "緯創",
-    "mkt": "上市",
-    "foreign": -11529,
-    "trust": 1332,
-    "dealer": 457,
-    "total": -9740
+    "foreign": -7056,
+    "trust": 2503,
+    "dealer": 768,
+    "total": -3785
    },
    "2891": {
     "code": "2891",
     "name": "中信金",
     "mkt": "上市",
-    "foreign": 12447,
-    "trust": -54067,
-    "dealer": 1893,
-    "total": -39727
+    "foreign": 28269,
+    "trust": -47762,
+    "dealer": 4343,
+    "total": -15151
+   },
+   "1259": {
+    "code": "1259",
+    "name": "安心",
+    "mkt": "上櫃",
+    "foreign": -3,
+    "trust": 0,
+    "dealer": 4,
+    "total": 1
    },
    "1780": {
     "code": "1780",
     "name": "立弘",
     "mkt": "上櫃",
-    "foreign": -4,
+    "foreign": -14,
     "trust": 0,
     "dealer": 0,
-    "total": -4
+    "total": -14
+   },
+   "1799": {
+    "code": "1799",
+    "name": "易威",
+    "mkt": "上櫃",
+    "foreign": 4,
+    "trust": 0,
+    "dealer": 0,
+    "total": 4
    },
    "1815": {
     "code": "1815",
     "name": "富喬",
     "mkt": "上櫃",
-    "foreign": -1381,
-    "trust": -1025,
-    "dealer": 278,
-    "total": -2128
-   },
-   "2732": {
-    "code": "2732",
-    "name": "六角",
-    "mkt": "上櫃",
-    "foreign": -7,
-    "trust": 0,
-    "dealer": 0,
-    "total": -7
+    "foreign": -1127,
+    "trust": -487,
+    "dealer": 48,
+    "total": -1566
    },
    "3081": {
     "code": "3081",
     "name": "聯亞",
     "mkt": "上櫃",
-    "foreign": -459,
-    "trust": -49,
-    "dealer": 27,
-    "total": -481
+    "foreign": 593,
+    "trust": -1206,
+    "dealer": -37,
+    "total": -650
    },
    "3105": {
     "code": "3105",
     "name": "穩懋",
     "mkt": "上櫃",
-    "foreign": -1118,
-    "trust": 301,
-    "dealer": 221,
-    "total": -596
+    "foreign": -2319,
+    "trust": 1433,
+    "dealer": 510,
+    "total": -376
    },
    "3131": {
     "code": "3131",
     "name": "弘塑",
     "mkt": "上櫃",
-    "foreign": -62,
-    "trust": -57,
-    "dealer": 0,
-    "total": -119
+    "foreign": 120,
+    "trust": -61,
+    "dealer": 1,
+    "total": 60
    },
    "3163": {
     "code": "3163",
     "name": "波若威",
     "mkt": "上櫃",
-    "foreign": -43,
+    "foreign": 324,
     "trust": 0,
-    "dealer": 52,
-    "total": 8
+    "dealer": 5,
+    "total": 329
    },
    "3260": {
     "code": "3260",
     "name": "威剛",
     "mkt": "上櫃",
-    "foreign": -908,
-    "trust": 4745,
-    "dealer": 77,
-    "total": 3915
+    "foreign": 846,
+    "trust": 1442,
+    "dealer": 434,
+    "total": 2722
    },
    "3285": {
     "code": "3285",
     "name": "微端",
     "mkt": "上櫃",
-    "foreign": -23,
+    "foreign": 54,
     "trust": 0,
     "dealer": 1,
-    "total": -23
+    "total": 55
    },
    "3297": {
     "code": "3297",
     "name": "杭特",
     "mkt": "上櫃",
-    "foreign": 26,
+    "foreign": -83,
     "trust": 0,
-    "dealer": 0,
-    "total": 26
-   },
-   "3310": {
-    "code": "3310",
-    "name": "佳穎",
-    "mkt": "上櫃",
-    "foreign": -1,
-    "trust": 0,
-    "dealer": 0,
-    "total": -1
+    "dealer": 1,
+    "total": -82
    },
    "3324": {
     "code": "3324",
     "name": "雙鴻",
     "mkt": "上櫃",
-    "foreign": 698,
-    "trust": 0,
-    "dealer": 119,
-    "total": 816
+    "foreign": -367,
+    "trust": 1,
+    "dealer": -367,
+    "total": -733
    },
    "3363": {
     "code": "3363",
     "name": "上詮",
     "mkt": "上櫃",
-    "foreign": -188,
+    "foreign": 410,
     "trust": 0,
-    "dealer": 5,
-    "total": -183
+    "dealer": 0,
+    "total": 410
    },
    "3402": {
     "code": "3402",
     "name": "漢科",
     "mkt": "上櫃",
-    "foreign": 25,
+    "foreign": 0,
     "trust": 0,
-    "dealer": 0,
-    "total": 25
+    "dealer": 2,
+    "total": 2
    },
    "3491": {
     "code": "3491",
     "name": "昇達科",
     "mkt": "上櫃",
-    "foreign": -138,
-    "trust": 28,
+    "foreign": -225,
+    "trust": -71,
     "dealer": 26,
-    "total": -84
+    "total": -271
    },
    "3529": {
     "code": "3529",
     "name": "力旺",
     "mkt": "上櫃",
-    "foreign": -69,
-    "trust": 16,
-    "dealer": 43,
-    "total": -10
+    "foreign": 295,
+    "trust": 1,
+    "dealer": 48,
+    "total": 343
    },
    "3555": {
     "code": "3555",
     "name": "博士旺",
+    "mkt": "上櫃",
+    "foreign": 24,
+    "trust": 0,
+    "dealer": 1,
+    "total": 25
+   },
+   "3564": {
+    "code": "3564",
+    "name": "其陽",
+    "mkt": "上櫃",
+    "foreign": 444,
+    "trust": 0,
+    "dealer": -1,
+    "total": 444
+   },
+   "3680": {
+    "code": "3680",
+    "name": "家登",
+    "mkt": "上櫃",
+    "foreign": 48,
+    "trust": 0,
+    "dealer": -9,
+    "total": 39
+   },
+   "4113": {
+    "code": "4113",
+    "name": "聯上",
+    "mkt": "上櫃",
+    "foreign": -3,
+    "trust": 0,
+    "dealer": 0,
+    "total": -3
+   },
+   "4129": {
+    "code": "4129",
+    "name": "聯合",
+    "mkt": "上櫃",
+    "foreign": 64,
+    "trust": 0,
+    "dealer": 0,
+    "total": 64
+   },
+   "4153": {
+    "code": "4153",
+    "name": "鈺緯",
+    "mkt": "上櫃",
+    "foreign": 5,
+    "trust": 0,
+    "dealer": 0,
+    "total": 5
+   },
+   "4174": {
+    "code": "4174",
+    "name": "浩鼎",
     "mkt": "上櫃",
     "foreign": 0,
     "trust": 0,
     "dealer": 0,
     "total": 0
    },
-   "3564": {
-    "code": "3564",
-    "name": "其陽",
-    "mkt": "上櫃",
-    "foreign": 39,
-    "trust": 0,
-    "dealer": 0,
-    "total": 39
-   },
-   "3680": {
-    "code": "3680",
-    "name": "家登",
-    "mkt": "上櫃",
-    "foreign": 115,
-    "trust": 0,
-    "dealer": 3,
-    "total": 118
-   },
-   "4113": {
-    "code": "4113",
-    "name": "聯上",
-    "mkt": "上櫃",
-    "foreign": 1,
-    "trust": 0,
-    "dealer": 0,
-    "total": 1
-   },
-   "4129": {
-    "code": "4129",
-    "name": "聯合",
-    "mkt": "上櫃",
-    "foreign": 8,
-    "trust": 0,
-    "dealer": 0,
-    "total": 8
-   },
-   "4153": {
-    "code": "4153",
-    "name": "鈺緯",
-    "mkt": "上櫃",
-    "foreign": 4,
-    "trust": 0,
-    "dealer": -1,
-    "total": 3
-   },
-   "4174": {
-    "code": "4174",
-    "name": "浩鼎",
-    "mkt": "上櫃",
-    "foreign": -34,
-    "trust": 0,
-    "dealer": 0,
-    "total": -34
-   },
    "4541": {
     "code": "4541",
     "name": "晟田",
     "mkt": "上櫃",
-    "foreign": 440,
+    "foreign": 270,
     "trust": 0,
-    "dealer": -31,
-    "total": 409
+    "dealer": 0,
+    "total": 270
    },
    "4903": {
     "code": "4903",
     "name": "聯光通",
     "mkt": "上櫃",
-    "foreign": 349,
+    "foreign": 240,
     "trust": 0,
-    "dealer": 0,
-    "total": 349
+    "dealer": -2,
+    "total": 238
    },
    "4979": {
     "code": "4979",
     "name": "華星光",
     "mkt": "上櫃",
-    "foreign": 150,
-    "trust": 0,
-    "dealer": -1,
-    "total": 149
+    "foreign": 137,
+    "trust": -52,
+    "dealer": 27,
+    "total": 112
    },
    "5013": {
     "code": "5013",
     "name": "強新",
     "mkt": "上櫃",
-    "foreign": -85,
+    "foreign": 305,
     "trust": 0,
-    "dealer": -6,
-    "total": -91
+    "dealer": 0,
+    "total": 305
    },
    "5274": {
     "code": "5274",
     "name": "信驊",
     "mkt": "上櫃",
-    "foreign": -89,
-    "trust": 112,
-    "dealer": 8,
-    "total": 31
+    "foreign": 22,
+    "trust": 26,
+    "dealer": 15,
+    "total": 63
    },
    "5287": {
     "code": "5287",
     "name": "數字",
     "mkt": "上櫃",
-    "foreign": -16,
+    "foreign": -20,
     "trust": 0,
-    "dealer": 1,
-    "total": -16
+    "dealer": 0,
+    "total": -20
    },
    "5289": {
     "code": "5289",
     "name": "宜鼎",
     "mkt": "上櫃",
-    "foreign": 254,
-    "trust": 0,
-    "dealer": -14,
-    "total": 240
+    "foreign": 21,
+    "trust": 1,
+    "dealer": 40,
+    "total": 61
    },
    "5302": {
     "code": "5302",
     "name": "太欣",
     "mkt": "上櫃",
-    "foreign": -17,
+    "foreign": -11,
     "trust": 0,
     "dealer": 0,
-    "total": -17
+    "total": -11
    },
    "5309": {
     "code": "5309",
     "name": "系統電",
     "mkt": "上櫃",
-    "foreign": 685,
+    "foreign": 469,
     "trust": 0,
-    "dealer": 42,
-    "total": 727
+    "dealer": 104,
+    "total": 572
    },
    "5310": {
     "code": "5310",
     "name": "天剛",
+    "mkt": "上櫃",
+    "foreign": 0,
+    "trust": 0,
+    "dealer": 0,
+    "total": 0
+   },
+   "5347": {
+    "code": "5347",
+    "name": "世界",
+    "mkt": "上櫃",
+    "foreign": 1039,
+    "trust": 1423,
+    "dealer": -304,
+    "total": 2157
+   },
+   "5351": {
+    "code": "5351",
+    "name": "鈺創",
+    "mkt": "上櫃",
+    "foreign": 40,
+    "trust": 19,
+    "dealer": 16,
+    "total": 75
+   },
+   "5475": {
+    "code": "5475",
+    "name": "德宏",
+    "mkt": "上櫃",
+    "foreign": -468,
+    "trust": 0,
+    "dealer": 0,
+    "total": -468
+   },
+   "5483": {
+    "code": "5483",
+    "name": "中美晶",
+    "mkt": "上櫃",
+    "foreign": -660,
+    "trust": 377,
+    "dealer": 388,
+    "total": 105
+   },
+   "5490": {
+    "code": "5490",
+    "name": "同亨",
+    "mkt": "上櫃",
+    "foreign": 106,
+    "trust": 0,
+    "dealer": -6,
+    "total": 100
+   },
+   "5508": {
+    "code": "5508",
+    "name": "永信建",
+    "mkt": "上櫃",
+    "foreign": -29,
+    "trust": 0,
+    "dealer": 0,
+    "total": -29
+   },
+   "5523": {
+    "code": "5523",
+    "name": "豐謙",
     "mkt": "上櫃",
     "foreign": 2,
     "trust": 0,
     "dealer": 0,
     "total": 2
    },
-   "5347": {
-    "code": "5347",
-    "name": "世界",
-    "mkt": "上櫃",
-    "foreign": -228,
-    "trust": 882,
-    "dealer": -30,
-    "total": 624
-   },
-   "5351": {
-    "code": "5351",
-    "name": "鈺創",
-    "mkt": "上櫃",
-    "foreign": -166,
-    "trust": 21,
-    "dealer": 24,
-    "total": -121
-   },
-   "5475": {
-    "code": "5475",
-    "name": "德宏",
-    "mkt": "上櫃",
-    "foreign": -126,
-    "trust": 0,
-    "dealer": 0,
-    "total": -126
-   },
-   "5483": {
-    "code": "5483",
-    "name": "中美晶",
-    "mkt": "上櫃",
-    "foreign": -3310,
-    "trust": -72,
-    "dealer": -2,
-    "total": -3384
-   },
-   "5490": {
-    "code": "5490",
-    "name": "同亨",
-    "mkt": "上櫃",
-    "foreign": 79,
-    "trust": 0,
-    "dealer": 10,
-    "total": 89
-   },
-   "5508": {
-    "code": "5508",
-    "name": "永信建",
-    "mkt": "上櫃",
-    "foreign": 13,
-    "trust": 0,
-    "dealer": 0,
-    "total": 13
-   },
-   "5523": {
-    "code": "5523",
-    "name": "豐謙",
-    "mkt": "上櫃",
-    "foreign": 3,
-    "trust": 0,
-    "dealer": 0,
-    "total": 3
-   },
    "5864": {
     "code": "5864",
     "name": "致和證",
     "mkt": "上櫃",
-    "foreign": 143,
+    "foreign": 1368,
     "trust": 0,
     "dealer": 0,
-    "total": 143
+    "total": 1368
+   },
+   "6016": {
+    "code": "6016",
+    "name": "康和證",
+    "mkt": "上櫃",
+    "foreign": 1003,
+    "trust": 0,
+    "dealer": 0,
+    "total": 1003
    },
    "6140": {
     "code": "6140",
     "name": "訊達",
     "mkt": "上櫃",
-    "foreign": 269,
+    "foreign": 255,
     "trust": 0,
     "dealer": 0,
-    "total": 269
+    "total": 255
    },
    "6150": {
     "code": "6150",
     "name": "撼訊",
     "mkt": "上櫃",
-    "foreign": 382,
+    "foreign": -268,
     "trust": 0,
-    "dealer": 52,
-    "total": 434
+    "dealer": 13,
+    "total": -255
    },
    "6171": {
     "code": "6171",
     "name": "大城地產",
+    "mkt": "上櫃",
+    "foreign": -1,
+    "trust": 0,
+    "dealer": 0,
+    "total": -1
+   },
+   "6173": {
+    "code": "6173",
+    "name": "信昌電",
+    "mkt": "上櫃",
+    "foreign": -594,
+    "trust": 0,
+    "dealer": 94,
+    "total": -500
+   },
+   "6186": {
+    "code": "6186",
+    "name": "新潤",
+    "mkt": "上櫃",
+    "foreign": 59,
+    "trust": 0,
+    "dealer": 0,
+    "total": 59
+   },
+   "6187": {
+    "code": "6187",
+    "name": "萬潤",
+    "mkt": "上櫃",
+    "foreign": 17,
+    "trust": -27,
+    "dealer": 7,
+    "total": -3
+   },
+   "6199": {
+    "code": "6199",
+    "name": "天品",
+    "mkt": "上櫃",
+    "foreign": -825,
+    "trust": 0,
+    "dealer": -3,
+    "total": -829
+   },
+   "6241": {
+    "code": "6241",
+    "name": "鑫永洋",
+    "mkt": "上櫃",
+    "foreign": -181,
+    "trust": 0,
+    "dealer": 0,
+    "total": -181
+   },
+   "6245": {
+    "code": "6245",
+    "name": "立端",
+    "mkt": "上櫃",
+    "foreign": -62,
+    "trust": 0,
+    "dealer": 128,
+    "total": 66
+   },
+   "6263": {
+    "code": "6263",
+    "name": "普萊德",
+    "mkt": "上櫃",
+    "foreign": 77,
+    "trust": -1,
+    "dealer": 3,
+    "total": 79
+   },
+   "6274": {
+    "code": "6274",
+    "name": "台燿",
+    "mkt": "上櫃",
+    "foreign": 211,
+    "trust": -23,
+    "dealer": 311,
+    "total": 500
+   },
+   "6435": {
+    "code": "6435",
+    "name": "大中",
+    "mkt": "上櫃",
+    "foreign": 51,
+    "trust": 0,
+    "dealer": 3,
+    "total": 54
+   },
+   "6461": {
+    "code": "6461",
+    "name": "益得",
+    "mkt": "上櫃",
+    "foreign": 1,
+    "trust": 0,
+    "dealer": 0,
+    "total": 1
+   },
+   "6488": {
+    "code": "6488",
+    "name": "環球晶",
+    "mkt": "上櫃",
+    "foreign": -1350,
+    "trust": 751,
+    "dealer": 69,
+    "total": -530
+   },
+   "6590": {
+    "code": "6590",
+    "name": "普鴻",
+    "mkt": "上櫃",
+    "foreign": 53,
+    "trust": 0,
+    "dealer": 5,
+    "total": 58
+   },
+   "6667": {
+    "code": "6667",
+    "name": "信紘科",
+    "mkt": "上櫃",
+    "foreign": -22,
+    "trust": 0,
+    "dealer": -1,
+    "total": -23
+   },
+   "6690": {
+    "code": "6690",
+    "name": "安碁資訊",
+    "mkt": "上櫃",
+    "foreign": -578,
+    "trust": 0,
+    "dealer": 63,
+    "total": -515
+   },
+   "6843": {
+    "code": "6843",
+    "name": "進典",
     "mkt": "上櫃",
     "foreign": 0,
     "trust": 0,
     "dealer": 0,
     "total": 0
    },
-   "6173": {
-    "code": "6173",
-    "name": "信昌電",
-    "mkt": "上櫃",
-    "foreign": -603,
-    "trust": 0,
-    "dealer": 111,
-    "total": -491
-   },
-   "6186": {
-    "code": "6186",
-    "name": "新潤",
-    "mkt": "上櫃",
-    "foreign": 31,
-    "trust": 0,
-    "dealer": -1,
-    "total": 30
-   },
-   "6187": {
-    "code": "6187",
-    "name": "萬潤",
-    "mkt": "上櫃",
-    "foreign": -34,
-    "trust": -71,
-    "dealer": 26,
-    "total": -79
-   },
-   "6199": {
-    "code": "6199",
-    "name": "天品",
-    "mkt": "上櫃",
-    "foreign": 612,
-    "trust": 0,
-    "dealer": 1,
-    "total": 613
-   },
-   "6241": {
-    "code": "6241",
-    "name": "鑫永洋",
-    "mkt": "上櫃",
-    "foreign": -27,
-    "trust": 0,
-    "dealer": -6,
-    "total": -33
-   },
-   "6245": {
-    "code": "6245",
-    "name": "立端",
-    "mkt": "上櫃",
-    "foreign": 140,
-    "trust": 0,
-    "dealer": 721,
-    "total": 860
-   },
-   "6263": {
-    "code": "6263",
-    "name": "普萊德",
-    "mkt": "上櫃",
-    "foreign": 213,
-    "trust": 0,
-    "dealer": 3,
-    "total": 216
-   },
-   "6274": {
-    "code": "6274",
-    "name": "台燿",
-    "mkt": "上櫃",
-    "foreign": 204,
-    "trust": -41,
-    "dealer": 100,
-    "total": 263
-   },
-   "6435": {
-    "code": "6435",
-    "name": "大中",
-    "mkt": "上櫃",
-    "foreign": 29,
-    "trust": 0,
-    "dealer": 4,
-    "total": 34
-   },
-   "6461": {
-    "code": "6461",
-    "name": "益得",
-    "mkt": "上櫃",
-    "foreign": -1,
-    "trust": 0,
-    "dealer": 0,
-    "total": -1
-   },
-   "6488": {
-    "code": "6488",
-    "name": "環球晶",
-    "mkt": "上櫃",
-    "foreign": -1333,
-    "trust": 119,
-    "dealer": 69,
-    "total": -1145
-   },
-   "6568": {
-    "code": "6568",
-    "name": "宏觀",
-    "mkt": "上櫃",
-    "foreign": 17,
-    "trust": 0,
-    "dealer": -7,
-    "total": 10
-   },
-   "6590": {
-    "code": "6590",
-    "name": "普鴻",
-    "mkt": "上櫃",
-    "foreign": 9,
-    "trust": 0,
-    "dealer": 20,
-    "total": 29
-   },
-   "6667": {
-    "code": "6667",
-    "name": "信紘科",
-    "mkt": "上櫃",
-    "foreign": 14,
-    "trust": 0,
-    "dealer": 4,
-    "total": 18
-   },
-   "6690": {
-    "code": "6690",
-    "name": "安碁資訊",
-    "mkt": "上櫃",
-    "foreign": -247,
-    "trust": 0,
-    "dealer": -26,
-    "total": -273
-   },
-   "6843": {
-    "code": "6843",
-    "name": "進典",
-    "mkt": "上櫃",
-    "foreign": -1,
-    "trust": 0,
-    "dealer": 0,
-    "total": -1
-   },
    "6922": {
     "code": "6922",
     "name": "宸曜",
     "mkt": "上櫃",
-    "foreign": 153,
+    "foreign": 52,
     "trust": 0,
-    "dealer": 17,
-    "total": 169
+    "dealer": 0,
+    "total": 51
    },
    "7709": {
     "code": "7709",
     "name": "榮田",
     "mkt": "上櫃",
-    "foreign": 10,
+    "foreign": -5,
     "trust": 0,
     "dealer": 0,
-    "total": 10
+    "total": -5
    },
    "7717": {
     "code": "7717",
     "name": "萊德光電-KY",
     "mkt": "上櫃",
-    "foreign": -158,
-    "trust": 10,
-    "dealer": -19,
-    "total": -167
+    "foreign": -28,
+    "trust": 0,
+    "dealer": 50,
+    "total": 22
+   },
+   "7753": {
+    "code": "7753",
+    "name": "星亞",
+    "mkt": "上櫃",
+    "foreign": -2,
+    "trust": 0,
+    "dealer": 0,
+    "total": -2
    },
    "7828": {
     "code": "7828",
     "name": "創新服務",
     "mkt": "上櫃",
-    "foreign": 12,
+    "foreign": 24,
     "trust": 0,
-    "dealer": 5,
+    "dealer": -6,
     "total": 17
    },
    "8234": {
     "code": "8234",
     "name": "新漢",
     "mkt": "上櫃",
-    "foreign": 924,
+    "foreign": 268,
     "trust": 0,
-    "dealer": -11,
-    "total": 912
+    "dealer": 114,
+    "total": 383
    },
    "8289": {
     "code": "8289",
     "name": "泰藝",
     "mkt": "上櫃",
-    "foreign": 119,
+    "foreign": 41,
     "trust": 0,
-    "dealer": 3,
-    "total": 122
+    "dealer": 4,
+    "total": 45
    },
    "8299": {
     "code": "8299",
     "name": "群聯",
     "mkt": "上櫃",
-    "foreign": -644,
-    "trust": 440,
-    "dealer": -39,
-    "total": -244
+    "foreign": 193,
+    "trust": 450,
+    "dealer": 153,
+    "total": 797
    },
    "8358": {
     "code": "8358",
     "name": "金居",
     "mkt": "上櫃",
-    "foreign": -377,
-    "trust": -333,
-    "dealer": 170,
-    "total": -540
+    "foreign": -26,
+    "trust": 3,
+    "dealer": 749,
+    "total": 726
    },
    "8415": {
     "code": "8415",
     "name": "大國鋼",
     "mkt": "上櫃",
-    "foreign": -116,
-    "trust": 0,
-    "dealer": 0,
-    "total": -116
-   },
-   "8928": {
-    "code": "8928",
-    "name": "鉅明",
-    "mkt": "上櫃",
-    "foreign": 4,
-    "trust": 0,
-    "dealer": -1,
-    "total": 3
+    "foreign": 354,
+    "trust": 88,
+    "dealer": -71,
+    "total": 370
    }
   },
   "topTrustBuy": [
    {
-    "code": "2344",
-    "name": "華邦電",
+    "code": "2887",
+    "name": "台新新光金",
     "mkt": "上市",
-    "foreign": -10153,
-    "trust": 25092,
-    "dealer": 396,
-    "total": 15334
-   },
-   {
-    "code": "3036",
-    "name": "文曄",
-    "mkt": "上市",
-    "foreign": -12139,
-    "trust": 14141,
-    "dealer": -258,
-    "total": 1743
-   },
-   {
-    "code": "3702",
-    "name": "大聯大",
-    "mkt": "上市",
-    "foreign": -14166,
-    "trust": 13736,
-    "dealer": 418,
-    "total": -11
+    "foreign": -33485,
+    "trust": 41385,
+    "dealer": 5200,
+    "total": 13100
    },
    {
     "code": "2883",
     "name": "凱基金",
     "mkt": "上市",
-    "foreign": -19239,
-    "trust": 10578,
-    "dealer": 605,
-    "total": -8055
+    "foreign": -32188,
+    "trust": 40020,
+    "dealer": 4975,
+    "total": 12807
    },
    {
-    "code": "2313",
-    "name": "華通",
+    "code": "3702",
+    "name": "大聯大",
     "mkt": "上市",
-    "foreign": -14469,
-    "trust": 6012,
-    "dealer": -407,
-    "total": -8864
-   },
-   {
-    "code": "2851",
-    "name": "中再保",
-    "mkt": "上市",
-    "foreign": -3447,
-    "trust": 4801,
-    "dealer": -146,
-    "total": 1208
-   },
-   {
-    "code": "3260",
-    "name": "威剛",
-    "mkt": "上櫃",
-    "foreign": -908,
-    "trust": 4745,
-    "dealer": 77,
-    "total": 3915
-   },
-   {
-    "code": "2376",
-    "name": "技嘉",
-    "mkt": "上市",
-    "foreign": -2406,
-    "trust": 4533,
-    "dealer": 36,
-    "total": 2164
-   },
-   {
-    "code": "8926",
-    "name": "台汽電",
-    "mkt": "上市",
-    "foreign": -1170,
-    "trust": 4358,
-    "dealer": 18,
-    "total": 3206
-   },
-   {
-    "code": "1229",
-    "name": "聯華",
-    "mkt": "上市",
-    "foreign": -4367,
-    "trust": 4337,
-    "dealer": -89,
-    "total": -119
-   },
-   {
-    "code": "2027",
-    "name": "大成鋼",
-    "mkt": "上市",
-    "foreign": 1581,
-    "trust": 4248,
-    "dealer": 733,
-    "total": 6562
-   },
-   {
-    "code": "2890",
-    "name": "永豐金",
-    "mkt": "上市",
-    "foreign": -5221,
-    "trust": 3560,
-    "dealer": 216,
-    "total": -1445
-   },
-   {
-    "code": "2884",
-    "name": "玉山金",
-    "mkt": "上市",
-    "foreign": -5844,
-    "trust": 3454,
-    "dealer": 411,
-    "total": -1978
-   },
-   {
-    "code": "2548",
-    "name": "華固",
-    "mkt": "上市",
-    "foreign": -1435,
-    "trust": 3219,
-    "dealer": -12,
-    "total": 1771
+    "foreign": -13972,
+    "trust": 15482,
+    "dealer": -52,
+    "total": 1458
    },
    {
     "code": "2610",
     "name": "華航",
     "mkt": "上市",
-    "foreign": 660,
-    "trust": 2884,
-    "dealer": 33,
-    "total": 3578
+    "foreign": -6232,
+    "trust": 8024,
+    "dealer": 773,
+    "total": 2565
+   },
+   {
+    "code": "2890",
+    "name": "永豐金",
+    "mkt": "上市",
+    "foreign": -26191,
+    "trust": 8008,
+    "dealer": 6280,
+    "total": -11903
+   },
+   {
+    "code": "3036",
+    "name": "文曄",
+    "mkt": "上市",
+    "foreign": -7826,
+    "trust": 7221,
+    "dealer": 154,
+    "total": -451
+   },
+   {
+    "code": "2376",
+    "name": "技嘉",
+    "mkt": "上市",
+    "foreign": -4162,
+    "trust": 5735,
+    "dealer": 14,
+    "total": 1587
+   },
+   {
+    "code": "2851",
+    "name": "中再保",
+    "mkt": "上市",
+    "foreign": -4494,
+    "trust": 5661,
+    "dealer": 164,
+    "total": 1332
+   },
+   {
+    "code": "1229",
+    "name": "聯華",
+    "mkt": "上市",
+    "foreign": -4034,
+    "trust": 5024,
+    "dealer": 57,
+    "total": 1047
+   },
+   {
+    "code": "2603",
+    "name": "長榮",
+    "mkt": "上市",
+    "foreign": -7961,
+    "trust": 4947,
+    "dealer": 400,
+    "total": -2614
+   },
+   {
+    "code": "2027",
+    "name": "大成鋼",
+    "mkt": "上市",
+    "foreign": -4396,
+    "trust": 4639,
+    "dealer": 170,
+    "total": 413
    },
    {
     "code": "0050",
     "name": "元大台灣50",
     "mkt": "上市",
-    "foreign": 8560,
-    "trust": 2760,
-    "dealer": 9399,
-    "total": 20719
+    "foreign": -21682,
+    "trust": 4190,
+    "dealer": -45525,
+    "total": -63017
+   },
+   {
+    "code": "2548",
+    "name": "華固",
+    "mkt": "上市",
+    "foreign": -1673,
+    "trust": 3830,
+    "dealer": -36,
+    "total": 2121
+   },
+   {
+    "code": "8926",
+    "name": "台汽電",
+    "mkt": "上市",
+    "foreign": -3105,
+    "trust": 3793,
+    "dealer": 44,
+    "total": 733
+   },
+   {
+    "code": "2412",
+    "name": "中華電",
+    "mkt": "上市",
+    "foreign": -3494,
+    "trust": 3666,
+    "dealer": 976,
+    "total": 1148
    },
    {
     "code": "2609",
     "name": "陽明",
     "mkt": "上市",
-    "foreign": 6115,
-    "trust": 2721,
-    "dealer": 169,
-    "total": 9006
+    "foreign": -2886,
+    "trust": 3571,
+    "dealer": -597,
+    "total": 88
    },
    {
-    "code": "2501",
-    "name": "國建",
+    "code": "2884",
+    "name": "玉山金",
     "mkt": "上市",
-    "foreign": -2381,
-    "trust": 2238,
-    "dealer": -118,
-    "total": -261
+    "foreign": -6589,
+    "trust": 3528,
+    "dealer": 4184,
+    "total": 1123
    },
    {
-    "code": "3005",
-    "name": "神基",
+    "code": "1802",
+    "name": "台玻",
     "mkt": "上市",
-    "foreign": -1570,
-    "trust": 2198,
-    "dealer": -7,
-    "total": 621
+    "foreign": 4797,
+    "trust": 2883,
+    "dealer": 111,
+    "total": 7791
    },
    {
-    "code": "2382",
-    "name": "廣達",
+    "code": "6285",
+    "name": "啟碁",
     "mkt": "上市",
-    "foreign": -929,
-    "trust": 2096,
-    "dealer": -19,
-    "total": 1149
-   }
-  ],
-  "topForeignBuy": [
-   {
-    "code": "2891",
-    "name": "中信金",
-    "mkt": "上市",
-    "foreign": 12447,
-    "trust": -54067,
-    "dealer": 1893,
-    "total": -39727
-   },
-   {
-    "code": "8932",
-    "name": "智通*",
-    "mkt": "上櫃",
-    "foreign": 9341,
-    "trust": 0,
-    "dealer": -997,
-    "total": 8343
-   },
-   {
-    "code": "0050",
-    "name": "元大台灣50",
-    "mkt": "上市",
-    "foreign": 8560,
-    "trust": 2760,
-    "dealer": 9399,
-    "total": 20719
-   },
-   {
-    "code": "1402",
-    "name": "遠東新",
-    "mkt": "上市",
-    "foreign": 8162,
-    "trust": -10506,
-    "dealer": 395,
-    "total": -1950
-   },
-   {
-    "code": "2609",
-    "name": "陽明",
-    "mkt": "上市",
-    "foreign": 6115,
-    "trust": 2721,
-    "dealer": 169,
-    "total": 9006
-   },
-   {
-    "code": "2801",
-    "name": "彰銀",
-    "mkt": "上市",
-    "foreign": 5958,
-    "trust": -9017,
-    "dealer": 62,
-    "total": -2996
-   },
-   {
-    "code": "2633",
-    "name": "台灣高鐵",
-    "mkt": "上市",
-    "foreign": 5571,
-    "trust": -3064,
-    "dealer": 0,
-    "total": 2507
-   },
-   {
-    "code": "2615",
-    "name": "萬海",
-    "mkt": "上市",
-    "foreign": 5144,
-    "trust": -239,
-    "dealer": 191,
-    "total": 5096
+    "foreign": -459,
+    "trust": 2792,
+    "dealer": 458,
+    "total": 2791
    },
    {
     "code": "2881",
     "name": "富邦金",
     "mkt": "上市",
-    "foreign": 4902,
-    "trust": 955,
-    "dealer": -801,
-    "total": 5055
+    "foreign": -136,
+    "trust": 2748,
+    "dealer": 3708,
+    "total": 6320
+   }
+  ],
+  "topForeignBuy": [
+   {
+    "code": "2409",
+    "name": "友達",
+    "mkt": "上市",
+    "foreign": 33379,
+    "trust": 1,
+    "dealer": 5681,
+    "total": 39061
    },
    {
-    "code": "2317",
-    "name": "鴻海",
+    "code": "2891",
+    "name": "中信金",
     "mkt": "上市",
-    "foreign": 4636,
-    "trust": 67,
-    "dealer": 733,
-    "total": 5435
-   },
-   {
-    "code": "0056",
-    "name": "元大高股息",
-    "mkt": "上市",
-    "foreign": 4353,
-    "trust": 0,
-    "dealer": -7570,
-    "total": -3217
-   },
-   {
-    "code": "2880",
-    "name": "華南金",
-    "mkt": "上市",
-    "foreign": 4347,
-    "trust": -8562,
-    "dealer": 373,
-    "total": -3842
-   },
-   {
-    "code": "2464",
-    "name": "盟立",
-    "mkt": "上市",
-    "foreign": 4009,
-    "trust": 20,
-    "dealer": 22,
-    "total": 4051
-   },
-   {
-    "code": "3704",
-    "name": "合勤控",
-    "mkt": "上市",
-    "foreign": 3988,
-    "trust": 0,
-    "dealer": -34,
-    "total": 3953
-   },
-   {
-    "code": "3706",
-    "name": "神達",
-    "mkt": "上市",
-    "foreign": 3939,
-    "trust": 425,
-    "dealer": 21,
-    "total": 4385
-   },
-   {
-    "code": "3045",
-    "name": "台灣大",
-    "mkt": "上市",
-    "foreign": 3518,
-    "trust": -3254,
-    "dealer": 342,
-    "total": 606
+    "foreign": 28269,
+    "trust": -47762,
+    "dealer": 4343,
+    "total": -15151
    },
    {
     "code": "2618",
     "name": "長榮航",
     "mkt": "上市",
-    "foreign": 3282,
-    "trust": -8142,
-    "dealer": 703,
-    "total": -4157
+    "foreign": 22901,
+    "trust": -20066,
+    "dealer": 1123,
+    "total": 3959
+   },
+   {
+    "code": "3481",
+    "name": "群創",
+    "mkt": "上市",
+    "foreign": 19993,
+    "trust": 29,
+    "dealer": 1461,
+    "total": 21484
+   },
+   {
+    "code": "2303",
+    "name": "聯電",
+    "mkt": "上市",
+    "foreign": 17684,
+    "trust": -2817,
+    "dealer": 1032,
+    "total": 15899
+   },
+   {
+    "code": "6770",
+    "name": "力積電",
+    "mkt": "上市",
+    "foreign": 12511,
+    "trust": -203,
+    "dealer": -1302,
+    "total": 11006
+   },
+   {
+    "code": "2317",
+    "name": "鴻海",
+    "mkt": "上市",
+    "foreign": 12154,
+    "trust": 260,
+    "dealer": -5585,
+    "total": 6830
+   },
+   {
+    "code": "1402",
+    "name": "遠東新",
+    "mkt": "上市",
+    "foreign": 11257,
+    "trust": -12764,
+    "dealer": 89,
+    "total": -1417
+   },
+   {
+    "code": "6505",
+    "name": "台塑化",
+    "mkt": "上市",
+    "foreign": 10060,
+    "trust": -11732,
+    "dealer": 23,
+    "total": -1649
+   },
+   {
+    "code": "3231",
+    "name": "緯創",
+    "mkt": "上市",
+    "foreign": 8639,
+    "trust": -7834,
+    "dealer": 1747,
+    "total": 2552
+   },
+   {
+    "code": "2801",
+    "name": "彰銀",
+    "mkt": "上市",
+    "foreign": 7301,
+    "trust": -5373,
+    "dealer": 548,
+    "total": 2475
+   },
+   {
+    "code": "2885",
+    "name": "元大金",
+    "mkt": "上市",
+    "foreign": 6141,
+    "trust": -1473,
+    "dealer": 1672,
+    "total": 6340
+   },
+   {
+    "code": "1301",
+    "name": "台塑",
+    "mkt": "上市",
+    "foreign": 5776,
+    "trust": -8551,
+    "dealer": -478,
+    "total": -3253
+   },
+   {
+    "code": "2449",
+    "name": "京元電子",
+    "mkt": "上市",
+    "foreign": 5486,
+    "trust": -5152,
+    "dealer": 1078,
+    "total": 1413
+   },
+   {
+    "code": "4763",
+    "name": "材料*-KY",
+    "mkt": "上市",
+    "foreign": 5325,
+    "trust": -3897,
+    "dealer": -29,
+    "total": 1399
+   },
+   {
+    "code": "3035",
+    "name": "智原",
+    "mkt": "上市",
+    "foreign": 4969,
+    "trust": 0,
+    "dealer": 242,
+    "total": 5211
+   },
+   {
+    "code": "1802",
+    "name": "台玻",
+    "mkt": "上市",
+    "foreign": 4797,
+    "trust": 2883,
+    "dealer": 111,
+    "total": 7791
    },
    {
     "code": "4915",
     "name": "致伸",
     "mkt": "上市",
-    "foreign": 2940,
-    "trust": -3203,
-    "dealer": 7,
-    "total": -256
+    "foreign": 4461,
+    "trust": -4224,
+    "dealer": -15,
+    "total": 222
    },
    {
-    "code": "2892",
-    "name": "第一金",
+    "code": "2337",
+    "name": "旺宏",
     "mkt": "上市",
-    "foreign": 2863,
-    "trust": -4946,
-    "dealer": 523,
-    "total": -1560
+    "foreign": 4364,
+    "trust": 457,
+    "dealer": -646,
+    "total": 4175
    },
    {
-    "code": "2301",
-    "name": "光寶科",
+    "code": "3189",
+    "name": "景碩",
     "mkt": "上市",
-    "foreign": 2764,
-    "trust": 382,
-    "dealer": 28,
-    "total": 3174
+    "foreign": 4210,
+    "trust": -5796,
+    "dealer": 0,
+    "total": -1586
    }
   ],
   "topTrustSell": [
@@ -5650,183 +5670,183 @@
     "code": "2891",
     "name": "中信金",
     "mkt": "上市",
-    "foreign": 12447,
-    "trust": -54067,
-    "dealer": 1893,
-    "total": -39727
-   },
-   {
-    "code": "2845",
-    "name": "遠東銀",
-    "mkt": "上市",
-    "foreign": 1164,
-    "trust": -11510,
-    "dealer": 0,
-    "total": -10346
-   },
-   {
-    "code": "1402",
-    "name": "遠東新",
-    "mkt": "上市",
-    "foreign": 8162,
-    "trust": -10506,
-    "dealer": 395,
-    "total": -1950
-   },
-   {
-    "code": "2801",
-    "name": "彰銀",
-    "mkt": "上市",
-    "foreign": 5958,
-    "trust": -9017,
-    "dealer": 62,
-    "total": -2996
-   },
-   {
-    "code": "2880",
-    "name": "華南金",
-    "mkt": "上市",
-    "foreign": 4347,
-    "trust": -8562,
-    "dealer": 373,
-    "total": -3842
+    "foreign": 28269,
+    "trust": -47762,
+    "dealer": 4343,
+    "total": -15151
    },
    {
     "code": "2618",
     "name": "長榮航",
     "mkt": "上市",
-    "foreign": 3282,
-    "trust": -8142,
-    "dealer": 703,
-    "total": -4157
+    "foreign": 22901,
+    "trust": -20066,
+    "dealer": 1123,
+    "total": 3959
    },
    {
-    "code": "1216",
-    "name": "統一",
+    "code": "1402",
+    "name": "遠東新",
     "mkt": "上市",
-    "foreign": 644,
-    "trust": -4959,
-    "dealer": 386,
-    "total": -3929
+    "foreign": 11257,
+    "trust": -12764,
+    "dealer": 89,
+    "total": -1417
    },
    {
-    "code": "2892",
-    "name": "第一金",
+    "code": "6505",
+    "name": "台塑化",
     "mkt": "上市",
-    "foreign": 2863,
-    "trust": -4946,
-    "dealer": 523,
-    "total": -1560
+    "foreign": 10060,
+    "trust": -11732,
+    "dealer": 23,
+    "total": -1649
    },
    {
-    "code": "3045",
-    "name": "台灣大",
+    "code": "2845",
+    "name": "遠東銀",
     "mkt": "上市",
-    "foreign": 3518,
-    "trust": -3254,
-    "dealer": 342,
-    "total": 606
+    "foreign": 2903,
+    "trust": -10232,
+    "dealer": 128,
+    "total": -7201
    },
    {
-    "code": "2903",
-    "name": "遠百",
+    "code": "1301",
+    "name": "台塑",
     "mkt": "上市",
-    "foreign": 460,
-    "trust": -3244,
-    "dealer": -64,
-    "total": -2848
-   }
-  ],
-  "topForeignSell": [
-   {
-    "code": "2883",
-    "name": "凱基金",
-    "mkt": "上市",
-    "foreign": -19239,
-    "trust": 10578,
-    "dealer": 605,
-    "total": -8055
-   },
-   {
-    "code": "2313",
-    "name": "華通",
-    "mkt": "上市",
-    "foreign": -14469,
-    "trust": 6012,
-    "dealer": -407,
-    "total": -8864
-   },
-   {
-    "code": "3702",
-    "name": "大聯大",
-    "mkt": "上市",
-    "foreign": -14166,
-    "trust": 13736,
-    "dealer": 418,
-    "total": -11
-   },
-   {
-    "code": "3036",
-    "name": "文曄",
-    "mkt": "上市",
-    "foreign": -12139,
-    "trust": 14141,
-    "dealer": -258,
-    "total": 1743
+    "foreign": 5776,
+    "trust": -8551,
+    "dealer": -478,
+    "total": -3253
    },
    {
     "code": "3231",
     "name": "緯創",
     "mkt": "上市",
-    "foreign": -11529,
-    "trust": 1332,
-    "dealer": 457,
-    "total": -9740
+    "foreign": 8639,
+    "trust": -7834,
+    "dealer": 1747,
+    "total": 2552
    },
    {
-    "code": "2344",
-    "name": "華邦電",
+    "code": "2880",
+    "name": "華南金",
     "mkt": "上市",
-    "foreign": -10153,
-    "trust": 25092,
-    "dealer": 396,
-    "total": 15334
+    "foreign": 1937,
+    "trust": -6375,
+    "dealer": 3618,
+    "total": -821
    },
    {
-    "code": "3481",
-    "name": "群創",
+    "code": "3189",
+    "name": "景碩",
     "mkt": "上市",
-    "foreign": -10078,
-    "trust": 166,
-    "dealer": -863,
-    "total": -10775
+    "foreign": 4210,
+    "trust": -5796,
+    "dealer": 0,
+    "total": -1586
    },
    {
-    "code": "2409",
-    "name": "友達",
+    "code": "2801",
+    "name": "彰銀",
     "mkt": "上市",
-    "foreign": -9938,
-    "trust": 219,
-    "dealer": -666,
-    "total": -10385
+    "foreign": 7301,
+    "trust": -5373,
+    "dealer": 548,
+    "total": 2475
+   }
+  ],
+  "topForeignSell": [
+   {
+    "code": "2887",
+    "name": "台新新光金",
+    "mkt": "上市",
+    "foreign": -33485,
+    "trust": 41385,
+    "dealer": 5200,
+    "total": 13100
    },
    {
-    "code": "5880",
-    "name": "合庫金",
+    "code": "2883",
+    "name": "凱基金",
     "mkt": "上市",
-    "foreign": -7771,
-    "trust": -25,
-    "dealer": 328,
-    "total": -7468
+    "foreign": -32188,
+    "trust": 40020,
+    "dealer": 4975,
+    "total": 12807
    },
    {
-    "code": "2834",
-    "name": "臺企銀",
+    "code": "2890",
+    "name": "永豐金",
     "mkt": "上市",
-    "foreign": -6306,
-    "trust": -53,
-    "dealer": -36,
-    "total": -6395
+    "foreign": -26191,
+    "trust": 8008,
+    "dealer": 6280,
+    "total": -11903
+   },
+   {
+    "code": "0050",
+    "name": "元大台灣50",
+    "mkt": "上市",
+    "foreign": -21682,
+    "trust": 4190,
+    "dealer": -45525,
+    "total": -63017
+   },
+   {
+    "code": "3702",
+    "name": "大聯大",
+    "mkt": "上市",
+    "foreign": -13972,
+    "trust": 15482,
+    "dealer": -52,
+    "total": 1458
+   },
+   {
+    "code": "2603",
+    "name": "長榮",
+    "mkt": "上市",
+    "foreign": -7961,
+    "trust": 4947,
+    "dealer": 400,
+    "total": -2614
+   },
+   {
+    "code": "3036",
+    "name": "文曄",
+    "mkt": "上市",
+    "foreign": -7826,
+    "trust": 7221,
+    "dealer": 154,
+    "total": -451
+   },
+   {
+    "code": "2313",
+    "name": "華通",
+    "mkt": "上市",
+    "foreign": -7056,
+    "trust": 2503,
+    "dealer": 768,
+    "total": -3785
+   },
+   {
+    "code": "5314",
+    "name": "世紀*",
+    "mkt": "上櫃",
+    "foreign": -6692,
+    "trust": 0,
+    "dealer": 386,
+    "total": -6307
+   },
+   {
+    "code": "2884",
+    "name": "玉山金",
+    "mkt": "上市",
+    "foreign": -6589,
+    "trust": 3528,
+    "dealer": 4184,
+    "total": 1123
    }
   ],
   "tpexFields": [
@@ -5864,9 +5884,9 @@
    "reg": "美",
    "ok": true,
    "date": "2026-12-17",
-   "last": 80.4,
-   "chg": 2.63,
-   "chg5": -1.84,
+   "last": 80.61,
+   "chg": 2.9,
+   "chg5": -1.59,
    "stateTxt": "收盤"
   },
   {
@@ -5875,9 +5895,9 @@
    "reg": "歐",
    "ok": true,
    "date": "2026-12-17",
-   "last": 87.23,
-   "chg": 1.22,
-   "chg5": -3.27,
+   "last": 87.45,
+   "chg": 1.47,
+   "chg5": -3.03,
    "stateTxt": "收盤"
   },
   {
@@ -5885,10 +5905,10 @@
    "name": "埃克森美孚",
    "reg": "美",
    "ok": true,
-   "date": "2026-12-16",
-   "last": 146.9,
-   "chg": 0.18,
-   "chg5": -10.05,
+   "date": "2026-12-17",
+   "last": 150.13,
+   "chg": 2.2,
+   "chg5": -6.76,
    "stateTxt": "收盤"
   },
   {
@@ -5896,10 +5916,10 @@
    "name": "雪佛龍",
    "reg": "美",
    "ok": true,
-   "date": "2026-12-16",
-   "last": 192.81,
-   "chg": 0.73,
-   "chg5": -9.21,
+   "date": "2026-12-17",
+   "last": 196.74,
+   "chg": 2.04,
+   "chg5": -6.35,
    "stateTxt": "收盤"
   },
   {
@@ -5907,10 +5927,10 @@
    "name": "達美航空",
    "reg": "美",
    "ok": true,
-   "date": "2026-12-16",
-   "last": 79.4,
-   "chg": -1.21,
-   "chg5": -3.34,
+   "date": "2026-12-17",
+   "last": 80.11,
+   "chg": 0.89,
+   "chg5": -0.06,
    "stateTxt": "收盤"
   },
   {
@@ -5918,10 +5938,10 @@
    "name": "聯合航空",
    "reg": "美",
    "ok": true,
-   "date": "2026-12-16",
-   "last": 104.75,
-   "chg": -3.04,
-   "chg5": -1.48,
+   "date": "2026-12-17",
+   "last": 105.2,
+   "chg": 0.43,
+   "chg5": 2.99,
    "stateTxt": "收盤"
   },
   {
@@ -5941,9 +5961,9 @@
    "reg": "美",
    "ok": true,
    "date": "2026-12-17",
-   "last": 5.48,
-   "chg": 4.86,
-   "chg5": 0.03,
+   "last": 5.45,
+   "chg": 4.41,
+   "chg5": -0.4,
    "stateTxt": "收盤"
   },
   {
@@ -5951,10 +5971,10 @@
    "name": "自由港麥克墨蘭",
    "reg": "美",
    "ok": true,
-   "date": "2026-12-16",
-   "last": 48.11,
-   "chg": 0.67,
-   "chg5": -10.73,
+   "date": "2026-12-17",
+   "last": 50.49,
+   "chg": 4.95,
+   "chg5": -1.69,
    "stateTxt": "收盤"
   },
   {
@@ -5962,10 +5982,10 @@
    "name": "南方銅業",
    "reg": "美",
    "ok": true,
-   "date": "2026-12-16",
-   "last": 133.9,
-   "chg": 0.68,
-   "chg5": -11.88,
+   "date": "2026-12-17",
+   "last": 139.35,
+   "chg": 4.07,
+   "chg5": -3.4,
    "stateTxt": "收盤"
   },
   {
@@ -5984,10 +6004,10 @@
    "name": "Quanta Services",
    "reg": "美",
    "ok": true,
-   "date": "2026-12-16",
-   "last": 606.01,
-   "chg": 4.25,
-   "chg5": -5.36,
+   "date": "2026-12-17",
+   "last": 652.51,
+   "chg": 7.67,
+   "chg5": 9.01,
    "stateTxt": "收盤"
   },
   {
@@ -5995,10 +6015,10 @@
    "name": "Hubbell",
    "reg": "美",
    "ok": true,
-   "date": "2026-12-16",
-   "last": 420.43,
-   "chg": 2.07,
-   "chg5": -4.98,
+   "date": "2026-12-17",
+   "last": 428.01,
+   "chg": 1.8,
+   "chg5": 2.28,
    "stateTxt": "收盤"
   },
   {
@@ -6006,10 +6026,10 @@
    "name": "伊頓",
    "reg": "美",
    "ok": true,
-   "date": "2026-12-16",
-   "last": 315.24,
-   "chg": 2.91,
-   "chg5": -6.33,
+   "date": "2026-12-17",
+   "last": 331.68,
+   "chg": 5.22,
+   "chg5": 3.67,
    "stateTxt": "收盤"
   },
   {
@@ -6028,10 +6048,10 @@
    "name": "Cameco",
    "reg": "美",
    "ok": true,
-   "date": "2026-12-16",
-   "last": 64.29,
-   "chg": 0.75,
-   "chg5": -2.46,
+   "date": "2026-12-17",
+   "last": 67.82,
+   "chg": 5.49,
+   "chg5": 8.34,
    "stateTxt": "收盤"
   },
   {
@@ -6083,10 +6103,10 @@
    "name": "Fortinet",
    "reg": "美",
    "ok": true,
-   "date": "2026-12-16",
-   "last": 174.13,
-   "chg": 1.47,
-   "chg5": -0.96,
+   "date": "2026-12-17",
+   "last": 179.48,
+   "chg": 3.07,
+   "chg5": 4.72,
    "stateTxt": "收盤"
   },
   {
@@ -6105,10 +6125,10 @@
    "name": "生技 ETF",
    "reg": "美",
    "ok": true,
-   "date": "2026-12-16",
-   "last": 156.5,
-   "chg": 0.96,
-   "chg5": -2.5,
+   "date": "2026-12-17",
+   "last": 160.52,
+   "chg": 2.57,
+   "chg5": 2.58,
    "stateTxt": "收盤"
   },
   {
@@ -6116,10 +6136,10 @@
    "name": "那斯達克生技 ETF",
    "reg": "美",
    "ok": true,
-   "date": "2026-12-16",
-   "last": 217.78,
-   "chg": 1.29,
-   "chg5": -3.35,
+   "date": "2026-12-17",
+   "last": 221.78,
+   "chg": 1.84,
+   "chg5": 1.25,
    "stateTxt": "收盤"
   }
  ],
@@ -6134,7 +6154,7 @@
     "XOM",
     "CVX"
    ],
-   "avg": 1.19,
+   "avg": 2.15,
    "usUp": 4,
    "usN": 4,
    "tw": [
@@ -6146,8 +6166,8 @@
      "ok": true,
      "stat": null,
      "date": "2026-12-18",
-     "last": 73.9,
-     "chg": -0.54
+     "last": 73.5,
+     "chg": -1.08
     }
    ],
    "none": null
@@ -6161,8 +6181,8 @@
     "UAL",
     "JETS"
    ],
-   "avg": -2.13,
-   "usUp": 0,
+   "avg": -0.28,
+   "usUp": 2,
    "usN": 3,
    "tw": [
     {
@@ -6173,8 +6193,8 @@
      "ok": true,
      "stat": null,
      "date": "2026-12-18",
-     "last": 21.6,
-     "chg": -0.23
+     "last": 21.55,
+     "chg": -0.46
     },
     {
      "code": "2618",
@@ -6184,8 +6204,8 @@
      "ok": true,
      "stat": null,
      "date": "2026-12-18",
-     "last": 44.9,
-     "chg": -1.54
+     "last": 45.4,
+     "chg": -0.44
     }
    ],
    "none": null
@@ -6199,7 +6219,7 @@
     "FCX",
     "SCCO"
    ],
-   "avg": 2.07,
+   "avg": 4.48,
    "usUp": 3,
    "usN": 3,
    "tw": [
@@ -6211,8 +6231,8 @@
      "ok": true,
      "stat": null,
      "date": "2026-12-18",
-     "last": 28.6,
-     "chg": 1.06
+     "last": 28.45,
+     "chg": 0.53
     },
     {
      "code": "1609",
@@ -6222,8 +6242,8 @@
      "ok": true,
      "stat": null,
      "date": "2026-12-18",
-     "last": 27.1,
-     "chg": 0.93
+     "last": 27.2,
+     "chg": 1.3
     },
     {
      "code": "8358",
@@ -6233,8 +6253,8 @@
      "ok": true,
      "stat": null,
      "date": "2026-12-18",
-     "last": 275.5,
-     "chg": 0.18
+     "last": 261.0,
+     "chg": -5.09
     }
    ],
    "none": null
@@ -6249,7 +6269,7 @@
     "HUBB",
     "ETN"
    ],
-   "avg": 4.46,
+   "avg": 5.83,
    "usUp": 4,
    "usN": 4,
    "tw": [
@@ -6261,8 +6281,8 @@
      "ok": true,
      "stat": null,
      "date": "2026-12-18",
-     "last": 612.0,
-     "chg": 4.79
+     "last": 603.0,
+     "chg": 3.25
     },
     {
      "code": "1513",
@@ -6272,8 +6292,8 @@
      "ok": true,
      "stat": null,
      "date": "2026-12-18",
-     "last": 137.5,
-     "chg": 0.73
+     "last": 138.5,
+     "chg": 1.47
     },
     {
      "code": "1503",
@@ -6283,8 +6303,8 @@
      "ok": true,
      "stat": null,
      "date": "2026-12-18",
-     "last": 168.0,
-     "chg": 2.44
+     "last": 167.5,
+     "chg": 2.13
     }
    ],
    "none": null
@@ -6299,7 +6319,7 @@
     "SMR",
     "OKLO"
    ],
-   "avg": 1.05,
+   "avg": 2.24,
    "usUp": 3,
    "usN": 4,
    "tw": [
@@ -6311,8 +6331,8 @@
      "ok": true,
      "stat": null,
      "date": "2026-12-18",
-     "last": 56.1,
-     "chg": 1.26
+     "last": 55.3,
+     "chg": -0.18
     }
    ],
    "none": "台股沒有核電設備直接對應：未確認"
@@ -6327,7 +6347,7 @@
     "FTNT",
     "ZS"
    ],
-   "avg": 1.98,
+   "avg": 2.38,
    "usUp": 4,
    "usN": 4,
    "tw": [
@@ -6339,8 +6359,8 @@
      "ok": true,
      "stat": null,
      "date": "2026-12-18",
-     "last": 528.0,
-     "chg": 4.14
+     "last": 511.0,
+     "chg": 0.79
     },
     {
      "code": "6690",
@@ -6350,8 +6370,8 @@
      "ok": true,
      "stat": null,
      "date": "2026-12-18",
-     "last": 344.0,
-     "chg": -0.86
+     "last": 334.0,
+     "chg": -3.75
     },
     {
      "code": "6245",
@@ -6361,8 +6381,8 @@
      "ok": true,
      "stat": null,
      "date": "2026-12-18",
-     "last": 133.5,
-     "chg": 4.3
+     "last": 140.5,
+     "chg": 9.77
     },
     {
      "code": "6590",
@@ -6372,8 +6392,8 @@
      "ok": true,
      "stat": null,
      "date": "2026-12-18",
-     "last": 199.0,
-     "chg": 6.42
+     "last": 197.0,
+     "chg": 5.35
     },
     {
      "code": "3529",
@@ -6383,8 +6403,8 @@
      "ok": true,
      "stat": null,
      "date": "2026-12-18",
-     "last": 3270.0,
-     "chg": 1.87
+     "last": 3380.0,
+     "chg": 5.3
     },
     {
      "code": "4919",
@@ -6394,8 +6414,8 @@
      "ok": true,
      "stat": null,
      "date": "2026-12-18",
-     "last": 105.5,
-     "chg": 1.44
+     "last": 103.0,
+     "chg": -0.96
     }
    ],
    "none": null
@@ -6408,7 +6428,7 @@
     "XBI",
     "IBB"
    ],
-   "avg": 1.12,
+   "avg": 2.21,
    "usUp": 2,
    "usN": 2,
    "tw": [
@@ -6420,8 +6440,8 @@
      "ok": true,
      "stat": null,
      "date": "2026-12-18",
-     "last": 1280.0,
-     "chg": 1.59
+     "last": 1250.0,
+     "chg": -0.79
     },
     {
      "code": "6472",
@@ -6431,8 +6451,8 @@
      "ok": true,
      "stat": null,
      "date": "2026-12-18",
-     "last": 341.0,
-     "chg": 0.59
+     "last": 339.0,
+     "chg": 0.0
     },
     {
      "code": "4174",
@@ -6442,8 +6462,8 @@
      "ok": true,
      "stat": null,
      "date": "2026-12-18",
-     "last": 110.5,
-     "chg": -0.45
+     "last": 119.0,
+     "chg": 7.21
     }
    ],
    "none": null
@@ -6452,18 +6472,18 @@
  "stocks": {
   "6505": {
    "date": "26/12/18",
-   "close": 73.9,
-   "chg": -0.54,
+   "close": 73.5,
+   "chg": -1.08,
    "ma": {
-    "ma5": 72.44,
-    "ma10": 77.52,
-    "ma20": 81.59
+    "ma5": 72.36,
+    "ma10": 77.48,
+    "ma20": 81.57
    },
-   "top": 81.59,
-   "gapPct": 10.41,
+   "top": 81.57,
+   "gapPct": 10.98,
    "line": "離三線太遠",
    "rows": [
-    "26/12/18 75.3 75.9 73.6 73.9 3058",
+    "26/12/18 75.3 75.9 73.3 73.5 10250",
     "26/12/17 71 75.6 70.5 74.3 13022",
     "26/12/16 70.2 70.3 65.7 70 22406",
     "26/12/15 71.9 72.7 69.7 70.9 19919",
@@ -6489,18 +6509,18 @@
   },
   "2610": {
    "date": "26/12/18",
-   "close": 21.6,
-   "chg": -0.23,
+   "close": 21.55,
+   "chg": -0.46,
    "ma": {
-    "ma5": 21.69,
+    "ma5": 21.68,
     "ma10": 21.29,
-    "ma20": 21.58
+    "ma20": 21.57
    },
-   "top": 21.69,
-   "gapPct": 0.42,
+   "top": 21.68,
+   "gapPct": 0.6,
    "line": "待突破",
    "rows": [
-    "26/12/18 21.65 21.8 21.6 21.6 2336",
+    "26/12/18 21.65 21.8 21.3 21.55 10969",
     "26/12/17 21.4 21.75 21.3 21.65 19965",
     "26/12/16 21.65 21.95 21 21.5 33335",
     "26/12/15 21.8 21.9 21 21.5 34916",
@@ -6526,18 +6546,18 @@
   },
   "1609": {
    "date": "26/12/18",
-   "close": 27.1,
-   "chg": 0.93,
+   "close": 27.2,
+   "chg": 1.3,
    "ma": {
-    "ma5": 26.12,
-    "ma10": 26.33,
+    "ma5": 26.14,
+    "ma10": 26.34,
     "ma20": 26.91
    },
    "top": 26.91,
-   "gapPct": -0.7,
+   "gapPct": -1.07,
    "line": "站上三線",
    "rows": [
-    "26/12/18 27.15 27.45 27.05 27.1 251",
+    "26/12/18 27.15 27.6 27.05 27.2 862",
     "26/12/17 26.6 26.85 26.3 26.85 1259",
     "26/12/16 25.2 26.4 24.5 26.05 2132",
     "26/12/15 25.3 25.9 24.9 25.3 1797",
@@ -6563,18 +6583,18 @@
   },
   "8358": {
    "date": "26/12/18",
-   "close": 275.5,
-   "chg": 0.18,
+   "close": 261.0,
+   "chg": -5.09,
    "ma": {
-    "ma5": 257.7,
-    "ma10": 269.65,
-    "ma20": 278.05
+    "ma5": 254.8,
+    "ma10": 268.2,
+    "ma20": 277.32
    },
-   "top": 278.05,
-   "gapPct": 0.93,
+   "top": 277.32,
+   "gapPct": 6.25,
    "line": "待突破",
    "rows": [
-    "26/12/18 283.5 287.5 272 275.5 3326",
+    "26/12/18 283.5 287.5 259.5 261 8101",
     "26/12/17 265 278 263 275 12763",
     "26/12/16 234 255 215 253.5 11753",
     "26/12/15 238.5 250 228.5 238.5 8633",
@@ -6600,18 +6620,18 @@
   },
   "2009": {
    "date": "26/12/18",
-   "close": 28.6,
-   "chg": 1.06,
+   "close": 28.45,
+   "chg": 0.53,
    "ma": {
-    "ma5": 28.03,
-    "ma10": 28.47,
-    "ma20": 29.15
+    "ma5": 28.0,
+    "ma10": 28.46,
+    "ma20": 29.14
    },
-   "top": 29.15,
-   "gapPct": 1.92,
+   "top": 29.14,
+   "gapPct": 2.43,
    "line": "待突破",
    "rows": [
-    "26/12/18 28.75 28.85 28.6 28.6 77",
+    "26/12/18 28.75 29.05 28.45 28.45 302",
     "26/12/17 28.45 28.45 28.1 28.3 299",
     "26/12/16 27.5 28.05 26.2 27.95 585",
     "26/12/15 27.8 27.85 27.15 27.5 434",
@@ -6637,18 +6657,18 @@
   },
   "1513": {
    "date": "26/12/18",
-   "close": 137.5,
-   "chg": 0.73,
+   "close": 138.5,
+   "chg": 1.47,
    "ma": {
-    "ma5": 134.8,
-    "ma10": 135.6,
-    "ma20": 137.2
+    "ma5": 135.0,
+    "ma10": 135.7,
+    "ma20": 137.25
    },
-   "top": 137.2,
-   "gapPct": -0.22,
+   "top": 137.25,
+   "gapPct": -0.9,
    "line": "站上三線",
    "rows": [
-    "26/12/18 138.5 139 137 137.5 246",
+    "26/12/18 138.5 140 137 138.5 904",
     "26/12/17 136 138 136 136.5 1090",
     "26/12/16 130.5 136 127 134.5 1600",
     "26/12/15 133 134.5 130.5 131.5 913",
@@ -6674,18 +6694,18 @@
   },
   "1503": {
    "date": "26/12/18",
-   "close": 168.0,
-   "chg": 2.44,
+   "close": 167.5,
+   "chg": 2.13,
    "ma": {
-    "ma5": 161.0,
-    "ma10": 160.25,
-    "ma20": 161.25
+    "ma5": 160.9,
+    "ma10": 160.2,
+    "ma20": 161.22
    },
-   "top": 161.25,
-   "gapPct": -4.02,
+   "top": 161.22,
+   "gapPct": -3.75,
    "line": "站上三線",
    "rows": [
-    "26/12/18 167 168.5 167 168 136",
+    "26/12/18 167 171.5 166.5 167.5 869",
     "26/12/17 164.5 168 163 164 833",
     "26/12/16 152.5 163.5 150 160.5 1205",
     "26/12/15 156 159.5 153.5 154.5 467",
@@ -6711,18 +6731,18 @@
   },
   "9933": {
    "date": "26/12/18",
-   "close": 56.1,
-   "chg": 1.26,
+   "close": 55.3,
+   "chg": -0.18,
    "ma": {
-    "ma5": 53.94,
-    "ma10": 56.96,
-    "ma20": 56.8
+    "ma5": 53.78,
+    "ma10": 56.88,
+    "ma20": 56.76
    },
-   "top": 56.96,
-   "gapPct": 1.53,
+   "top": 56.88,
+   "gapPct": 2.86,
    "line": "待突破",
    "rows": [
-    "26/12/18 56.2 56.4 55.5 56.1 1150",
+    "26/12/18 56.2 56.7 55.2 55.3 3194",
     "26/12/17 53.6 55.9 53.6 55.4 6422",
     "26/12/16 50.8 53.5 49.75 53 9406",
     "26/12/15 53.1 53.8 50.8 51.7 9447",
@@ -6748,18 +6768,18 @@
   },
   "4919": {
    "date": "26/12/18",
-   "close": 105.5,
-   "chg": 1.44,
+   "close": 103.0,
+   "chg": -0.96,
    "ma": {
-    "ma5": 99.92,
-    "ma10": 100.51,
-    "ma20": 96.54
+    "ma5": 99.42,
+    "ma10": 100.26,
+    "ma20": 96.42
    },
-   "top": 100.51,
-   "gapPct": -4.73,
+   "top": 100.26,
+   "gapPct": -2.66,
    "line": "站上三線",
    "rows": [
-    "26/12/18 107.5 108.5 105 105.5 1843",
+    "26/12/18 107.5 108.5 103 103 3981",
     "26/12/17 106 108.5 102.5 104 12742",
     "26/12/16 92.5 101.5 86.5 101.5 8713",
     "26/12/15 95.8 98.5 92.2 92.6 5303",
@@ -6785,18 +6805,18 @@
   },
   "6446": {
    "date": "26/12/18",
-   "close": 1280.0,
-   "chg": 1.59,
+   "close": 1250.0,
+   "chg": -0.79,
    "ma": {
-    "ma5": 1236.0,
-    "ma10": 1262.5,
-    "ma20": 1228.0
+    "ma5": 1230.0,
+    "ma10": 1259.5,
+    "ma20": 1226.5
    },
-   "top": 1262.5,
-   "gapPct": -1.37,
-   "line": "站上三線",
+   "top": 1259.5,
+   "gapPct": 0.76,
+   "line": "待突破",
    "rows": [
-    "26/12/18 1280 1300 1275 1280 314",
+    "26/12/18 1280 1300 1245 1250 649",
     "26/12/17 1245 1295 1245 1260 1926",
     "26/12/16 1200 1230 1135 1220 2441",
     "26/12/15 1190 1215 1170 1210 1816",
@@ -6822,18 +6842,18 @@
   },
   "4174": {
    "date": "26/12/18",
-   "close": 110.5,
-   "chg": -0.45,
+   "close": 119.0,
+   "chg": 7.21,
    "ma": {
-    "ma5": 109.7,
-    "ma10": 101.32,
-    "ma20": 84.5
+    "ma5": 111.4,
+    "ma10": 102.17,
+    "ma20": 84.92
    },
-   "top": 109.7,
-   "gapPct": -0.72,
+   "top": 111.4,
+   "gapPct": -6.39,
    "line": "站上三線",
    "rows": [
-    "26/12/18 114 115 110.5 110.5 127",
+    "26/12/18 114 122 110.5 119 844",
     "26/12/17 100 115.5 99.3 111 981",
     "26/12/16 105 107 94.5 105.5 1442",
     "26/12/15 114 126.5 105 105 1254",
@@ -6859,18 +6879,18 @@
   },
   "6472": {
    "date": "26/12/18",
-   "close": 341.0,
-   "chg": 0.59,
+   "close": 339.0,
+   "chg": 0.0,
    "ma": {
-    "ma5": 322.0,
-    "ma10": 309.15,
-    "ma20": 293.85
+    "ma5": 321.6,
+    "ma10": 308.95,
+    "ma20": 293.75
    },
-   "top": 322.0,
-   "gapPct": -5.57,
+   "top": 321.6,
+   "gapPct": -5.13,
    "line": "站上三線",
    "rows": [
-    "26/12/18 346.5 346.5 336 341 314",
+    "26/12/18 346.5 346.5 332.5 339 751",
     "26/12/17 323 346.5 321 339 2061",
     "26/12/16 301.5 320.5 294 315 1680",
     "26/12/15 310 318 296.5 303.5 1081",
@@ -6896,18 +6916,18 @@
   },
   "6140": {
    "date": "26/12/18",
-   "close": 37.5,
-   "chg": -0.13,
+   "close": 37.0,
+   "chg": -1.46,
    "ma": {
-    "ma5": 38.0,
-    "ma10": 38.56,
-    "ma20": 36.0
+    "ma5": 37.9,
+    "ma10": 38.51,
+    "ma20": 35.98
    },
-   "top": 38.56,
-   "gapPct": 2.83,
+   "top": 38.51,
+   "gapPct": 4.08,
    "line": "待突破",
    "rows": [
-    "26/12/18 38.45 39.25 37.45 37.5 2381",
+    "26/12/18 38.45 39.25 36.5 37 4482",
     "26/12/17 35.7 39.35 35.7 37.55 11592",
     "26/12/16 39.15 40.2 36.25 36.25 10401",
     "26/12/15 39.65 41.2 37.6 39 18126",
@@ -6933,18 +6953,18 @@
   },
   "3555": {
    "date": "26/12/18",
-   "close": 138.0,
-   "chg": 1.1,
+   "close": 139.0,
+   "chg": 1.83,
    "ma": {
-    "ma5": 135.2,
-    "ma10": 136.25,
-    "ma20": 129.8
+    "ma5": 135.4,
+    "ma10": 136.35,
+    "ma20": 129.85
    },
-   "top": 136.25,
-   "gapPct": -1.27,
+   "top": 136.35,
+   "gapPct": -1.91,
    "line": "站上三線",
    "rows": [
-    "26/12/18 143.5 143.5 138 138 18",
+    "26/12/18 143.5 143.5 138 139 31",
     "26/12/17 134.5 140 134 136.5 58",
     "26/12/16 131 133.5 122 131.5 66",
     "26/12/15 142.5 142.5 129.5 131 58",
@@ -6970,18 +6990,18 @@
   },
   "3285": {
    "date": "26/12/18",
-   "close": 54.5,
-   "chg": 1.3,
+   "close": 51.5,
+   "chg": -4.28,
    "ma": {
-    "ma5": 54.2,
-    "ma10": 57.59,
-    "ma20": 57.36
+    "ma5": 53.6,
+    "ma10": 57.29,
+    "ma20": 57.21
    },
-   "top": 57.59,
-   "gapPct": 5.67,
-   "line": "待突破",
+   "top": 57.29,
+   "gapPct": 11.24,
+   "line": "離三線太遠",
    "rows": [
-    "26/12/18 55.5 56.3 54.5 54.5 167",
+    "26/12/18 55.5 56.3 51.3 51.5 459",
     "26/12/17 51.9 54 50.2 53.8 993",
     "26/12/16 52 52.1 47.8 50.6 1158",
     "26/12/15 56.2 59.9 53.1 53.1 2102",
@@ -7007,18 +7027,18 @@
   },
   "3051": {
    "date": "26/12/18",
-   "close": 28.65,
-   "chg": 5.72,
+   "close": 28.05,
+   "chg": 3.51,
    "ma": {
-    "ma5": 26.18,
-    "ma10": 24.61,
-    "ma20": 20.93
+    "ma5": 26.06,
+    "ma10": 24.55,
+    "ma20": 20.9
    },
-   "top": 26.18,
-   "gapPct": -8.62,
+   "top": 26.06,
+   "gapPct": -7.09,
    "line": "站上三線",
    "rows": [
-    "26/12/18 28.45 28.75 28.45 28.65 1526",
+    "26/12/18 28.45 28.75 28 28.05 3660",
     "26/12/17 24.7 27.1 24.7 27.1 4618",
     "26/12/16 24.75 25.1 23.8 24.65 2144",
     "26/12/15 24.7 26 24.15 25.4 3602",
@@ -7044,18 +7064,18 @@
   },
   "1476": {
    "date": "26/12/18",
-   "close": 395.0,
-   "chg": -0.38,
+   "close": 395.5,
+   "chg": -0.25,
    "ma": {
-    "ma5": 389.7,
-    "ma10": 388.75,
-    "ma20": 381.35
+    "ma5": 389.8,
+    "ma10": 388.8,
+    "ma20": 381.38
    },
-   "top": 389.7,
-   "gapPct": -1.34,
+   "top": 389.8,
+   "gapPct": -1.44,
    "line": "站上三線",
    "rows": [
-    "26/12/18 392 398.5 392 395 108",
+    "26/12/18 392 398.5 390.5 395.5 438",
     "26/12/17 390 399.5 383.5 396.5 1759",
     "26/12/16 375 390.5 374.5 386.5 1782",
     "26/12/15 393.5 393.5 374.5 377 1429",
@@ -7081,18 +7101,18 @@
   },
   "6272": {
    "date": "26/12/18",
-   "close": 23.85,
-   "chg": 2.8,
+   "close": 23.35,
+   "chg": 0.65,
    "ma": {
-    "ma5": 23.19,
-    "ma10": 23.87,
-    "ma20": 21.56
+    "ma5": 23.09,
+    "ma10": 23.82,
+    "ma20": 21.54
    },
-   "top": 23.87,
-   "gapPct": 0.08,
+   "top": 23.82,
+   "gapPct": 2.01,
    "line": "待突破",
    "rows": [
-    "26/12/18 23.7 24.35 23.7 23.85 63",
+    "26/12/18 23.7 24.35 23.35 23.35 194",
     "26/12/17 23.15 24.65 23.1 23.2 506",
     "26/12/16 23.45 23.45 21.15 22.45 459",
     "26/12/15 23.1 24.4 22.9 23.45 367",
@@ -7118,18 +7138,18 @@
   },
   "7828": {
    "date": "26/12/18",
-   "close": 1290.0,
-   "chg": -0.77,
+   "close": 1260.0,
+   "chg": -3.08,
    "ma": {
-    "ma5": 1239.0,
-    "ma10": 1265.0,
-    "ma20": 1307.75
+    "ma5": 1233.0,
+    "ma10": 1262.0,
+    "ma20": 1306.25
    },
-   "top": 1307.75,
-   "gapPct": 1.38,
+   "top": 1306.25,
+   "gapPct": 3.67,
    "line": "待突破",
    "rows": [
-    "26/12/18 1370 1370 1290 1290 27",
+    "26/12/18 1370 1370 1260 1260 90",
     "26/12/17 1265 1340 1265 1300 153",
     "26/12/16 1150 1260 1060 1230 234",
     "26/12/15 1140 1215 1140 1170 95",
@@ -7155,18 +7175,18 @@
   },
   "3022": {
    "date": "26/12/18",
-   "close": 92.6,
-   "chg": 6.07,
+   "close": 91.6,
+   "chg": 4.93,
    "ma": {
-    "ma5": 83.28,
-    "ma10": 80.42,
-    "ma20": 74.85
+    "ma5": 83.08,
+    "ma10": 80.32,
+    "ma20": 74.8
    },
-   "top": 83.28,
-   "gapPct": -10.06,
+   "top": 83.08,
+   "gapPct": -9.3,
    "line": "站上三線",
    "rows": [
-    "26/12/18 89.3 92.8 89 92.6 1959",
+    "26/12/18 89.3 94.6 89 91.6 5213",
     "26/12/17 80 87.3 80 87.3 4183",
     "26/12/16 77 80 74.2 79.4 1937",
     "26/12/15 78.5 80.2 76.6 77.9 2370",
@@ -7192,18 +7212,18 @@
   },
   "7689": {
    "date": "26/12/18",
-   "close": 142.0,
-   "chg": 1.07,
+   "close": 141.0,
+   "chg": 0.36,
    "ma": {
-    "ma5": 137.8,
-    "ma10": 136.95,
-    "ma20": 126.32
+    "ma5": 137.6,
+    "ma10": 136.85,
+    "ma20": 126.27
    },
-   "top": 137.8,
-   "gapPct": -2.96,
+   "top": 137.6,
+   "gapPct": -2.41,
    "line": "站上三線",
    "rows": [
-    "26/12/18 141 142 139 142 12",
+    "26/12/18 141 142 138 141 23",
     "26/12/17 137.5 141 135.5 140.5 55",
     "26/12/16 132 136 128.5 136 61",
     "26/12/15 138.5 138.5 127 129.5 71",
@@ -7229,18 +7249,18 @@
   },
   "6691": {
    "date": "26/12/18",
-   "close": 555.0,
-   "chg": 1.83,
+   "close": 546.0,
+   "chg": 0.18,
    "ma": {
-    "ma5": 544.0,
-    "ma10": 551.3,
-    "ma20": 540.98
+    "ma5": 542.2,
+    "ma10": 550.4,
+    "ma20": 540.52
    },
-   "top": 551.3,
-   "gapPct": -0.67,
-   "line": "站上三線",
+   "top": 550.4,
+   "gapPct": 0.81,
+   "line": "待突破",
    "rows": [
-    "26/12/18 559 564 551 555 70",
+    "26/12/18 559 564 547 546 155",
     "26/12/17 544 554 544 545 284",
     "26/12/16 526 543 510 534 430",
     "26/12/15 548 548 531 538 294",
@@ -7266,18 +7286,18 @@
   },
   "2491": {
    "date": "26/12/18",
-   "close": 25.7,
-   "chg": 0.98,
+   "close": 25.25,
+   "chg": -0.79,
    "ma": {
-    "ma5": 24.91,
-    "ma10": 26.16,
-    "ma20": 26.95
+    "ma5": 24.82,
+    "ma10": 26.12,
+    "ma20": 26.93
    },
-   "top": 26.95,
-   "gapPct": 4.86,
+   "top": 26.93,
+   "gapPct": 6.65,
    "line": "待突破",
    "rows": [
-    "26/12/18 26.1 26.25 25.7 25.7 31",
+    "26/12/18 26.1 26.25 25.2 25.25 152",
     "26/12/17 25.05 25.6 25.05 25.45 197",
     "26/12/16 24.2 24.7 22.25 24.7 380",
     "26/12/15 24.15 25.1 23.35 23.85 334",
@@ -7303,18 +7323,18 @@
   },
   "7709": {
    "date": "26/12/18",
-   "close": 75.0,
-   "chg": 0.0,
+   "close": 75.8,
+   "chg": 1.07,
    "ma": {
-    "ma5": 73.04,
-    "ma10": 74.09,
-    "ma20": 71.19
+    "ma5": 73.2,
+    "ma10": 74.17,
+    "ma20": 71.23
    },
-   "top": 74.09,
-   "gapPct": -1.21,
+   "top": 74.17,
+   "gapPct": -2.15,
    "line": "站上三線",
    "rows": [
-    "26/12/18 76.8 77.1 75 75 12",
+    "26/12/18 76.8 77.1 75 75.8 28",
     "26/12/17 75.6 76.1 73.7 75 60",
     "26/12/16 68.1 72.2 67.2 72 48",
     "26/12/15 71.5 75 70.3 71.7 105",
@@ -7340,18 +7360,18 @@
   },
   "2405": {
    "date": "26/12/18",
-   "close": 13.7,
-   "chg": 2.62,
+   "close": 13.8,
+   "chg": 3.37,
    "ma": {
-    "ma5": 13.03,
-    "ma10": 12.91,
-    "ma20": 12.53
+    "ma5": 13.05,
+    "ma10": 12.92,
+    "ma20": 12.54
    },
-   "top": 13.03,
-   "gapPct": -4.89,
+   "top": 13.05,
+   "gapPct": -5.43,
    "line": "站上三線",
    "rows": [
-    "26/12/18 13.45 13.8 13.45 13.7 221",
+    "26/12/18 13.45 14.25 13.45 13.8 1355",
     "26/12/17 13.2 13.95 13.1 13.35 1741",
     "26/12/16 12.75 13.25 12.4 12.9 1202",
     "26/12/15 11.95 13.25 11.95 13.1 2009",
@@ -7377,18 +7397,18 @@
   },
   "8234": {
    "date": "26/12/18",
-   "close": 76.6,
-   "chg": 7.43,
+   "close": 78.4,
+   "chg": 9.96,
    "ma": {
-    "ma5": 68.56,
-    "ma10": 65.7,
-    "ma20": 56.79
+    "ma5": 68.92,
+    "ma10": 65.88,
+    "ma20": 56.88
    },
-   "top": 68.56,
-   "gapPct": -10.5,
+   "top": 68.92,
+   "gapPct": -12.09,
    "line": "站上三線",
    "rows": [
-    "26/12/18 75.5 76.9 73.8 76.6 3664",
+    "26/12/18 75.5 78.4 73.8 78.4 7965",
     "26/12/17 66.5 71.3 65.8 71.3 5469",
     "26/12/16 67.6 67.7 61.3 64.9 5903",
     "26/12/15 61.8 68.5 61.7 67.7 8414",
@@ -7414,18 +7434,18 @@
   },
   "1799": {
    "date": "26/12/18",
-   "close": 31.7,
-   "chg": -0.78,
+   "close": 31.65,
+   "chg": -0.94,
    "ma": {
-    "ma5": 31.74,
-    "ma10": 29.96,
+    "ma5": 31.73,
+    "ma10": 29.95,
     "ma20": 25.72
    },
-   "top": 31.74,
-   "gapPct": 0.13,
+   "top": 31.73,
+   "gapPct": 0.25,
    "line": "待突破",
    "rows": [
-    "26/12/18 31.9 32.25 31.55 31.7 68",
+    "26/12/18 31.9 32.25 31.55 31.65 137",
     "26/12/17 30.5 33.3 30.5 31.95 370",
     "26/12/16 32.35 32.35 29.4 30.7 539",
     "26/12/15 32.5 33.45 31.7 32.65 1053",
@@ -7451,18 +7471,18 @@
   },
   "3297": {
    "date": "26/12/18",
-   "close": 30.55,
-   "chg": 2.52,
+   "close": 29.55,
+   "chg": -0.84,
    "ma": {
-    "ma5": 29.15,
-    "ma10": 27.28,
-    "ma20": 25.1
+    "ma5": 28.95,
+    "ma10": 27.18,
+    "ma20": 25.05
    },
-   "top": 29.15,
-   "gapPct": -4.58,
+   "top": 28.95,
+   "gapPct": -2.03,
    "line": "站上三線",
    "rows": [
-    "26/12/18 29.1 31 29.1 30.55 149",
+    "26/12/18 29.1 31 29.1 29.55 300",
     "26/12/17 28.5 30.65 28.35 29.8 577",
     "26/12/16 31.05 33.05 28 28 3119",
     "26/12/15 28.4 30.05 27.2 30.05 956",
@@ -7488,18 +7508,18 @@
   },
   "6658": {
    "date": "26/12/18",
-   "close": 165.0,
-   "chg": 4.43,
+   "close": 158.5,
+   "chg": 0.32,
    "ma": {
-    "ma5": 149.4,
-    "ma10": 147.85,
-    "ma20": 140.55
+    "ma5": 148.1,
+    "ma10": 147.2,
+    "ma20": 140.22
    },
-   "top": 149.4,
-   "gapPct": -9.45,
+   "top": 148.1,
+   "gapPct": -6.56,
    "line": "站上三線",
    "rows": [
-    "26/12/18 161 168 160.5 165 195",
+    "26/12/18 161 168 158 158.5 384",
     "26/12/17 147.5 161.5 147.5 158 655",
     "26/12/16 140.5 147.5 135.5 147 354",
     "26/12/15 135.5 140 134.5 140 161",
@@ -7536,7 +7556,7 @@
    "gapPct": -13.39,
    "line": "站上三線",
    "rows": [
-    "26/12/18 123 127 121.5 127 3003",
+    "26/12/18 123 127 121.5 127 4806",
     "26/12/17 107.5 115.5 107.5 115.5 4017",
     "26/12/16 101 106 96.3 105 3278",
     "26/12/15 99.7 107.5 97 102.5 5111",
@@ -7599,18 +7619,18 @@
   },
   "2030": {
    "date": "26/12/18",
-   "close": 25.45,
-   "chg": 1.39,
+   "close": 24.95,
+   "chg": -0.6,
    "ma": {
-    "ma5": 24.59,
-    "ma10": 24.68,
-    "ma20": 23.48
+    "ma5": 24.49,
+    "ma10": 24.63,
+    "ma20": 23.45
    },
-   "top": 24.68,
-   "gapPct": -3.03,
+   "top": 24.63,
+   "gapPct": -1.28,
    "line": "站上三線",
    "rows": [
-    "26/12/18 25.2 25.5 25.15 25.45 367",
+    "26/12/18 25.2 25.5 24.95 24.95 891",
     "26/12/17 24.8 25.3 24.6 25.1 1629",
     "26/12/16 23.85 24.95 23.1 24.55 2204",
     "26/12/15 24.1 24.1 23.2 23.9 1452",
@@ -7636,18 +7656,18 @@
   },
   "8289": {
    "date": "26/12/18",
-   "close": 40.2,
-   "chg": -0.74,
+   "close": 39.55,
+   "chg": -2.35,
    "ma": {
-    "ma5": 38.41,
-    "ma10": 39.56,
-    "ma20": 39.13
+    "ma5": 38.28,
+    "ma10": 39.5,
+    "ma20": 39.1
    },
-   "top": 39.56,
-   "gapPct": -1.59,
+   "top": 39.5,
+   "gapPct": -0.13,
    "line": "站上三線",
    "rows": [
-    "26/12/18 41.8 41.9 39.95 40.2 160",
+    "26/12/18 41.8 41.9 39.45 39.55 361",
     "26/12/17 38.65 41.05 38.2 40.5 660",
     "26/12/16 37 38.1 33.8 37.4 515",
     "26/12/15 36.15 38.3 36.15 37 339",
@@ -7673,18 +7693,18 @@
   },
   "3701": {
    "date": "26/12/18",
-   "close": 56.0,
-   "chg": 2.38,
+   "close": 54.2,
+   "chg": -0.91,
    "ma": {
-    "ma5": 54.62,
-    "ma10": 58.42,
-    "ma20": 57.94
+    "ma5": 54.26,
+    "ma10": 58.24,
+    "ma20": 57.85
    },
-   "top": 58.42,
-   "gapPct": 4.32,
+   "top": 58.24,
+   "gapPct": 7.45,
    "line": "待突破",
    "rows": [
-    "26/12/18 58.4 59.6 55.3 56 2511",
+    "26/12/18 58.4 59.6 53.8 54.2 5640",
     "26/12/17 55 56.3 53.9 54.7 5468",
     "26/12/16 53 54.5 48 52.9 8020",
     "26/12/15 55.9 58.3 52.5 53.3 7174",
@@ -7710,18 +7730,18 @@
   },
   "4903": {
    "date": "26/12/18",
-   "close": 41.95,
-   "chg": 0.24,
+   "close": 40.75,
+   "chg": -2.63,
    "ma": {
-    "ma5": 40.34,
-    "ma10": 41.55,
-    "ma20": 40.43
+    "ma5": 40.1,
+    "ma10": 41.42,
+    "ma20": 40.37
    },
-   "top": 41.55,
-   "gapPct": -0.95,
-   "line": "站上三線",
+   "top": 41.42,
+   "gapPct": 1.64,
+   "line": "待突破",
    "rows": [
-    "26/12/18 43.25 43.6 41.55 41.95 709",
+    "26/12/18 43.25 43.6 40.5 40.75 1592",
     "26/12/17 41.4 43.35 41.4 41.85 3425",
     "26/12/16 38.3 40.55 35.55 40.3 2757",
     "26/12/15 38.85 40.75 38.3 38.7 2763",
@@ -7747,18 +7767,18 @@
   },
   "5302": {
    "date": "26/12/18",
-   "close": 7.13,
-   "chg": 2.44,
+   "close": 7.2,
+   "chg": 3.45,
    "ma": {
-    "ma5": 6.93,
-    "ma10": 7.14,
+    "ma5": 6.95,
+    "ma10": 7.15,
     "ma20": 7.15
    },
    "top": 7.15,
-   "gapPct": 0.28,
-   "line": "待突破",
+   "gapPct": -0.69,
+   "line": "站上三線",
    "rows": [
-    "26/12/18 7.06 7.22 7.05 7.13 14",
+    "26/12/18 7.06 7.39 7.03 7.2 75",
     "26/12/17 7.06 7.07 6.91 6.96 88",
     "26/12/16 6.68 7.14 6.64 6.86 110",
     "26/12/15 6.84 6.9 6.8 6.81 188",
@@ -7784,18 +7804,18 @@
   },
   "4541": {
    "date": "26/12/18",
-   "close": 54.5,
-   "chg": 2.83,
+   "close": 54.4,
+   "chg": 2.64,
    "ma": {
-    "ma5": 51.4,
-    "ma10": 49.6,
+    "ma5": 51.38,
+    "ma10": 49.59,
     "ma20": 46.27
    },
-   "top": 51.4,
-   "gapPct": -5.69,
+   "top": 51.38,
+   "gapPct": -5.55,
    "line": "站上三線",
    "rows": [
-    "26/12/18 53.8 55.5 53.4 54.5 761",
+    "26/12/18 53.8 56.3 53.4 54.4 1819",
     "26/12/17 51.5 53.5 51.5 53 2058",
     "26/12/16 50.2 52.2 47.3 51.5 5998",
     "26/12/15 49.45 52 48.75 48.75 4334",
@@ -7821,18 +7841,18 @@
   },
   "6263": {
    "date": "26/12/18",
-   "close": 180.0,
-   "chg": 2.27,
+   "close": 179.0,
+   "chg": 1.7,
    "ma": {
-    "ma5": 172.3,
-    "ma10": 166.95,
-    "ma20": 156.1
+    "ma5": 172.1,
+    "ma10": 166.85,
+    "ma20": 156.05
    },
-   "top": 172.3,
-   "gapPct": -4.28,
+   "top": 172.1,
+   "gapPct": -3.85,
    "line": "站上三線",
    "rows": [
-    "26/12/18 176.5 184 175.5 180 525",
+    "26/12/18 176.5 184 175.5 179 1463",
     "26/12/17 168.5 178 165.5 176 866",
     "26/12/16 169 176.5 161 166.5 985",
     "26/12/15 170 176.5 165.5 168 1144",
@@ -7858,18 +7878,18 @@
   },
   "5309": {
    "date": "26/12/18",
-   "close": 49.2,
-   "chg": 1.65,
+   "close": 48.25,
+   "chg": -0.31,
    "ma": {
-    "ma5": 46.45,
-    "ma10": 46.33,
-    "ma20": 44.41
+    "ma5": 46.26,
+    "ma10": 46.23,
+    "ma20": 44.36
    },
-   "top": 46.45,
-   "gapPct": -5.59,
+   "top": 46.26,
+   "gapPct": -4.12,
    "line": "站上三線",
    "rows": [
-    "26/12/18 49.55 50.7 48.85 49.2 633",
+    "26/12/18 49.55 50.7 48.05 48.25 1381",
     "26/12/17 47 48.4 46.55 48.4 2207",
     "26/12/16 43.15 45.9 41.25 45.9 2407",
     "26/12/15 44.05 45.9 43.4 43.9 1688",
@@ -7906,7 +7926,7 @@
    "gapPct": -3.95,
    "line": "站上三線",
    "rows": [
-    "26/12/18 109 110.5 109 110 55",
+    "26/12/18 109 113 109 110 211",
     "26/12/17 105.5 108 105.5 107 145",
     "26/12/16 99.2 104 96.2 104 160",
     "26/12/15 100.5 102 98.6 100.5 86",
@@ -7932,18 +7952,18 @@
   },
   "8415": {
    "date": "26/12/18",
-   "close": 52.7,
-   "chg": -1.68,
+   "close": 53.3,
+   "chg": -0.56,
    "ma": {
-    "ma5": 51.78,
-    "ma10": 50.94,
-    "ma20": 47.78
+    "ma5": 51.9,
+    "ma10": 51.0,
+    "ma20": 47.81
    },
-   "top": 51.78,
-   "gapPct": -1.75,
+   "top": 51.9,
+   "gapPct": -2.63,
    "line": "站上三線",
    "rows": [
-    "26/12/18 53.7 53.8 52.7 52.7 609",
+    "26/12/18 53.7 53.8 52.2 53.3 1437",
     "26/12/17 51.4 54.9 50.8 53.6 4832",
     "26/12/16 50.8 51.1 49.9 50.8 1719",
     "26/12/15 50.7 51 49.8 50.8 2204",
@@ -7969,18 +7989,18 @@
   },
   "5490": {
    "date": "26/12/18",
-   "close": 50.2,
-   "chg": 3.72,
+   "close": 51.5,
+   "chg": 6.4,
    "ma": {
-    "ma5": 45.17,
-    "ma10": 42.03,
-    "ma20": 34.57
+    "ma5": 45.43,
+    "ma10": 42.16,
+    "ma20": 34.64
    },
-   "top": 45.17,
-   "gapPct": -10.02,
+   "top": 45.43,
+   "gapPct": -11.79,
    "line": "站上三線",
    "rows": [
-    "26/12/18 49.1 51 49.1 50.2 1112",
+    "26/12/18 49.1 52.4 49.1 51.5 2822",
     "26/12/17 44.55 48.4 43.9 48.4 5105",
     "26/12/16 40.25 44.25 38.1 44 5343",
     "26/12/15 42.65 43 38.7 40.25 4205",
@@ -8006,18 +8026,18 @@
   },
   "8928": {
    "date": "26/12/18",
-   "close": 21.6,
-   "chg": 0.0,
+   "close": 21.85,
+   "chg": 1.16,
    "ma": {
-    "ma5": 21.54,
-    "ma10": 21.33,
-    "ma20": 20.69
+    "ma5": 21.59,
+    "ma10": 21.35,
+    "ma20": 20.7
    },
-   "top": 21.54,
-   "gapPct": -0.28,
+   "top": 21.59,
+   "gapPct": -1.19,
    "line": "站上三線",
    "rows": [
-    "26/12/18 21.6 21.6 21.6 21.6 1",
+    "26/12/18 21.6 21.85 21.6 21.85 6",
     "26/12/17 21.7 21.7 21.35 21.6 9",
     "26/12/16 21.2 21.6 21.2 21.6 17",
     "26/12/15 21.4 21.45 21.4 21.45 27",
@@ -8043,18 +8063,18 @@
   },
   "6782": {
    "date": "26/12/18",
-   "close": 353.5,
-   "chg": 3.97,
+   "close": 355.0,
+   "chg": 4.41,
    "ma": {
-    "ma5": 339.7,
-    "ma10": 335.65,
-    "ma20": 321.48
+    "ma5": 340.0,
+    "ma10": 335.8,
+    "ma20": 321.55
    },
-   "top": 339.7,
-   "gapPct": -3.9,
+   "top": 340.0,
+   "gapPct": -4.23,
    "line": "站上三線",
    "rows": [
-    "26/12/18 340.5 355 340.5 353.5 153",
+    "26/12/18 340.5 356.5 340.5 355 372",
     "26/12/17 335.5 342.5 334 340 245",
     "26/12/16 333.5 335.5 319 335.5 419",
     "26/12/15 340.5 342.5 326 326.5 701",
@@ -8080,18 +8100,18 @@
   },
   "3310": {
    "date": "26/12/18",
-   "close": 68.0,
-   "chg": 0.0,
+   "close": 70.2,
+   "chg": 3.24,
    "ma": {
-    "ma5": 68.12,
-    "ma10": 69.77,
-    "ma20": 69.49
+    "ma5": 68.56,
+    "ma10": 69.99,
+    "ma20": 69.6
    },
-   "top": 69.77,
-   "gapPct": 2.6,
-   "line": "待突破",
+   "top": 69.99,
+   "gapPct": -0.3,
+   "line": "站上三線",
    "rows": [
-    "26/12/18 68 68 68 68 1",
+    "26/12/18 68 70.2 68 70.2 2",
     "26/12/17 70.3 70.3 68 68 6",
     "26/12/16 67.5 68 67.1 67.1 6",
     "26/12/15 70.8 70.8 67.2 67.7 12",
@@ -8117,18 +8137,18 @@
   },
   "6199": {
    "date": "26/12/18",
-   "close": 184.5,
-   "chg": 0.27,
+   "close": 186.0,
+   "chg": 1.09,
    "ma": {
-    "ma5": 183.4,
-    "ma10": 182.2,
-    "ma20": 178.03
+    "ma5": 183.7,
+    "ma10": 182.35,
+    "ma20": 178.1
    },
-   "top": 183.4,
-   "gapPct": -0.6,
+   "top": 183.7,
+   "gapPct": -1.24,
    "line": "站上三線",
    "rows": [
-    "26/12/18 184.5 184.5 184 184.5 695",
+    "26/12/18 184.5 186.5 184 186 5496",
     "26/12/17 184 184.5 184 184 8800",
     "26/12/16 182.5 184 182.5 182.5 8574",
     "26/12/15 183 184 182.5 182.5 6583",
@@ -8154,18 +8174,18 @@
   },
   "6579": {
    "date": "26/12/18",
-   "close": 158.5,
-   "chg": 3.59,
+   "close": 159.5,
+   "chg": 4.25,
    "ma": {
-    "ma5": 149.3,
-    "ma10": 146.8,
-    "ma20": 140.55
+    "ma5": 149.5,
+    "ma10": 146.9,
+    "ma20": 140.6
    },
-   "top": 149.3,
-   "gapPct": -5.8,
+   "top": 149.5,
+   "gapPct": -6.27,
    "line": "站上三線",
    "rows": [
-    "26/12/18 155 158.5 153.5 158.5 355",
+    "26/12/18 155 164 153.5 159.5 1218",
     "26/12/17 151 154.5 150 153 559",
     "26/12/16 140 149.5 138 148 346",
     "26/12/15 144 144 140 142 182",
@@ -8202,7 +8222,7 @@
    "gapPct": 0.36,
    "line": "待突破",
    "rows": [
-    "26/12/18 16.85 16.85 16.55 16.65 51",
+    "26/12/18 16.85 16.85 16.55 16.65 644",
     "26/12/17 16.7 16.8 16.45 16.65 353",
     "26/12/16 16.3 16.7 16 16.7 281",
     "26/12/15 16.45 16.55 16.2 16.5 233",
@@ -8228,18 +8248,18 @@
   },
   "6667": {
    "date": "26/12/18",
-   "close": 255.5,
-   "chg": -0.39,
+   "close": 251.5,
+   "chg": -1.95,
    "ma": {
-    "ma5": 252.9,
-    "ma10": 256.55,
-    "ma20": 252.35
+    "ma5": 252.1,
+    "ma10": 256.15,
+    "ma20": 252.15
    },
-   "top": 256.55,
-   "gapPct": 0.41,
+   "top": 256.15,
+   "gapPct": 1.85,
    "line": "待突破",
    "rows": [
-    "26/12/18 259 260.5 254.5 255.5 47",
+    "26/12/18 259 260.5 250.5 251.5 123",
     "26/12/17 253 259 252 256.5 190",
     "26/12/16 248.5 252 238.5 249.5 254",
     "26/12/15 252.5 256 248.5 249.5 167",
@@ -8264,18 +8284,19 @@
    "src": "Yahoo（未經網站 stock 函式核對）"
   },
   "1780": {
-   "date": "26/12/17",
-   "close": 24.5,
-   "chg": 2.3,
+   "date": "26/12/18",
+   "close": 24.45,
+   "chg": -0.2,
    "ma": {
-    "ma5": 24.08,
+    "ma5": 24.16,
     "ma10": 24.23,
-    "ma20": 24.05
+    "ma20": 24.17
    },
    "top": 24.23,
-   "gapPct": -1.1,
+   "gapPct": -0.9,
    "line": "站上三線",
    "rows": [
+    "26/12/18 24.45 24.45 24.45 24.45 2",
     "26/12/17 24 24.7 23.95 24.5 74",
     "26/12/16 23.7 23.95 23.5 23.95 50",
     "26/12/15 23.8 24.15 23.7 23.7 36",
@@ -8295,8 +8316,7 @@
     "26/11/25 22.35 23.95 22.35 23.95 68",
     "26/11/24 23.65 24 22.75 23.95 111",
     "26/11/23 21 23.65 20.4 23.65 176",
-    "26/11/20 21.6 22 20.3 22 178",
-    "26/11/19 22 22.35 21.55 22.35 56"
+    "26/11/20 21.6 22 20.3 22 178"
    ],
    "src": "Yahoo（未經網站 stock 函式核對）"
   },
@@ -8338,18 +8358,19 @@
    "src": "Yahoo（未經網站 stock 函式核對）"
   },
   "6918": {
-   "date": "26/12/17",
-   "close": 77.0,
-   "chg": -0.26,
+   "date": "26/12/18",
+   "close": 75.9,
+   "chg": -1.43,
    "ma": {
-    "ma5": 77.08,
-    "ma10": 76.61,
-    "ma20": 74.08
+    "ma5": 76.8,
+    "ma10": 76.7,
+    "ma20": 74.34
    },
-   "top": 77.08,
-   "gapPct": 0.1,
+   "top": 76.8,
+   "gapPct": 1.19,
    "line": "待突破",
    "rows": [
+    "26/12/18 76.2 76.2 75.9 75.9 18",
     "26/12/17 77 77.2 76.1 77 41",
     "26/12/16 76.9 77.5 75 77.2 46",
     "26/12/15 77 77.1 76.5 76.9 50",
@@ -8369,25 +8390,24 @@
     "26/11/25 70.4 71.5 69.1 69.1 43",
     "26/11/24 71 72.6 71 71.9 15",
     "26/11/23 70 70.7 69.8 70.7 29",
-    "26/11/20 70.8 71 68.6 70.7 111",
-    "26/11/19 72.8 72.8 71.7 72.6 50"
+    "26/11/20 70.8 71 68.6 70.7 111"
    ],
    "src": "Yahoo（未經網站 stock 函式核對）"
   },
   "4153": {
    "date": "26/12/18",
-   "close": 32.95,
-   "chg": 3.13,
+   "close": 32.4,
+   "chg": 1.41,
    "ma": {
-    "ma5": 31.93,
-    "ma10": 32.15,
-    "ma20": 31.71
+    "ma5": 31.82,
+    "ma10": 32.09,
+    "ma20": 31.68
    },
-   "top": 32.15,
-   "gapPct": -2.43,
+   "top": 32.09,
+   "gapPct": -0.96,
    "line": "站上三線",
    "rows": [
-    "26/12/18 32.9 32.95 32.9 32.95 2",
+    "26/12/18 32.9 32.95 31.85 32.4 4",
     "26/12/17 31.65 32.65 31.65 31.95 15",
     "26/12/16 31.3 31.4 30.8 31.3 20",
     "26/12/15 32.3 32.3 31.2 31.65 20",
@@ -8412,18 +8432,19 @@
    "src": "Yahoo（未經網站 stock 函式核對）"
   },
   "6843": {
-   "date": "26/12/17",
-   "close": 40.65,
-   "chg": 1.37,
+   "date": "26/12/18",
+   "close": 40.5,
+   "chg": -0.37,
    "ma": {
-    "ma5": 40.51,
-    "ma10": 41.06,
-    "ma20": 40.71
+    "ma5": 40.59,
+    "ma10": 40.96,
+    "ma20": 40.76
    },
-   "top": 41.06,
-   "gapPct": 1.01,
+   "top": 40.96,
+   "gapPct": 1.14,
    "line": "待突破",
    "rows": [
+    "26/12/18 39.95 40.5 39.95 40.5 5",
     "26/12/17 40.65 40.65 39.7 40.65 11",
     "26/12/16 40.95 41 40 40.1 7",
     "26/12/15 41 41 41 41 4",
@@ -8443,8 +8464,7 @@
     "26/11/25 40.45 40.45 39 40.3 30",
     "26/11/24 40.5 40.65 39.8 40.3 42",
     "26/11/23 39.5 40 38.2 40 68",
-    "26/11/20 36.2 39.5 36.2 39.5 79",
-    "26/11/19 40.25 40.5 38 38.85 90"
+    "26/11/20 36.2 39.5 36.2 39.5 79"
    ],
    "src": "Yahoo（未經網站 stock 函式核對）"
   },
@@ -9401,6 +9421,7 @@
  },
  "errors": [
   "json https://www.tpex.org.tw/openapi/v1/t187ap04_O: Expecting value: line 1 column 1 (char 0)",
-  "json https://www.tpex.org.tw/openapi/v1/mopsfe_t187ap04_O: Expecting value: line 1 column 1 (char 0)"
+  "json https://www.tpex.org.tw/openapi/v1/mopsfe_t187ap04_O: Expecting value: line 1 column 1 (char 0)",
+  "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261217&selectType=ALLBUT0999&response=json: <urlopen error [Errno -5] No address associated with hostname>"
  ]
 }
