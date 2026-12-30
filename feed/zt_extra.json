@@ -1,6 +1,85 @@
 {
- "generated": "2026-12-30T10:48",
+ "generated": "2026-12-30T11:56",
  "news": [
+  {
+   "src": "鉅亨網",
+   "cat": "tw_stock",
+   "title": "味全股臨會通過參與都市更新案 有助松江南京商圈房市發展",
+   "time": "2026-12-30 11:52",
+   "url": "https://news.cnyes.com/news/id/6708885",
+   "desc": "",
+   "codes": [
+    "1201",
+    "2207"
+   ]
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "tw_stock",
+   "title": "AI股遇逆風！全球股票型基金年終排名大洗牌 前十強換人當",
+   "time": "2026-12-30 11:48",
+   "url": "https://news.cnyes.com/news/id/6707973",
+   "desc": "",
+   "codes": []
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "tw_stock",
+   "title": "轉職潮倒數！2027年Q1近8成9企業徵才 路易莎幹部月薪上看7萬",
+   "time": "2026-12-30 11:46",
+   "url": "https://news.cnyes.com/news/id/6708861",
+   "desc": "主計總處估今年及明年經濟成長率13.28%、6.51%，明年每人GDP破5萬美元\n1111調查：2027年Q1有88.7%企業徵才，路易莎餐飲起薪4萬元、幹部月薪上看7萬",
+   "codes": []
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "tw_stock",
+   "title": "〈房產〉央行鬆綁前豪宅交易量縮價揚 雙北這些豪宅今年身價都創新高",
+   "time": "2026-12-30 11:24",
+   "url": "https://news.cnyes.com/news/id/6708862",
+   "desc": "",
+   "codes": []
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "tw_stock",
+   "title": "〈調薪成風潮〉近7成企業Q1加薪！平均調幅3.2% 輸給軍公教與基本工資",
+   "time": "2026-12-30 11:04",
+   "url": "https://news.cnyes.com/news/id/6708843",
+   "desc": "1111調查：69.3%企業擬於2027年Q1調薪，平均幅度3.2%，低於軍公教4%與基本工資4.75%。\n缺工集中業務、餐飲、醫事等職務；45%企業受AI衝擊，需重分工並提高AI技能要求。",
+   "codes": []
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "tw_stock",
+   "title": "MyData爆45.8萬戶個資疑外洩 數發部致歉並於今日10時開放官網查詢",
+   "time": "2026-12-30 11:04",
+   "url": "https://news.cnyes.com/news/id/6708854",
+   "desc": "MyData爆資安事件，45萬8986戶戶籍與身分證資料疑遭不當讀取；民眾可至check.moda.gov.tw查詢。\n數發部已通報調查局並封鎖境外IP，稱未外洩金融與通訊資料，弱點係後續AI複檢才發現。",
+   "codes": []
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "tw_stock",
+   "title": "昇達科獲1.06億元研發補助 加速布局新世代LEO通訊商機",
+   "time": "2026-12-30 11:03",
+   "url": "https://news.cnyes.com/news/id/6708844",
+   "desc": "昇達科獲經濟部兩項研發補助共1.06億元，聚焦Q、V、E頻段天線與W、D頻段最高170 GHz次太赫茲衛星酬載系統\n看好低軌衛星需求與SpaceX星艦完整回收帶動產業成長，昇達科將擴大產能與研發布局",
+   "codes": [
+    "3491"
+   ]
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "tw_stock",
+   "title": "〈焦點股〉元晶日本市場展望正面、明年H2拚單季損平 漲逾半根停板",
+   "time": "2026-12-30 10:55",
+   "url": "https://news.cnyes.com/news/id/6708842",
+   "desc": "",
+   "codes": [
+    "6443"
+   ]
+  },
   {
    "src": "鉅亨網",
    "cat": "tw_stock",
@@ -293,91 +372,66 @@
   },
   {
    "src": "鉅亨網",
-   "cat": "tw_stock",
-   "title": "鉅亨速報 - Factset 最新調查：環球晶(6488-TW)EPS預估上修至18.38元，預估目標價為805元",
-   "time": "2026-12-29 22:11",
-   "url": "https://news.cnyes.com/news/id/6708337",
-   "desc": "",
-   "codes": [
-    "6488"
-   ]
-  },
-  {
-   "src": "鉅亨網",
-   "cat": "tw_stock",
-   "title": "鉅亨速報 - Factset 最新調查：中砂(1560-TW)目標價調降至970元，幅度約3%",
-   "time": "2026-12-29 22:10",
-   "url": "https://news.cnyes.com/news/id/6708336",
-   "desc": "",
-   "codes": [
-    "1560"
-   ]
-  },
-  {
-   "src": "鉅亨網",
-   "cat": "tw_stock",
-   "title": "股利沒入帳？00406A配息延遲 受益人暴增逾5成塞爆系統！合庫銀致歉並回應",
-   "time": "2026-12-29 21:32",
-   "url": "https://news.cnyes.com/news/id/6708289",
-   "desc": "中信台灣收益(00406A)今發現金股利，卻未如往例上午入帳，投資人關注。\n合庫銀稱股利資料量較上月增逾5成致系統變慢，已啟動分批處理，預計今日全數入帳。",
+   "cat": "wd_stock",
+   "title": "川普稱美古談判進展順利！盧比歐頻繁接觸古巴、傳達談判條件",
+   "time": "2026-12-30 11:40",
+   "url": "https://news.cnyes.com/news/id/6708834",
+   "desc": "川普稱美古談判「非常順利」，盧比歐與古巴官員密切聯繫，並向對方提出華府條件。\n美軍空襲哈瓦那稱針對古巴軍武計畫設施，惟美情報稱古巴無人機能力過時且無攻擊美國能力。",
    "codes": []
   },
   {
    "src": "鉅亨網",
-   "cat": "tw_stock",
-   "title": "川普接連動武是「弱者心理」作祟？FT專欄作家：他愈怕當輸家 世界愈危險",
-   "time": "2026-12-29 21:18",
-   "url": "https://news.cnyes.com/news/id/6708244",
-   "desc": "《金融時報》專欄作家盧斯評論，川普接連動武源於「弱者心理」。\n他認為，川普涉台言論破壞美國長期戰略模糊政策，恐助長中俄冒險。",
-   "codes": [
-    "5347",
-    "8923"
-   ]
+   "cat": "wd_stock",
+   "title": "網路攻擊頻發 多國提醒民眾備些現金",
+   "time": "2026-12-30 11:37",
+   "url": "https://news.cnyes.com/news/id/6708622",
+   "desc": "臨近年末，網路攻擊接二連三。\n德意志銀行本月對410名市場人士的調查顯示，55.2%受訪者認為，重大網路攻擊是2027年金融市場穩定面臨的主要風險之一，上年僅7%。\n歐洲央行監管委員會成員安內莉·圖奧米寧近日表示，銀行今年向歐洲央行通報的網路安全事件已達90起，去年為45起。",
+   "codes": []
   },
   {
    "src": "鉅亨網",
-   "cat": "tw_stock",
-   "title": "289億元銀彈到位！兆豐銀主辦聯強聯貸 助攻AIDC與數位轉型商機",
-   "time": "2026-12-29 20:58",
-   "url": "https://news.cnyes.com/news/id/6708270",
-   "desc": "兆豐銀、合庫銀、第一銀統籌主辦聯強國際集團289億元聯貸案，已完成募集並簽約。\n資金將用於償還借款、充實營運週轉，助聯強掌握AI與HPC商機、優化財務結構。",
-   "codes": [
-    "2347"
-   ]
+   "cat": "wd_stock",
+   "title": "AI投資已席捲整個股市 投資人卻還沒真正察覺風險",
+   "time": "2026-12-30 11:31",
+   "url": "https://news.cnyes.com/news/id/6708516",
+   "desc": "Vanguard估AI相關企業占美股市值一半、風險逾2/3，明年將貢獻獲利成長逾半\n警告AI建設回收恐有時機落差，若轉型不順，未來3至5年美股年化報酬僅5%至8%",
+   "codes": []
   },
   {
    "src": "鉅亨網",
-   "cat": "tw_stock",
-   "title": "中華郵政賺翻！今年大賺107億元 王國材宣布：1/26普發現金開跑",
-   "time": "2026-12-29 20:39",
-   "url": "https://news.cnyes.com/news/id/6708263",
-   "desc": "2026年中華郵政獲利約107億元，連2年破百億；明年加速數位金融、AI智慧物流與冷鏈物流轉型。\n2027年1月26日起配合政府普發現金，郵局提供入帳、ATM領現及2月22日領現等服務。",
-   "codes": [
-    "2204"
-   ]
+   "cat": "wd_stock",
+   "title": "川普評估重啟對伊朗軍事行動！范斯會晤以色列國安顧問磋商區域局勢",
+   "time": "2026-12-30 11:20",
+   "url": "https://news.cnyes.com/news/id/6708835",
+   "desc": "范斯與以色列國安顧問阿隆在辛辛那提會談3小時，討論伊朗衝突與中東安全，川普正評估未來幾周是否對伊朗再動武。\n美方同時推動與伊朗直接談判，但德黑蘭要求先解除制裁與海上封鎖，否則不會展開談判。",
+   "codes": []
   },
   {
    "src": "鉅亨網",
-   "cat": "tw_stock",
-   "title": "陽明南港總部揭幕 分散的辦公部門有效整合",
-   "time": "2026-12-29 20:02",
-   "url": "https://news.cnyes.com/news/id/6708209",
-   "desc": "陽明今日舉行南港大樓揭幕暨54週年活動，董事長蔡豐明指進駐後可整合各地辦公部門。\n七堵大樓將作為船員訓練、新能源研究基地。",
-   "codes": [
-    "2101",
-    "2609"
-   ]
+   "cat": "wd_stock",
+   "title": "輝達「以租代買」有望翻轉估值！華爾街看本益比上看20倍",
+   "time": "2026-12-30 11:11",
+   "url": "https://news.cnyes.com/news/id/6708225",
+   "desc": "出口管制壓力下，分析師看好輝達推AI晶片租賃模式，稱可增經常性收入、提升獲利可預測性，本益比或升至15至20倍。\n中國業務過去估占營收25%至30%，美國擬禁向中國售Blackwell；輝達收跌1.23%至140.10美元，技術面仍弱。",
+   "codes": []
   },
   {
    "src": "鉅亨網",
-   "cat": "tw_stock",
-   "title": "立端11月自結純益年增156% EPS 0.68元",
-   "time": "2026-12-29 19:54",
-   "url": "https://news.cnyes.com/news/id/6708207",
+   "cat": "wd_stock",
+   "title": "金正恩：將在軍事上繼續全力支持俄羅斯",
+   "time": "2026-12-30 11:08",
+   "url": "https://news.cnyes.com/news/id/6708841",
    "desc": "",
-   "codes": [
-    "6245"
-   ]
+   "codes": []
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "wd_stock",
+   "title": "胡塞稱襲沙烏地能源設施與阿美泵站 喊撤離紅海7港 油市警戒升溫",
+   "time": "2026-12-30 11:00",
+   "url": "https://news.cnyes.com/news/id/6708768",
+   "desc": "胡塞宣稱夜襲沙烏地納季蘭、吉贊、延布阿美泵站與艾卜哈機場，沙烏地尚未證實，損害與供應影響待查。\n胡塞要求撤離紅海沿岸7港；若延布出口或港口停運獲證實，油價與運價恐再升。",
+   "codes": []
   },
   {
    "src": "鉅亨網",
@@ -590,68 +644,156 @@
   },
   {
    "src": "鉅亨網",
-   "cat": "wd_stock",
-   "title": "量崩價不跌！美國成屋銷售創2010年以來最慢 房價中位數卻持平",
-   "time": "2026-12-30 07:30",
-   "url": "https://news.cnyes.com/news/id/6708544",
-   "desc": "美國11月新屋銷售年率56.2萬戶、成屋349萬戶，雙雙探低；房貸需求也下滑\n房價仍撐住：新屋中位數41.18萬美元、成屋40.94萬美元，供給短缺與高端買盤支撐",
-   "codes": []
-  },
-  {
-   "src": "鉅亨網",
-   "cat": "wd_stock",
-   "title": "川普圈內人瓜分委內瑞拉戰利品！14名盟友搶油田 民眾仍陷307%通膨",
-   "time": "2026-12-30 07:20",
-   "url": "https://news.cnyes.com/news/id/6708542",
-   "desc": "路透揭川普政府主導委內瑞拉石油分配，至少14名前官員、盟友或捐款人獲利，交易多未公開招標且不透明\n美方取得油田35%股權並管控石油款項，委內瑞拉仍通膨高、缺水停電未解，民主黨擬查川普時代交易",
-   "codes": []
-  },
-  {
-   "src": "鉅亨網",
-   "cat": "wd_stock",
-   "title": "輝達利空出盡了？Deepwater創辦人：晶片出租模式有望推升估值、本益比上看20倍",
-   "time": "2026-12-30 07:10",
-   "url": "https://news.cnyes.com/news/id/6707692",
-   "desc": "Deepwater創辦人柯林頓稱輝達已度過最密集利空，出口管制影響多已反映在股價。\n輝達改採晶片「出租」模式，市場估值可望提升，預估本益比上看15至20倍。",
-   "codes": []
-  },
-  {
-   "src": "鉅亨網",
-   "cat": "wd_stock",
-   "title": "道瓊、標普500指數出現「死亡交叉」2025年4月來首見",
-   "time": "2026-12-30 07:00",
-   "url": "https://news.cnyes.com/news/id/6708519",
-   "desc": "標普500與道瓊29日出現死亡交叉，為2025年4月以來首見；分析師稱多屬落後指標，未必續跌。\n茨威格廣度推升未成形，標普僅52%成分股站上50日線，市場廣度改善仍不足。",
-   "codes": []
-  },
-  {
-   "src": "鉅亨網",
-   "cat": "wd_stock",
-   "title": "《紐時》：川普空襲古巴 向台灣釋出令人不安的訊號",
-   "time": "2026-12-30 06:50",
-   "url": "https://news.cnyes.com/news/id/6708524",
-   "desc": "川普稱台灣屬中國、推「唐羅主義」空襲古巴，遭指恐削弱美國協防台灣嚇阻力，讓習近平加大施壓空間\n專家憂北京趁川普任內加強軍事威嚇、孤立台灣並施壓擱置140億美元軍售；賴清德強調台灣在AI供應鏈的重要性",
-   "codes": []
-  },
-  {
-   "src": "鉅亨網",
-   "cat": "wd_stock",
-   "title": "黃仁勳麻煩不斷！輝達AI霸權鬆動 Google明年晶片產量傳追平",
-   "time": "2026-12-30 06:32",
-   "url": "https://news.cnyes.com/news/id/6708501",
-   "desc": "輝達面臨政治風暴與客戶轉向，Google明年晶片產量傳追平輝達，Meta也租用Google TPU算力。\n經銷商砍單增，但輝達仍估下年度營收成長75%至逾7000億美元，國會調查恐持續一年以上。",
+   "cat": "headline",
+   "title": "味全股臨會通過參與都市更新案 有助松江南京商圈房市發展",
+   "time": "2026-12-30 11:52",
+   "url": "https://news.cnyes.com/news/id/6708885",
+   "desc": "",
    "codes": [
-    "2330"
+    "1201",
+    "2207"
    ]
   },
   {
    "src": "鉅亨網",
-   "cat": "wd_stock",
-   "title": "不是AI就借不到錢 生育貸款公司Future Family聲請破產 員工100人砍到15人",
-   "time": "2026-12-30 06:30",
-   "url": "https://news.cnyes.com/news/id/6708532",
-   "desc": "Future Family在德州申請破產重整，擬削減約100萬美元債務，並把股權交給最大債權人Clear Haven Capital Management。\n這家舊金山生育貸款新創自2016年以來放貸2.8億美元、服務逾1.4萬名客戶，但仍未獲利，員工已從100人縮至15人。",
+   "cat": "headline",
+   "title": "AI股遇逆風！全球股票型基金年終排名大洗牌 前十強換人當",
+   "time": "2026-12-30 11:48",
+   "url": "https://news.cnyes.com/news/id/6707973",
+   "desc": "",
    "codes": []
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "headline",
+   "title": "轉職潮倒數！2027年Q1近8成9企業徵才 路易莎幹部月薪上看7萬",
+   "time": "2026-12-30 11:46",
+   "url": "https://news.cnyes.com/news/id/6708861",
+   "desc": "主計總處估今年及明年經濟成長率13.28%、6.51%，明年每人GDP破5萬美元\n1111調查：2027年Q1有88.7%企業徵才，路易莎餐飲起薪4萬元、幹部月薪上看7萬",
+   "codes": []
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "headline",
+   "title": "川普稱美古談判進展順利！盧比歐頻繁接觸古巴、傳達談判條件",
+   "time": "2026-12-30 11:40",
+   "url": "https://news.cnyes.com/news/id/6708834",
+   "desc": "川普稱美古談判「非常順利」，盧比歐與古巴官員密切聯繫，並向對方提出華府條件。\n美軍空襲哈瓦那稱針對古巴軍武計畫設施，惟美情報稱古巴無人機能力過時且無攻擊美國能力。",
+   "codes": []
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "headline",
+   "title": "網路攻擊頻發 多國提醒民眾備些現金",
+   "time": "2026-12-30 11:37",
+   "url": "https://news.cnyes.com/news/id/6708622",
+   "desc": "臨近年末，網路攻擊接二連三。\n德意志銀行本月對410名市場人士的調查顯示，55.2%受訪者認為，重大網路攻擊是2027年金融市場穩定面臨的主要風險之一，上年僅7%。\n歐洲央行監管委員會成員安內莉·圖奧米寧近日表示，銀行今年向歐洲央行通報的網路安全事件已達90起，去年為45起。",
+   "codes": []
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "headline",
+   "title": "AI投資已席捲整個股市 投資人卻還沒真正察覺風險",
+   "time": "2026-12-30 11:31",
+   "url": "https://news.cnyes.com/news/id/6708516",
+   "desc": "Vanguard估AI相關企業占美股市值一半、風險逾2/3，明年將貢獻獲利成長逾半\n警告AI建設回收恐有時機落差，若轉型不順，未來3至5年美股年化報酬僅5%至8%",
+   "codes": []
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "headline",
+   "title": "〈房產〉央行鬆綁前豪宅交易量縮價揚 雙北這些豪宅今年身價都創新高",
+   "time": "2026-12-30 11:24",
+   "url": "https://news.cnyes.com/news/id/6708862",
+   "desc": "",
+   "codes": []
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "headline",
+   "title": "川普評估重啟對伊朗軍事行動！范斯會晤以色列國安顧問磋商區域局勢",
+   "time": "2026-12-30 11:20",
+   "url": "https://news.cnyes.com/news/id/6708835",
+   "desc": "范斯與以色列國安顧問阿隆在辛辛那提會談3小時，討論伊朗衝突與中東安全，川普正評估未來幾周是否對伊朗再動武。\n美方同時推動與伊朗直接談判，但德黑蘭要求先解除制裁與海上封鎖，否則不會展開談判。",
+   "codes": []
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "headline",
+   "title": "輝達「以租代買」有望翻轉估值！華爾街看本益比上看20倍",
+   "time": "2026-12-30 11:11",
+   "url": "https://news.cnyes.com/news/id/6708225",
+   "desc": "出口管制壓力下，分析師看好輝達推AI晶片租賃模式，稱可增經常性收入、提升獲利可預測性，本益比或升至15至20倍。\n中國業務過去估占營收25%至30%，美國擬禁向中國售Blackwell；輝達收跌1.23%至140.10美元，技術面仍弱。",
+   "codes": []
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "headline",
+   "title": "金正恩：將在軍事上繼續全力支持俄羅斯",
+   "time": "2026-12-30 11:08",
+   "url": "https://news.cnyes.com/news/id/6708841",
+   "desc": "",
+   "codes": []
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "headline",
+   "title": "〈調薪成風潮〉近7成企業Q1加薪！平均調幅3.2% 輸給軍公教與基本工資",
+   "time": "2026-12-30 11:04",
+   "url": "https://news.cnyes.com/news/id/6708843",
+   "desc": "1111調查：69.3%企業擬於2027年Q1調薪，平均幅度3.2%，低於軍公教4%與基本工資4.75%。\n缺工集中業務、餐飲、醫事等職務；45%企業受AI衝擊，需重分工並提高AI技能要求。",
+   "codes": []
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "headline",
+   "title": "MyData爆45.8萬戶個資疑外洩 數發部致歉並於今日10時開放官網查詢",
+   "time": "2026-12-30 11:04",
+   "url": "https://news.cnyes.com/news/id/6708854",
+   "desc": "MyData爆資安事件，45萬8986戶戶籍與身分證資料疑遭不當讀取；民眾可至check.moda.gov.tw查詢。\n數發部已通報調查局並封鎖境外IP，稱未外洩金融與通訊資料，弱點係後續AI複檢才發現。",
+   "codes": []
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "headline",
+   "title": "昇達科獲1.06億元研發補助 加速布局新世代LEO通訊商機",
+   "time": "2026-12-30 11:03",
+   "url": "https://news.cnyes.com/news/id/6708844",
+   "desc": "昇達科獲經濟部兩項研發補助共1.06億元，聚焦Q、V、E頻段天線與W、D頻段最高170 GHz次太赫茲衛星酬載系統\n看好低軌衛星需求與SpaceX星艦完整回收帶動產業成長，昇達科將擴大產能與研發布局",
+   "codes": [
+    "3491"
+   ]
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "headline",
+   "title": "胡塞稱襲沙烏地能源設施與阿美泵站 喊撤離紅海7港 油市警戒升溫",
+   "time": "2026-12-30 11:00",
+   "url": "https://news.cnyes.com/news/id/6708768",
+   "desc": "胡塞宣稱夜襲沙烏地納季蘭、吉贊、延布阿美泵站與艾卜哈機場，沙烏地尚未證實，損害與供應影響待查。\n胡塞要求撤離紅海沿岸7港；若延布出口或港口停運獲證實，油價與運價恐再升。",
+   "codes": []
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "headline",
+   "title": "〈焦點股〉元晶日本市場展望正面、明年H2拚單季損平 漲逾半根停板",
+   "time": "2026-12-30 10:55",
+   "url": "https://news.cnyes.com/news/id/6708842",
+   "desc": "",
+   "codes": [
+    "6443"
+   ]
+  },
+  {
+   "src": "鉅亨網",
+   "cat": "headline",
+   "title": "AI客服在中國大量替代 用戶找不到人工客服 怒氣直線上飆",
+   "time": "2026-12-30 10:54",
+   "url": "https://news.cnyes.com/news/id/6708621",
+   "desc": "當AI越像人，人也越來越難找。遍尋不到人工客服的經歷，正在變成大眾日常。\n市面上人工客服的平均成本大約人民幣3,000元一個月，換成AI客服，月租最低只要99元。\n系統24小時在線，不鬧情緒、不離職、不要五險一金，還能同時接待成百上千個用戶。",
+   "codes": [
+    "3167"
+   ]
   },
   {
    "src": "鉅亨網",
@@ -824,187 +966,50 @@
    "codes": []
   },
   {
-   "src": "鉅亨網",
-   "cat": "headline",
-   "title": "以色列正式設立「機器人」軍種 兩年內無人機100萬架",
-   "time": "2026-12-30 09:54",
-   "url": "https://news.cnyes.com/news/id/6708612",
-   "desc": "以色列國防軍28日正式舉行機器人、自主系統及縱深作戰部隊成立儀式，象徵迎來陸軍、空軍、海軍之後第四大軍種。\n根據以軍公布的規劃，到2028年底這支新成立的部隊將擁有多達100萬架無人機。\n對一個人口僅約1,000萬的國家而言，這意味著平均每10名國民就對應一架軍用無人機。",
+   "src": "MoneyDJ",
+   "title": "輝達霸權動搖？傳台積等助攻 谷歌明年產量追平",
+   "time": "Wed, 30 Dec 2026 11:10:00 +0800",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=8dde2af2-8720-438d-af71-5c58447da2b9&utm_source=961818579618965796376857189696&utm_medium=RSS",
+   "desc": "內文連結",
    "codes": []
   },
   {
-   "src": "鉅亨網",
-   "cat": "headline",
-   "title": "黃仁勳赴中照帶手機藏風險！雪佛龍執行長稱從不帶個人裝置：返國會被裝滿不明軟體",
-   "time": "2026-12-30 09:50",
-   "url": "https://news.cnyes.com/news/id/6708584",
-   "desc": "雪佛龍執行長魏爾斯稱，公司每年面臨數千萬次駭客入侵嘗試，AI加速修補漏洞，近幾個月系統修補量已超過過去多年總和。\n魏爾斯指資安最大瓶頸是人才與更新測試，出國避帶個人裝置、返國交IT檢查，防止設備遭安裝未知軟體。",
+   "src": "MoneyDJ",
+   "title": "美國會擬加強AI監管 專家估科技巨頭可能受惠",
+   "time": "Wed, 30 Dec 2026 10:59:00 +0800",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=5ad95d7f-fe3f-432c-bae2-6b949b8d92f0&utm_source=961818579618965796376857189696&utm_medium=RSS",
+   "desc": "內文連結",
    "codes": []
   },
   {
-   "src": "鉅亨網",
-   "cat": "headline",
-   "title": "美股百年交易制度迎巨變！元大證首波布局備戰23小時新時代",
-   "time": "2026-12-30 09:40",
-   "url": "https://news.cnyes.com/news/id/6707856",
-   "desc": "那斯達克自2026/12/6起新增晚間9時至翌日凌晨4時夜盤，美股每日交易延長至23小時。\n元大證券已升級複委託系統，新增全日盤介面與下單選項，支援台灣白天交易美股。",
+   "src": "MoneyDJ",
+   "title": "北韓駭客今年竊幣近70億美元 創歷史新高",
+   "time": "Wed, 30 Dec 2026 10:51:00 +0800",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=d6d7300b-eff7-4a5b-b414-aefacf807dff&utm_source=961818579618965796376857189696&utm_medium=RSS",
+   "desc": "內文連結",
    "codes": []
   },
   {
-   "src": "鉅亨網",
-   "cat": "headline",
-   "title": "〈房產〉市調：2026全年新建案總銷跌破1.5兆元創新低 案量減3成",
-   "time": "2026-12-30 09:33",
-   "url": "https://news.cnyes.com/news/id/6708739",
-   "desc": "2026年全台新案總銷1.46兆元、年減3成，個案與推案戶數也雙減約3成，房市供給急凍。\n新竹縣市總銷翻倍至1,287.3億元；北台灣量縮價穩，中南部買氣轉弱，台南、高雄房價鬆動。",
-   "codes": [
-    "1473",
-    "2516",
-    "3038",
-    "5906"
-   ]
-  },
-  {
-   "src": "鉅亨網",
-   "cat": "headline",
-   "title": "美軍空襲古巴 民調：美國民眾「極不歡迎」",
-   "time": "2026-12-30 09:25",
-   "url": "https://news.cnyes.com/news/id/6708624",
-   "desc": "",
+   "src": "MoneyDJ",
+   "title": "《日股早盤》海運、商社揚 日經翻紅漲229點",
+   "time": "Wed, 30 Dec 2026 10:40:00 +0800",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=3db4f5b2-9afc-47ca-a570-322015e27a27&utm_source=961818579618965796376857189696&utm_medium=RSS",
+   "desc": "內文連結",
    "codes": []
   },
   {
-   "src": "鉅亨網",
-   "cat": "headline",
-   "title": "美光成AI需求疑慮縮影！Wedbush示警：AI支出若放緩 記憶體恐陷下行週期",
-   "time": "2026-12-30 09:20",
-   "url": "https://news.cnyes.com/news/id/6707807",
-   "desc": "Wedbush分析師Matt Bryson稱，美光股價反映市場憂AI資本支出放緩，若AI需求減弱且中國缺口無法由美國補上，記憶體業恐進入下行週期。\n川普拒簽《2026年出口管制現代化法案》，明年1月1日將自動生效，將收緊先進AI晶片銷中限制；美光今年來仍漲逾160%。",
-   "codes": []
-  },
-  {
-   "src": "鉅亨網",
-   "cat": "headline",
-   "title": "古巴前領導人囑咐家人 若美軍入侵 就「殺了他」",
-   "time": "2026-12-30 09:15",
-   "url": "https://news.cnyes.com/news/id/6708608",
-   "desc": "古巴前領導人勞爾・卡斯楚已指示家人，一旦美軍入侵古巴，務必將他殺死，不能讓他被美軍活捉。\n美軍強行抓捕委內瑞拉總統馬杜洛，並將其押往美國受審，進一步堅定了勞爾・卡斯楚不被美軍活捉的決心。\n古巴政府宣布與美國斷絕外交關係，並暫停接收美國遣返古巴移民的航班。",
-   "codes": []
-  },
-  {
-   "src": "鉅亨網",
-   "cat": "headline",
-   "title": "要見面先承認我是核武國家！金正恩：對川普仍有好感 私交極佳 條件是美國承認核武地位",
-   "time": "2026-12-30 09:10",
-   "url": "https://news.cnyes.com/news/id/6708609",
-   "desc": "金正恩稱對川普仍有好感，若美國尊重北韓憲法規定的擁核地位並撤回敵對政策，平壤可與美國好好相處。\n他重申無核化是紅線，誓言擴大核武與部署新洲際彈道飛彈系統，並警告將對美韓敵對行動作出反制。",
-   "codes": []
-  },
-  {
-   "src": "鉅亨網",
-   "cat": "headline",
-   "title": "AI監管前景受矚 馬斯克、祖克柏、奧特曼等巨頭2月赴國會作證",
-   "time": "2026-12-30 09:01",
-   "url": "https://news.cnyes.com/news/id/6708520",
-   "desc": "5位AI大咖2月9日赴美國會聽證，聚焦資安、法律責任與模型發布安全標準\n民主黨推FRONTIER法案強化AI審查；監管恐增成本但也利大型企業、影響2027年產業",
-   "codes": []
-  },
-  {
-   "src": "鉅亨網",
-   "cat": "headline",
-   "title": "山林水擬以發行CB及現增自市場籌約12億元預計下季完成",
-   "time": "2026-12-30 08:51",
-   "url": "https://news.cnyes.com/news/id/6708670",
-   "desc": "山林水申報生效以CB及現增籌資約12億元，最快2027年首季完成募集\n2026年前三季營收36.97億、純益6.33億年增70%；合約存量325億，外埔園區二期工程2027年4月完工、廚餘處理量升至9萬噸",
-   "codes": [
-    "2330",
-    "8473"
-   ]
-  },
-  {
-   "src": "鉅亨網",
-   "cat": "headline",
-   "title": "誰先看到誰先交易？月付10萬美元搶先看川普貼文 法官：侵害平等取得資訊 恐違憲",
-   "time": "2026-12-30 08:50",
-   "url": "https://news.cnyes.com/news/id/6708570",
-   "desc": "美國法官裁定，Truth Social付費服務Truth API讓訂閱者搶先看川普貼文，很可能違憲，侵害第一與第五修正案權利。\n法官暫未禁令，要求1月15日前補件；Truth API月費最高10萬美元、已帶來每月約120萬美元收入。",
-   "codes": []
-  },
-  {
-   "src": "鉅亨網",
-   "cat": "headline",
-   "title": "【台股強彈背後藏重磅】OpenAI讓AI自己做晶片！2027最看好的是這4+1族群",
-   "time": "2026-12-30 08:49",
-   "url": "https://news.cnyes.com/news/id/6708671",
-   "desc": "",
-   "codes": [
-    "1597",
-    "2049",
-    "2330",
-    "2359",
-    "2395",
-    "2454",
-    "3017",
-    "3081",
-    "3163",
-    "3324",
-    "3363",
-    "3443",
-    "3653",
-    "3661",
-    "3711",
-    "4576",
-    "4979",
-    "6166",
-    "6442"
-   ]
-  },
-  {
-   "src": "鉅亨網",
-   "cat": "headline",
-   "title": "研調：廣達持續受惠美系雲端客戶釋單 估明年占比達20.5%",
-   "time": "2026-12-30 08:43",
-   "url": "https://news.cnyes.com/news/id/6708381",
-   "desc": "DIGITIMES估2026至2031年全球伺服器CAGR達9%，2031年出貨破2,900萬台，高階AI伺服器占近3成。\n廣達明年受惠Meta通用型機種釋單，比重升至20.5%；",
-   "codes": [
-    "2317",
-    "2330",
-    "2382",
-    "4585"
-   ]
-  },
-  {
-   "src": "鉅亨網",
-   "cat": "headline",
-   "title": "螞蟻集團機器人大腦首秀就募60億元人民幣！20多家投資人搶進 估值逾200億元",
-   "time": "2026-12-30 08:30",
-   "url": "https://news.cnyes.com/news/id/6708557",
-   "desc": "螞蟻靈波完成A輪募資60億元人民幣，估值逾200億元；螞蟻集團持續參投，20多家產業與財務投資人搶進。\n資金將投入具身原生基礎模型研發與商業化落地，已合作鈦虎、樂聚等，布局工業、物流與生活服務。",
-   "codes": []
-  },
-  {
-   "src": "鉅亨網",
-   "cat": "headline",
-   "title": "輝達、Google明年恐包辦全球75% HBM需求！美光產能全數售罄",
-   "time": "2026-12-30 08:20",
-   "url": "https://news.cnyes.com/news/id/6708502",
-   "desc": "輝達與Google明年合計將占全球HBM需求75%，美光2027年HBM產能已全數售罄。\n分析師估Rubin與Google第八代TPU將推升HBM需求，美光預期HBM4明年初超越HBM3E。",
-   "codes": []
-  },
-  {
-   "src": "鉅亨網",
-   "cat": "headline",
-   "title": "盧比歐通話卡斯楚孫子！美國釋談判訊號、警告古巴不配合恐再動武",
-   "time": "2026-12-30 08:10",
-   "url": "https://news.cnyes.com/news/id/6708583",
-   "desc": "盧比歐與勞爾・卡斯楚孫子羅德里格斯・卡斯楚通話，表明美國盼以政治談判解決美古分歧。\n川普政府在攻擊古巴海軍造船廠後警告，若古巴政府不配合，可能再次發動軍事打擊。",
+   "src": "MoneyDJ",
+   "title": "《哈利波特》影集開播收視告捷 刷新HBO首播紀錄",
+   "time": "Wed, 30 Dec 2026 10:32:00 +0800",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=1afe9960-59a1-4c52-856f-052281d12128&utm_source=961818579618965796376857189696&utm_medium=RSS",
+   "desc": "內文連結",
    "codes": []
   },
   {
    "src": "MoneyDJ",
    "title": "月付10萬美元搶先看川普貼文 美法官認定恐違憲",
    "time": "Wed, 30 Dec 2026 10:03:00 +0800",
-   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=f443c55e-c8a7-43b4-856b-4840a773c756&utm_source=37185796665657966796575937&utm_medium=RSS",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=f443c55e-c8a7-43b4-856b-4840a773c756&utm_source=961818579618965796376857189696&utm_medium=RSS",
    "desc": "內文連結",
    "codes": []
   },
@@ -1012,7 +1017,7 @@
    "src": "MoneyDJ",
    "title": "日本黃金零售價格續跌、近1個月低 今年來跌17%",
    "time": "Wed, 30 Dec 2026 10:02:00 +0800",
-   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=9e8edbf4-7e8c-4709-9b36-922685d9c423&utm_source=37185796665657966796575937&utm_medium=RSS",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=9e8edbf4-7e8c-4709-9b36-922685d9c423&utm_source=961818579618965796376857189696&utm_medium=RSS",
    "desc": "內文連結",
    "codes": []
   },
@@ -1020,7 +1025,7 @@
    "src": "MoneyDJ",
    "title": "日本電視出貨量陷萎縮；OLED暴減近3成、連29縮",
    "time": "Wed, 30 Dec 2026 09:19:00 +0800",
-   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=803a54cc-5bf3-4c1a-8695-751296ec7277&utm_source=37185796665657966796575937&utm_medium=RSS",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=803a54cc-5bf3-4c1a-8695-751296ec7277&utm_source=961818579618965796376857189696&utm_medium=RSS",
    "desc": "內文連結",
    "codes": []
   },
@@ -1028,7 +1033,7 @@
    "src": "MoneyDJ",
    "title": "蘋果20週年iPhone 傳採三星新一代OLED材料M17",
    "time": "Wed, 30 Dec 2026 09:14:00 +0800",
-   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=a5875d94-bf8b-44fb-82bb-12854e69ec0e&utm_source=37185796665657966796575937&utm_medium=RSS",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=a5875d94-bf8b-44fb-82bb-12854e69ec0e&utm_source=961818579618965796376857189696&utm_medium=RSS",
    "desc": "內文連結",
    "codes": [
     "5007"
@@ -1038,7 +1043,7 @@
    "src": "MoneyDJ",
    "title": "貝瑞：AI泡沫破了但美股仍可能創高 伺機空輝達",
    "time": "Wed, 30 Dec 2026 09:06:00 +0800",
-   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=2fef81f2-0164-4b62-b451-960f3980b568&utm_source=37185796665657966796575937&utm_medium=RSS",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=2fef81f2-0164-4b62-b451-960f3980b568&utm_source=961818579618965796376857189696&utm_medium=RSS",
    "desc": "內文連結",
    "codes": []
   },
@@ -1046,7 +1051,7 @@
    "src": "MoneyDJ",
    "title": "星巴克規劃擴大食品業務 延續復甦動能",
    "time": "Wed, 30 Dec 2026 08:52:00 +0800",
-   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=3fdabf44-1bc2-4d4f-a082-9f995110af2d&utm_source=37185796665657966796575937&utm_medium=RSS",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=3fdabf44-1bc2-4d4f-a082-9f995110af2d&utm_source=961818579618965796376857189696&utm_medium=RSS",
    "desc": "內文連結",
    "codes": []
   },
@@ -1054,7 +1059,7 @@
    "src": "MoneyDJ",
    "title": "記憶體飆漲、日本PC出貨量暴減3成 僅蘋果增長",
    "time": "Wed, 30 Dec 2026 08:43:00 +0800",
-   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=686c6010-ca12-435d-a023-e2b2c287c912&utm_source=37185796665657966796575937&utm_medium=RSS",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=686c6010-ca12-435d-a023-e2b2c287c912&utm_source=961818579618965796376857189696&utm_medium=RSS",
    "desc": "內文連結",
    "codes": []
   },
@@ -1062,7 +1067,7 @@
    "src": "MoneyDJ",
    "title": "SpaceX「月球版星鏈」Lunarlink曝光 攻登月商機",
    "time": "Wed, 30 Dec 2026 08:39:00 +0800",
-   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=f6f06804-0dca-4f45-88a4-8732e34ca09d&utm_source=37185796665657966796575937&utm_medium=RSS",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=f6f06804-0dca-4f45-88a4-8732e34ca09d&utm_source=961818579618965796376857189696&utm_medium=RSS",
    "desc": "內文連結",
    "codes": []
   },
@@ -1070,7 +1075,7 @@
    "src": "MoneyDJ",
    "title": "莫德納專利官司勝訴、漲幅冠標普500 今年飆751%",
    "time": "Wed, 30 Dec 2026 08:21:00 +0800",
-   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=2e0ee282-cd16-42dd-a20c-b0365fbe4b7f&utm_source=37185796665657966796575937&utm_medium=RSS",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=2e0ee282-cd16-42dd-a20c-b0365fbe4b7f&utm_source=961818579618965796376857189696&utm_medium=RSS",
    "desc": "內文連結",
    "codes": []
   },
@@ -1078,7 +1083,7 @@
    "src": "MoneyDJ",
    "title": "《台股瞭望台》美債殖利率攀高 美股費半收黑等5則",
    "time": "Wed, 30 Dec 2026 08:09:00 +0800",
-   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=bf9d02d9-c298-41a9-b88d-626ff8881611&utm_source=37185796665657966796575937&utm_medium=RSS",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=bf9d02d9-c298-41a9-b88d-626ff8881611&utm_source=961818579618965796376857189696&utm_medium=RSS",
    "desc": "內文連結",
    "codes": []
   },
@@ -1086,7 +1091,7 @@
    "src": "MoneyDJ",
    "title": "Google AI模型程式碼驚傳遭竊 資安股逆勢跳高",
    "time": "Wed, 30 Dec 2026 08:01:00 +0800",
-   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=0d21485c-73e8-4c64-bcb1-f4fb4a773c13&utm_source=37185796665657966796575937&utm_medium=RSS",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=0d21485c-73e8-4c64-bcb1-f4fb4a773c13&utm_source=961818579618965796376857189696&utm_medium=RSS",
    "desc": "內文連結",
    "codes": []
   },
@@ -1094,7 +1099,7 @@
    "src": "MoneyDJ",
    "title": "民主黨擬嚴管AI 馬斯克等五巨頭將赴國會作證",
    "time": "Wed, 30 Dec 2026 08:00:00 +0800",
-   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=0af732dc-4bfc-4f65-8f71-cd812a55b623&utm_source=37185796665657966796575937&utm_medium=RSS",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=0af732dc-4bfc-4f65-8f71-cd812a55b623&utm_source=961818579618965796376857189696&utm_medium=RSS",
    "desc": "內文連結",
    "codes": []
   },
@@ -1102,7 +1107,7 @@
    "src": "MoneyDJ",
    "title": "2027年IPO熱潮延續？OpenAI、Databricks受矚",
    "time": "Wed, 30 Dec 2026 07:28:00 +0800",
-   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=b7b51449-fa60-4a9e-8006-ea839c77f483&utm_source=37185796665657966796575937&utm_medium=RSS",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=b7b51449-fa60-4a9e-8006-ea839c77f483&utm_source=961818579618965796376857189696&utm_medium=RSS",
    "desc": "內文連結",
    "codes": []
   },
@@ -1110,7 +1115,7 @@
    "src": "MoneyDJ",
    "title": "《美債》地緣衝突添通膨疑慮 殖利率全面走揚",
    "time": "Wed, 30 Dec 2026 07:23:00 +0800",
-   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=656ea6c1-75ac-4ddc-b16f-534c98e8dc39&utm_source=37185796665657966796575937&utm_medium=RSS",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=656ea6c1-75ac-4ddc-b16f-534c98e8dc39&utm_source=961818579618965796376857189696&utm_medium=RSS",
    "desc": "內文連結",
    "codes": []
   },
@@ -1118,51 +1123,7 @@
    "src": "MoneyDJ",
    "title": "中國出口暴增 亞洲輸歐貨櫃量續揚、創新高",
    "time": "Wed, 30 Dec 2026 07:12:00 +0800",
-   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=f02fe4a3-ce92-4bd2-87e8-557d576bf18c&utm_source=37185796665657966796575937&utm_medium=RSS",
-   "desc": "內文連結",
-   "codes": []
-  },
-  {
-   "src": "MoneyDJ",
-   "title": "《美股》耶誕行情恐落空？AI、記憶體股拖累費半",
-   "time": "Wed, 30 Dec 2026 07:09:00 +0800",
-   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=17a3feee-0778-4261-98c8-bb49163477cc&utm_source=37185796665657966796575937&utm_medium=RSS",
-   "desc": "內文連結",
-   "codes": []
-  },
-  {
-   "src": "MoneyDJ",
-   "title": "《歐股》歐股連八紅 創19個月來最長漲勢",
-   "time": "Wed, 30 Dec 2026 06:49:00 +0800",
-   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=5d8208d3-2bd1-42af-8952-016d8350e8f6&utm_source=37185796665657966796575937&utm_medium=RSS",
-   "desc": "內文連結",
-   "codes": []
-  },
-  {
-   "src": "MoneyDJ",
-   "title": "明年亞洲熱門企業：專家推台積電、三星、海力士",
-   "time": "Wed, 30 Dec 2026 06:49:00 +0800",
-   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=9dfa2f40-4689-4f58-a845-82cc16066def&utm_source=37185796665657966796575937&utm_medium=RSS",
-   "desc": "內文連結",
-   "codes": [
-    "2330",
-    "4923",
-    "5007"
-   ]
-  },
-  {
-   "src": "MoneyDJ",
-   "title": "《農產品》需求強勁支撐 CBOT玉米上漲1.9%",
-   "time": "Wed, 30 Dec 2026 06:14:00 +0800",
-   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=e613e274-58cf-4a0b-9c6e-f58692b58551&utm_source=37185796665657966796575937&utm_medium=RSS",
-   "desc": "內文連結",
-   "codes": []
-  },
-  {
-   "src": "MoneyDJ",
-   "title": "《貴金屬》COMEX黃金下跌1.1% ETF持倉減少",
-   "time": "Wed, 30 Dec 2026 06:14:00 +0800",
-   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=1cce6d38-3a10-4d51-95aa-3d499c511821&utm_source=37185796665657966796575937&utm_medium=RSS",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=f02fe4a3-ce92-4bd2-87e8-557d576bf18c&utm_source=961818579618965796376857189696&utm_medium=RSS",
    "desc": "內文連結",
    "codes": []
   },
@@ -2935,6 +2896,15 @@
     "dealer": 118,
     "total": 1468
    },
+   "6443": {
+    "code": "6443",
+    "name": "元晶",
+    "mkt": "上市",
+    "foreign": 1464,
+    "trust": 0,
+    "dealer": 0,
+    "total": 1464
+   },
    "6416": {
     "code": "6416",
     "name": "瑞祺電通",
@@ -2988,15 +2958,6 @@
     "trust": -15,
     "dealer": 151,
     "total": 1114
-   },
-   "1303": {
-    "code": "1303",
-    "name": "南亞",
-    "mkt": "上市",
-    "foreign": 2549,
-    "trust": -4851,
-    "dealer": 3353,
-    "total": 1052
    },
    "3450": {
     "code": "3450",
@@ -3115,6 +3076,15 @@
     "dealer": -76,
     "total": 550
    },
+   "1711": {
+    "code": "1711",
+    "name": "永光",
+    "mkt": "上市",
+    "foreign": 518,
+    "trust": 0,
+    "dealer": 6,
+    "total": 524
+   },
    "1513": {
     "code": "1513",
     "name": "中興電",
@@ -3168,6 +3138,15 @@
     "trust": 707,
     "dealer": 64,
     "total": 469
+   },
+   "1717": {
+    "code": "1717",
+    "name": "長興",
+    "mkt": "上市",
+    "foreign": 416,
+    "trust": 0,
+    "dealer": 45,
+    "total": 462
    },
    "6152": {
     "code": "6152",
@@ -3313,15 +3292,6 @@
     "dealer": -1,
     "total": 192
    },
-   "6614": {
-    "code": "6614",
-    "name": "資拓宏宇",
-    "mkt": "上市",
-    "foreign": 214,
-    "trust": 0,
-    "dealer": -35,
-    "total": 179
-   },
    "8028": {
     "code": "8028",
     "name": "昇陽半導體",
@@ -3358,15 +3328,6 @@
     "dealer": 22,
     "total": 140
    },
-   "6235": {
-    "code": "6235",
-    "name": "華孚",
-    "mkt": "上市",
-    "foreign": 130,
-    "trust": 0,
-    "dealer": 0,
-    "total": 130
-   },
    "2258": {
     "code": "2258",
     "name": "鴻華先進-創",
@@ -3375,6 +3336,15 @@
     "trust": 0,
     "dealer": -6,
     "total": 119
+   },
+   "2399": {
+    "code": "2399",
+    "name": "映泰",
+    "mkt": "上市",
+    "foreign": 114,
+    "trust": 0,
+    "dealer": 1,
+    "total": 114
    },
    "3443": {
     "code": "3443",
@@ -3510,6 +3480,15 @@
     "trust": 0,
     "dealer": 0,
     "total": 54
+   },
+   "2207": {
+    "code": "2207",
+    "name": "和泰車",
+    "mkt": "上市",
+    "foreign": 46,
+    "trust": 0,
+    "dealer": 6,
+    "total": 52
    },
    "6782": {
     "code": "6782",
@@ -3672,6 +3651,15 @@
     "trust": 0,
     "dealer": 1,
     "total": 15
+   },
+   "3705": {
+    "code": "3705",
+    "name": "永信",
+    "mkt": "上市",
+    "foreign": 14,
+    "trust": 0,
+    "dealer": 0,
+    "total": 14
    },
    "3038": {
     "code": "3038",
@@ -4087,6 +4075,15 @@
     "dealer": 91,
     "total": -90
    },
+   "1201": {
+    "code": "1201",
+    "name": "味全",
+    "mkt": "上市",
+    "foreign": -91,
+    "trust": 0,
+    "dealer": 1,
+    "total": -90
+   },
    "2204": {
     "code": "2204",
     "name": "中華",
@@ -4213,6 +4210,15 @@
     "dealer": -49,
     "total": -180
    },
+   "3167": {
+    "code": "3167",
+    "name": "大量",
+    "mkt": "上市",
+    "foreign": -168,
+    "trust": -10,
+    "dealer": -3,
+    "total": -181
+   },
    "6706": {
     "code": "6706",
     "name": "惠特",
@@ -4330,14 +4336,14 @@
     "dealer": -156,
     "total": -601
    },
-   "2101": {
-    "code": "2101",
-    "name": "南港",
+   "4904": {
+    "code": "4904",
+    "name": "遠傳",
     "mkt": "上市",
-    "foreign": -647,
-    "trust": 0,
-    "dealer": 42,
-    "total": -605
+    "foreign": 5473,
+    "trust": -6519,
+    "dealer": 55,
+    "total": -991
    },
    "3016": {
     "code": "3016",
@@ -4627,6 +4633,15 @@
     "dealer": 38,
     "total": -237
    },
+   "4129": {
+    "code": "4129",
+    "name": "聯合",
+    "mkt": "上櫃",
+    "foreign": -16,
+    "trust": 0,
+    "dealer": 0,
+    "total": -16
+   },
    "4153": {
     "code": "4153",
     "name": "鈺緯",
@@ -4672,15 +4687,6 @@
     "dealer": 0,
     "total": -234
    },
-   "4743": {
-    "code": "4743",
-    "name": "合一",
-    "mkt": "上櫃",
-    "foreign": 115,
-    "trust": 0,
-    "dealer": -30,
-    "total": 85
-   },
    "4903": {
     "code": "4903",
     "name": "聯光通",
@@ -4698,15 +4704,6 @@
     "trust": 0,
     "dealer": 21,
     "total": 210
-   },
-   "4923": {
-    "code": "4923",
-    "name": "力士",
-    "mkt": "上櫃",
-    "foreign": 25,
-    "trust": 0,
-    "dealer": 0,
-    "total": 25
    },
    "4979": {
     "code": "4979",
@@ -4797,15 +4794,6 @@
     "trust": 0,
     "dealer": 69,
     "total": 62
-   },
-   "6174": {
-    "code": "6174",
-    "name": "安碁",
-    "mkt": "上櫃",
-    "foreign": 19,
-    "trust": 0,
-    "dealer": 0,
-    "total": 19
    },
    "6182": {
     "code": "6182",
@@ -4996,6 +4984,15 @@
     "dealer": 5,
     "total": 23
    },
+   "7805": {
+    "code": "7805",
+    "name": "威聯通",
+    "mkt": "上櫃",
+    "foreign": 11,
+    "trust": 0,
+    "dealer": 1,
+    "total": 12
+   },
    "7828": {
     "code": "7828",
     "name": "創新服務",
@@ -5013,15 +5010,6 @@
     "trust": 0,
     "dealer": 0,
     "total": 10
-   },
-   "8054": {
-    "code": "8054",
-    "name": "安國",
-    "mkt": "上櫃",
-    "foreign": 44,
-    "trust": 0,
-    "dealer": -7,
-    "total": 37
    },
    "8064": {
     "code": "8064",
@@ -5688,9 +5676,9 @@
    "reg": "美",
    "ok": true,
    "date": "2026-12-29",
-   "last": 78.24,
-   "chg": -2.07,
-   "chg5": -4.52,
+   "last": 78.43,
+   "chg": -1.83,
+   "chg5": -4.28,
    "stateTxt": "收盤"
   },
   {
@@ -5699,9 +5687,9 @@
    "reg": "歐",
    "ok": true,
    "date": "2026-12-29",
-   "last": 86.3,
-   "chg": -4.27,
-   "chg5": -4.76,
+   "last": 86.54,
+   "chg": -4.0,
+   "chg5": -4.49,
    "stateTxt": "收盤"
   },
   {
@@ -5766,8 +5754,8 @@
    "ok": true,
    "date": "2026-12-29",
    "last": 5.45,
-   "chg": 1.11,
-   "chg5": 0.72,
+   "chg": 1.0,
+   "chg5": 0.61,
    "stateTxt": "收盤"
   },
   {
@@ -5958,7 +5946,7 @@
     "XOM",
     "CVX"
    ],
-   "avg": -1.14,
+   "avg": -1.01,
    "usUp": 2,
    "usN": 4,
    "tw": [
@@ -5970,8 +5958,8 @@
      "ok": true,
      "stat": null,
      "date": "2026-12-30",
-     "last": 79.9,
-     "chg": 2.44
+     "last": 81.3,
+     "chg": 4.23
     }
    ],
    "none": null
@@ -5997,8 +5985,8 @@
      "ok": true,
      "stat": null,
      "date": "2026-12-30",
-     "last": 20.95,
-     "chg": 1.45
+     "last": 20.9,
+     "chg": 1.21
     },
     {
      "code": "2618",
@@ -6008,8 +5996,8 @@
      "ok": true,
      "stat": null,
      "date": "2026-12-30",
-     "last": 47.15,
-     "chg": 2.5
+     "last": 47.1,
+     "chg": 2.39
     }
    ],
    "none": null
@@ -6023,7 +6011,7 @@
     "FCX",
     "SCCO"
    ],
-   "avg": -0.52,
+   "avg": -0.56,
    "usUp": 1,
    "usN": 3,
    "tw": [
@@ -6035,8 +6023,8 @@
      "ok": true,
      "stat": null,
      "date": "2026-12-30",
-     "last": 28.75,
-     "chg": 0.0
+     "last": 28.85,
+     "chg": 0.35
     },
     {
      "code": "1609",
@@ -6057,8 +6045,8 @@
      "ok": true,
      "stat": null,
      "date": "2026-12-30",
-     "last": 230.5,
-     "chg": -5.53
+     "last": 233.0,
+     "chg": -4.51
     }
    ],
    "none": null
@@ -6085,8 +6073,8 @@
      "ok": true,
      "stat": null,
      "date": "2026-12-30",
-     "last": 660.0,
-     "chg": -1.64
+     "last": 656.0,
+     "chg": -2.24
     },
     {
      "code": "1513",
@@ -6096,8 +6084,8 @@
      "ok": true,
      "stat": null,
      "date": "2026-12-30",
-     "last": 145.0,
-     "chg": -0.34
+     "last": 144.0,
+     "chg": -1.03
     },
     {
      "code": "1503",
@@ -6135,8 +6123,8 @@
      "ok": true,
      "stat": null,
      "date": "2026-12-30",
-     "last": 58.6,
-     "chg": 0.69
+     "last": 58.1,
+     "chg": -0.17
     }
    ],
    "none": "台股沒有核電設備直接對應：未確認"
@@ -6185,8 +6173,8 @@
      "ok": true,
      "stat": null,
      "date": "2026-12-30",
-     "last": 163.0,
-     "chg": -1.51
+     "last": 165.5,
+     "chg": 0.0
     },
     {
      "code": "6590",
@@ -6207,8 +6195,8 @@
      "ok": true,
      "stat": null,
      "date": "2026-12-30",
-     "last": 3980.0,
-     "chg": -0.13
+     "last": 3965.0,
+     "chg": -0.5
     },
     {
      "code": "4919",
@@ -6218,8 +6206,8 @@
      "ok": true,
      "stat": null,
      "date": "2026-12-30",
-     "last": 117.0,
-     "chg": -2.9
+     "last": 118.5,
+     "chg": -1.66
     }
    ],
    "none": null
@@ -6244,8 +6232,8 @@
      "ok": true,
      "stat": null,
      "date": "2026-12-30",
-     "last": 1440.0,
-     "chg": -1.37
+     "last": 1430.0,
+     "chg": -2.05
     },
     {
      "code": "6472",
@@ -6255,8 +6243,8 @@
      "ok": true,
      "stat": null,
      "date": "2026-12-30",
-     "last": 355.5,
-     "chg": 0.42
+     "last": 355.0,
+     "chg": 0.28
     },
     {
      "code": "4174",
@@ -6266,8 +6254,8 @@
      "ok": true,
      "stat": null,
      "date": "2026-12-30",
-     "last": 161.0,
-     "chg": -6.12
+     "last": 156.0,
+     "chg": -9.04
     }
    ],
    "none": null
@@ -6276,18 +6264,18 @@
  "stocks": {
   "6505": {
    "date": "26/12/30",
-   "close": 79.9,
-   "chg": 2.44,
+   "close": 81.3,
+   "chg": 4.23,
    "ma": {
-    "ma5": 76.56,
-    "ma10": 74.61,
-    "ma20": 78.24
+    "ma5": 76.84,
+    "ma10": 74.75,
+    "ma20": 78.31
    },
-   "top": 78.24,
-   "gapPct": -2.08,
+   "top": 78.31,
+   "gapPct": -3.68,
    "line": "站上三線",
    "rows": [
-    "26/12/30 76.5 80 76.2 79.9 4332",
+    "26/12/30 76.5 81.4 76.2 81.3 7771",
     "26/12/29 74.4 78.8 74.1 78 12655",
     "26/12/28 76.1 78.5 73.3 73.3 11689",
     "26/12/24 74.4 77.6 73.5 76.6 37003",
@@ -6313,18 +6301,18 @@
   },
   "2610": {
    "date": "26/12/30",
-   "close": 20.95,
-   "chg": 1.45,
+   "close": 20.9,
+   "chg": 1.21,
    "ma": {
-    "ma5": 20.87,
+    "ma5": 20.86,
     "ma10": 21.22,
     "ma20": 21.25
    },
    "top": 21.25,
-   "gapPct": 1.43,
+   "gapPct": 1.67,
    "line": "待突破",
    "rows": [
-    "26/12/30 20.65 20.95 20.65 20.95 5185",
+    "26/12/30 20.65 21.05 20.65 20.9 8081",
     "26/12/29 20.8 20.85 20.65 20.65 14943",
     "26/12/28 20.9 21.3 20.75 20.75 18279",
     "26/12/24 21.2 21.35 20.8 20.95 16901",
@@ -6350,18 +6338,18 @@
   },
   "2618": {
    "date": "26/12/30",
-   "close": 47.15,
-   "chg": 2.5,
+   "close": 47.1,
+   "chg": 2.39,
    "ma": {
-    "ma5": 46.07,
-    "ma10": 45.98,
+    "ma5": 46.06,
+    "ma10": 45.97,
     "ma20": 45.26
    },
-   "top": 46.07,
-   "gapPct": -2.29,
+   "top": 46.06,
+   "gapPct": -2.21,
    "line": "站上三線",
    "rows": [
-    "26/12/30 46.05 47.2 45.95 47.15 6259",
+    "26/12/30 46.05 47.35 45.95 47.1 9227",
     "26/12/29 45.75 46.15 45.65 46 11939",
     "26/12/28 45.7 46.1 45.2 45.9 28127",
     "26/12/24 46.25 46.65 45.1 45.6 42659",
@@ -6398,7 +6386,7 @@
    "gapPct": -1.32,
    "line": "站上三線",
    "rows": [
-    "26/12/30 28 28.2 27.85 27.95 306",
+    "26/12/30 28 28.2 27.85 27.95 393",
     "26/12/29 27.5 28 27.3 27.85 1047",
     "26/12/28 27.45 27.95 27.15 27.25 801",
     "26/12/24 27.5 27.7 27.1 27.45 851",
@@ -6424,18 +6412,18 @@
   },
   "2009": {
    "date": "26/12/30",
-   "close": 28.75,
-   "chg": 0.0,
+   "close": 28.85,
+   "chg": 0.35,
    "ma": {
-    "ma5": 28.62,
-    "ma10": 28.61,
+    "ma5": 28.64,
+    "ma10": 28.62,
     "ma20": 28.84
    },
    "top": 28.84,
-   "gapPct": 0.31,
-   "line": "待突破",
+   "gapPct": -0.03,
+   "line": "站上三線",
    "rows": [
-    "26/12/30 28.7 28.95 28.7 28.75 66",
+    "26/12/30 28.7 28.95 28.7 28.85 97",
     "26/12/29 29.2 29.2 28.7 28.75 322",
     "26/12/28 28.25 29.35 27.9 29 576",
     "26/12/24 28.45 28.45 27.7 28.25 563",
@@ -6461,18 +6449,18 @@
   },
   "1513": {
    "date": "26/12/30",
-   "close": 145.0,
-   "chg": -0.34,
+   "close": 144.0,
+   "chg": -1.03,
    "ma": {
-    "ma5": 142.0,
-    "ma10": 139.95,
-    "ma20": 138.3
+    "ma5": 141.8,
+    "ma10": 139.85,
+    "ma20": 138.25
    },
-   "top": 142.0,
-   "gapPct": -2.07,
+   "top": 141.8,
+   "gapPct": -1.53,
    "line": "站上三線",
    "rows": [
-    "26/12/30 145.5 146 143.5 145 832",
+    "26/12/30 145.5 146 143.5 144 977",
     "26/12/29 142.5 148 141 145.5 4322",
     "26/12/28 140 142 138.5 141 805",
     "26/12/24 140.5 141 138.5 139.5 729",
@@ -6509,7 +6497,7 @@
    "gapPct": -1.87,
    "line": "站上三線",
    "rows": [
-    "26/12/30 179 180.5 176 176.5 405",
+    "26/12/30 179 180.5 175.5 176.5 501",
     "26/12/29 173 182.5 171.5 179 2012",
     "26/12/28 169 174.5 168.5 170.5 469",
     "26/12/24 174.5 174.5 168.5 172 758",
@@ -6535,18 +6523,18 @@
   },
   "9933": {
    "date": "26/12/30",
-   "close": 58.6,
-   "chg": 0.69,
+   "close": 58.1,
+   "chg": -0.17,
    "ma": {
-    "ma5": 58.36,
-    "ma10": 57.56,
-    "ma20": 58.12
+    "ma5": 58.26,
+    "ma10": 57.51,
+    "ma20": 58.09
    },
-   "top": 58.36,
-   "gapPct": -0.41,
-   "line": "站上三線",
+   "top": 58.26,
+   "gapPct": 0.28,
+   "line": "待突破",
    "rows": [
-    "26/12/30 58.1 59.1 57.8 58.6 1733",
+    "26/12/30 58.1 59.1 57.8 58.1 2421",
     "26/12/29 57.9 58.8 57.4 58.2 3436",
     "26/12/28 58.3 58.3 55.2 57.6 4713",
     "26/12/24 59.6 60.3 58.3 58.4 3387",
@@ -6572,18 +6560,18 @@
   },
   "4919": {
    "date": "26/12/30",
-   "close": 117.0,
-   "chg": -2.9,
+   "close": 118.5,
+   "chg": -1.66,
    "ma": {
-    "ma5": 117.8,
-    "ma10": 113.3,
-    "ma20": 106.48
+    "ma5": 118.1,
+    "ma10": 113.45,
+    "ma20": 106.56
    },
-   "top": 117.8,
-   "gapPct": 0.68,
-   "line": "待突破",
+   "top": 118.1,
+   "gapPct": -0.34,
+   "line": "站上三線",
    "rows": [
-    "26/12/30 120 124.5 116 117 5737",
+    "26/12/30 120 124.5 116 118.5 6401",
     "26/12/29 115 122 112.5 120.5 10889",
     "26/12/28 118 120 109.5 112.5 11524",
     "26/12/24 122.5 125.5 115 121.5 25993",
@@ -6609,18 +6597,18 @@
   },
   "6446": {
    "date": "26/12/30",
-   "close": 1440.0,
-   "chg": -1.37,
+   "close": 1430.0,
+   "chg": -2.05,
    "ma": {
-    "ma5": 1446.0,
-    "ma10": 1355.0,
-    "ma20": 1309.5
+    "ma5": 1444.0,
+    "ma10": 1354.0,
+    "ma20": 1309.0
    },
-   "top": 1446.0,
-   "gapPct": 0.42,
+   "top": 1444.0,
+   "gapPct": 0.98,
    "line": "待突破",
    "rows": [
-    "26/12/30 1435 1450 1400 1440 1529",
+    "26/12/30 1435 1450 1400 1430 1734",
     "26/12/29 1445 1465 1420 1460 1869",
     "26/12/28 1445 1470 1385 1445 3493",
     "26/12/24 1455 1475 1395 1440 6012",
@@ -6646,18 +6634,18 @@
   },
   "6472": {
    "date": "26/12/30",
-   "close": 355.5,
-   "chg": 0.42,
+   "close": 355.0,
+   "chg": 0.28,
    "ma": {
-    "ma5": 366.8,
-    "ma10": 352.65,
-    "ma20": 323.5
+    "ma5": 366.7,
+    "ma10": 352.6,
+    "ma20": 323.48
    },
-   "top": 366.8,
-   "gapPct": 3.18,
+   "top": 366.7,
+   "gapPct": 3.3,
    "line": "待突破",
    "rows": [
-    "26/12/30 354 361.5 354 355.5 166",
+    "26/12/30 354 361.5 354 355 208",
     "26/12/29 372 372.5 352 354 1060",
     "26/12/28 381.5 382.5 362 372 1924",
     "26/12/24 374 407 367.5 380.5 3708",
@@ -6683,18 +6671,18 @@
   },
   "6140": {
    "date": "26/12/30",
-   "close": 34.3,
-   "chg": 6.52,
+   "close": 34.6,
+   "chg": 7.45,
    "ma": {
-    "ma5": 32.55,
-    "ma10": 33.77,
-    "ma20": 36.32
+    "ma5": 32.61,
+    "ma10": 33.8,
+    "ma20": 36.33
    },
-   "top": 36.32,
-   "gapPct": 5.89,
+   "top": 36.33,
+   "gapPct": 5.0,
    "line": "待突破",
    "rows": [
-    "26/12/30 33.25 35.4 33 34.3 9396",
+    "26/12/30 33.25 35.4 33 34.6 10360",
     "26/12/29 29.85 32.2 29.35 32.2 3222",
     "26/12/28 31.55 32.5 29 29.3 3089",
     "26/12/24 35.85 36.2 31.5 32 10736",
@@ -6720,18 +6708,18 @@
   },
   "3555": {
    "date": "26/12/30",
-   "close": 149.0,
-   "chg": 6.43,
+   "close": 154.0,
+   "chg": 10.0,
    "ma": {
-    "ma5": 141.7,
-    "ma10": 138.05,
-    "ma20": 136.22
+    "ma5": 142.7,
+    "ma10": 138.55,
+    "ma20": 136.47
    },
-   "top": 141.7,
-   "gapPct": -4.9,
+   "top": 142.7,
+   "gapPct": -7.34,
    "line": "站上三線",
    "rows": [
-    "26/12/30 142 150 142 149 66",
+    "26/12/30 142 154 142 154 197",
     "26/12/29 153.5 153.5 140 140 129",
     "26/12/28 138.5 151.5 133 148.5 249",
     "26/12/24 139 143 132 138 88",
@@ -6757,18 +6745,18 @@
   },
   "3285": {
    "date": "26/12/30",
-   "close": 44.7,
-   "chg": -2.83,
+   "close": 44.95,
+   "chg": -2.28,
    "ma": {
-    "ma5": 47.47,
-    "ma10": 49.92,
-    "ma20": 54.68
+    "ma5": 47.52,
+    "ma10": 49.95,
+    "ma20": 54.69
    },
-   "top": 54.68,
-   "gapPct": 22.33,
+   "top": 54.69,
+   "gapPct": 21.67,
    "line": "離三線太遠",
    "rows": [
-    "26/12/30 44.55 45.6 44.55 44.7 105",
+    "26/12/30 44.55 45.6 44.35 44.95 172",
     "26/12/29 45.5 46.8 44.75 46 306",
     "26/12/28 48.9 49.55 45 45.5 443",
     "26/12/24 52.3 52.7 49.05 49.35 675",
@@ -6794,18 +6782,18 @@
   },
   "3051": {
    "date": "26/12/30",
-   "close": 28.05,
-   "chg": 4.66,
+   "close": 27.85,
+   "chg": 3.92,
    "ma": {
-    "ma5": 27.17,
-    "ma10": 27.45,
+    "ma5": 27.13,
+    "ma10": 27.44,
     "ma20": 24.69
    },
-   "top": 27.45,
-   "gapPct": -2.14,
+   "top": 27.44,
+   "gapPct": -1.47,
    "line": "站上三線",
    "rows": [
-    "26/12/30 27.15 28.2 27.05 28.05 6301",
+    "26/12/30 27.15 29.4 27.05 27.85 11859",
     "26/12/29 25.95 27.15 24.95 26.8 8798",
     "26/12/28 27.15 27.5 25.25 25.85 6238",
     "26/12/24 28.4 28.5 26.8 27.15 7721",
@@ -6831,18 +6819,18 @@
   },
   "1476": {
    "date": "26/12/30",
-   "close": 374.0,
-   "chg": -0.53,
+   "close": 375.0,
+   "chg": -0.27,
    "ma": {
-    "ma5": 380.4,
-    "ma10": 386.25,
-    "ma20": 385.65
+    "ma5": 380.6,
+    "ma10": 386.35,
+    "ma20": 385.7
    },
-   "top": 386.25,
-   "gapPct": 3.28,
+   "top": 386.35,
+   "gapPct": 3.03,
    "line": "待突破",
    "rows": [
-    "26/12/30 376.5 380 373 374 253",
+    "26/12/30 376.5 380 373 375 351",
     "26/12/29 380 380 373 376 762",
     "26/12/28 386.5 388 376 379 580",
     "26/12/24 387.5 395 384.5 386.5 1246",
@@ -6868,18 +6856,18 @@
   },
   "6272": {
    "date": "26/12/30",
-   "close": 23.6,
-   "chg": 2.16,
+   "close": 23.85,
+   "chg": 3.25,
    "ma": {
-    "ma5": 23.06,
-    "ma10": 23.24,
-    "ma20": 23.63
+    "ma5": 23.11,
+    "ma10": 23.26,
+    "ma20": 23.64
    },
-   "top": 23.63,
-   "gapPct": 0.13,
-   "line": "待突破",
+   "top": 23.64,
+   "gapPct": -0.88,
+   "line": "站上三線",
    "rows": [
-    "26/12/30 23.05 23.75 22.9 23.6 62",
+    "26/12/30 23.05 23.85 22.9 23.85 78",
     "26/12/29 22.7 23.35 22.7 23.1 61",
     "26/12/28 22.55 23.25 22.3 22.8 136",
     "26/12/24 22.75 23.25 22.3 23.05 133",
@@ -6905,18 +6893,18 @@
   },
   "7828": {
    "date": "26/12/30",
-   "close": 1145.0,
-   "chg": -2.55,
+   "close": 1140.0,
+   "chg": -2.98,
    "ma": {
-    "ma5": 1147.0,
-    "ma10": 1198.0,
-    "ma20": 1252.25
+    "ma5": 1146.0,
+    "ma10": 1197.5,
+    "ma20": 1252.0
    },
-   "top": 1252.25,
-   "gapPct": 9.37,
+   "top": 1252.0,
+   "gapPct": 9.82,
    "line": "離三線太遠",
    "rows": [
-    "26/12/30 1145 1145 1130 1145 11",
+    "26/12/30 1145 1145 1130 1140 22",
     "26/12/29 1125 1185 1120 1175 70",
     "26/12/28 1145 1160 1100 1120 61",
     "26/12/24 1215 1215 1140 1175 79",
@@ -6942,18 +6930,18 @@
   },
   "7689": {
    "date": "26/12/30",
-   "close": 130.0,
-   "chg": -4.06,
+   "close": 133.0,
+   "chg": -1.85,
    "ma": {
-    "ma5": 135.6,
-    "ma10": 137.2,
-    "ma20": 135.72
+    "ma5": 136.2,
+    "ma10": 137.5,
+    "ma20": 135.88
    },
-   "top": 137.2,
-   "gapPct": 5.54,
+   "top": 137.5,
+   "gapPct": 3.38,
    "line": "待突破",
    "rows": [
-    "26/12/30 134.5 135.5 130 130 47",
+    "26/12/30 134.5 135.5 128 133 79",
     "26/12/29 136.5 137 132 135.5 129",
     "26/12/28 137.5 138 137 137 47",
     "26/12/24 138 138.5 136 137.5 32",
@@ -6979,18 +6967,18 @@
   },
   "6691": {
    "date": "26/12/30",
-   "close": 558.0,
-   "chg": -2.11,
+   "close": 559.0,
+   "chg": -1.93,
    "ma": {
-    "ma5": 567.0,
-    "ma10": 564.5,
-    "ma20": 558.1
+    "ma5": 567.2,
+    "ma10": 564.6,
+    "ma20": 558.15
    },
-   "top": 567.0,
-   "gapPct": 1.61,
+   "top": 567.2,
+   "gapPct": 1.47,
    "line": "待突破",
    "rows": [
-    "26/12/30 565 568 552 558 323",
+    "26/12/30 565 568 552 559 518",
     "26/12/29 561 571 556 570 1040",
     "26/12/28 578 578 526 561 1084",
     "26/12/24 583 585 574 575 221",
@@ -7016,18 +7004,18 @@
   },
   "2491": {
    "date": "26/12/30",
-   "close": 28.25,
-   "chg": 7.62,
+   "close": 28.85,
+   "chg": 9.9,
    "ma": {
-    "ma5": 25.86,
-    "ma10": 25.48,
-    "ma20": 26.43
+    "ma5": 25.98,
+    "ma10": 25.54,
+    "ma20": 26.46
    },
-   "top": 26.43,
-   "gapPct": -6.44,
+   "top": 26.46,
+   "gapPct": -8.28,
    "line": "站上三線",
    "rows": [
-    "26/12/30 27.95 28.85 26.6 28.25 847",
+    "26/12/30 27.95 28.85 26.6 28.85 1076",
     "26/12/29 23.8 26.25 23.8 26.25 306",
     "26/12/28 24.45 24.95 23.2 23.9 468",
     "26/12/24 26.35 26.35 25.1 25.1 199",
@@ -7053,18 +7041,18 @@
   },
   "7709": {
    "date": "26/12/30",
-   "close": 77.1,
-   "chg": -2.03,
+   "close": 77.5,
+   "chg": -1.52,
    "ma": {
-    "ma5": 77.52,
-    "ma10": 75.77,
-    "ma20": 75.57
+    "ma5": 77.6,
+    "ma10": 75.81,
+    "ma20": 75.59
    },
-   "top": 77.52,
-   "gapPct": 0.54,
+   "top": 77.6,
+   "gapPct": 0.13,
    "line": "待突破",
    "rows": [
-    "26/12/30 79.8 80.4 76.2 77.1 79",
+    "26/12/30 79.8 80.4 76.2 77.5 82",
     "26/12/29 79.5 83 78.3 78.7 104",
     "26/12/28 80.9 80.9 75.5 78.8 84",
     "26/12/24 76.6 79.6 75.6 79.3 127",
@@ -7090,18 +7078,18 @@
   },
   "2405": {
    "date": "26/12/30",
-   "close": 14.55,
-   "chg": -0.68,
+   "close": 14.7,
+   "chg": 0.34,
    "ma": {
-    "ma5": 14.46,
-    "ma10": 14.11,
-    "ma20": 13.37
+    "ma5": 14.49,
+    "ma10": 14.12,
+    "ma20": 13.38
    },
-   "top": 14.46,
-   "gapPct": -0.62,
+   "top": 14.49,
+   "gapPct": -1.43,
    "line": "站上三線",
    "rows": [
-    "26/12/30 14.7 15.2 14.5 14.55 1269",
+    "26/12/30 14.7 15.2 14.5 14.7 2135",
     "26/12/29 14.4 15.2 14 14.65 2662",
     "26/12/28 14.05 14.7 13.8 14.1 1861",
     "26/12/24 15 15.2 14.2 14.3 3290",
@@ -7138,7 +7126,7 @@
    "gapPct": -1.36,
    "line": "站上三線",
    "rows": [
-    "26/12/30 83.3 85.4 81.6 82.6 3951",
+    "26/12/30 83.3 85.4 81.6 82.6 4346",
     "26/12/29 80.8 85.4 80.5 83.1 13326",
     "26/12/28 82.5 85.9 79.5 79.6 12157",
     "26/12/24 81.9 84.8 79.7 83 16274",
@@ -7164,18 +7152,18 @@
   },
   "1799": {
    "date": "26/12/30",
-   "close": 28.4,
-   "chg": -1.56,
+   "close": 28.35,
+   "chg": -1.73,
    "ma": {
-    "ma5": 28.87,
-    "ma10": 29.5,
-    "ma20": 28.28
+    "ma5": 28.86,
+    "ma10": 29.49,
+    "ma20": 28.27
    },
-   "top": 29.5,
-   "gapPct": 3.87,
+   "top": 29.49,
+   "gapPct": 4.02,
    "line": "待突破",
    "rows": [
-    "26/12/30 28.85 28.85 28.35 28.4 108",
+    "26/12/30 28.85 28.85 28.35 28.35 162",
     "26/12/29 28.55 29.7 28.25 28.85 437",
     "26/12/28 28.3 30.55 27 28.85 1356",
     "26/12/24 28.5 29.75 28.2 28.2 1322",
@@ -7201,18 +7189,18 @@
   },
   "3297": {
    "date": "26/12/30",
-   "close": 26.15,
-   "chg": 0.97,
+   "close": 26.25,
+   "chg": 1.35,
    "ma": {
-    "ma5": 25.72,
-    "ma10": 27.04,
-    "ma20": 26.45
+    "ma5": 25.74,
+    "ma10": 27.05,
+    "ma20": 26.46
    },
-   "top": 27.04,
-   "gapPct": 3.4,
+   "top": 27.05,
+   "gapPct": 3.05,
    "line": "待突破",
    "rows": [
-    "26/12/30 26.05 26.8 26 26.15 47",
+    "26/12/30 26.05 26.8 26 26.25 52",
     "26/12/29 25 26.2 25 25.9 95",
     "26/12/28 25.45 25.8 24.7 24.85 87",
     "26/12/24 26.1 26.55 25.6 25.65 85",
@@ -7238,18 +7226,18 @@
   },
   "6658": {
    "date": "26/12/30",
-   "close": 144.0,
-   "chg": -1.37,
+   "close": 143.5,
+   "chg": -1.71,
    "ma": {
-    "ma5": 144.9,
-    "ma10": 150.4,
-    "ma20": 147.45
+    "ma5": 144.8,
+    "ma10": 150.35,
+    "ma20": 147.43
    },
-   "top": 150.4,
-   "gapPct": 4.44,
+   "top": 150.35,
+   "gapPct": 4.77,
    "line": "待突破",
    "rows": [
-    "26/12/30 146 147 143.5 144 36",
+    "26/12/30 146 147 143.5 143.5 44",
     "26/12/29 143 150 141 146 140",
     "26/12/28 142 146.5 136.5 141 200",
     "26/12/24 151 151.5 144 145 226",
@@ -7274,18 +7262,19 @@
    "src": "Yahoo（未經網站 stock 函式核對）"
   },
   "2321": {
-   "date": "26/12/29",
-   "close": 36.45,
-   "chg": 9.95,
+   "date": "26/12/30",
+   "close": 39.2,
+   "chg": 7.54,
    "ma": {
-    "ma5": 34.03,
-    "ma10": 33.02,
-    "ma20": 32.01
+    "ma5": 35.12,
+    "ma10": 33.84,
+    "ma20": 32.44
    },
-   "top": 34.03,
-   "gapPct": -6.64,
+   "top": 35.12,
+   "gapPct": -10.41,
    "line": "站上三線",
    "rows": [
+    "26/12/30 38.1 39.2 38.1 39.2 4",
     "26/12/29 34.1 36.45 34.1 36.45 22",
     "26/12/28 33.15 33.15 33.15 33.15 3",
     "26/12/24 36.75 36.8 33.3 33.3 18",
@@ -7305,25 +7294,24 @@
     "26/12/04 30.5 30.5 30.5 30.5 0",
     "26/12/03 30.5 30.5 30.5 30.5 0",
     "26/12/02 30.5 30.5 30.5 30.5 0",
-    "26/12/01 30.5 30.5 30.5 30.5 0",
-    "26/11/30 30.5 30.5 30.5 30.5 0"
+    "26/12/01 30.5 30.5 30.5 30.5 0"
    ],
    "src": "Yahoo（未經網站 stock 函式核對）"
   },
   "2030": {
    "date": "26/12/30",
-   "close": 24.9,
-   "chg": 1.43,
+   "close": 24.85,
+   "chg": 1.22,
    "ma": {
-    "ma5": 24.58,
+    "ma5": 24.57,
     "ma10": 24.75,
-    "ma20": 24.47
+    "ma20": 24.46
    },
    "top": 24.75,
-   "gapPct": -0.6,
+   "gapPct": -0.4,
    "line": "站上三線",
    "rows": [
-    "26/12/30 24.5 25 24.35 24.9 411",
+    "26/12/30 24.5 25.05 24.35 24.85 620",
     "26/12/29 24.6 24.6 24.15 24.55 761",
     "26/12/28 24.65 24.8 24 24.2 704",
     "26/12/24 25 25 24.55 24.75 418",
@@ -7349,18 +7337,18 @@
   },
   "8289": {
    "date": "26/12/30",
-   "close": 37.75,
-   "chg": 0.13,
+   "close": 37.6,
+   "chg": -0.27,
    "ma": {
-    "ma5": 37.49,
-    "ma10": 38.27,
-    "ma20": 39.68
+    "ma5": 37.46,
+    "ma10": 38.25,
+    "ma20": 39.67
    },
-   "top": 39.68,
-   "gapPct": 5.11,
+   "top": 39.67,
+   "gapPct": 5.51,
    "line": "待突破",
    "rows": [
-    "26/12/30 37.2 38.4 37 37.75 79",
+    "26/12/30 37.2 38.4 37 37.6 95",
     "26/12/29 37.05 37.95 37.05 37.7 141",
     "26/12/28 37.75 38.25 35.6 36.5 242",
     "26/12/24 38.75 39.7 37.65 37.7 436",
@@ -7386,18 +7374,18 @@
   },
   "1808": {
    "date": "26/12/30",
-   "close": 36.8,
-   "chg": -0.27,
+   "close": 36.7,
+   "chg": -0.54,
    "ma": {
-    "ma5": 37.5,
+    "ma5": 37.48,
     "ma10": 37.95,
     "ma20": 40.22
    },
    "top": 40.22,
-   "gapPct": 9.29,
+   "gapPct": 9.59,
    "line": "離三線太遠",
    "rows": [
-    "26/12/30 36.9 36.9 36.7 36.8 68",
+    "26/12/30 36.9 36.9 36.5 36.7 126",
     "26/12/29 37.55 38.1 36.85 36.9 312",
     "26/12/28 37.65 38 37.6 37.7 89",
     "26/12/24 38.4 38.45 37.6 38.4 294",
@@ -7423,18 +7411,18 @@
   },
   "3701": {
    "date": "26/12/30",
-   "close": 48.6,
-   "chg": -0.21,
+   "close": 48.55,
+   "chg": -0.31,
    "ma": {
-    "ma5": 47.75,
+    "ma5": 47.74,
     "ma10": 50.54,
     "ma20": 55.73
    },
    "top": 55.73,
-   "gapPct": 14.67,
+   "gapPct": 14.79,
    "line": "離三線太遠",
    "rows": [
-    "26/12/30 48.6 50.5 48.25 48.6 3023",
+    "26/12/30 48.6 50.5 48.25 48.55 3322",
     "26/12/29 47.4 48.85 46.85 48.7 2853",
     "26/12/28 46.25 47.75 44.05 46.35 2390",
     "26/12/24 49.6 49.6 47 47.1 2879",
@@ -7460,18 +7448,18 @@
   },
   "4903": {
    "date": "26/12/30",
-   "close": 40.1,
-   "chg": 0.0,
+   "close": 40.3,
+   "chg": 0.5,
    "ma": {
-    "ma5": 38.84,
-    "ma10": 39.36,
-    "ma20": 40.72
+    "ma5": 38.88,
+    "ma10": 39.38,
+    "ma20": 40.73
    },
-   "top": 40.72,
-   "gapPct": 1.55,
+   "top": 40.73,
+   "gapPct": 1.07,
    "line": "待突破",
    "rows": [
-    "26/12/30 40.1 41.7 39.6 40.1 2960",
+    "26/12/30 40.1 41.7 39.6 40.3 3785",
     "26/12/29 38 40.7 37.55 40.1 3022",
     "26/12/28 37.85 39.45 36.8 37.3 1738",
     "26/12/24 39 40.45 38.3 38.5 3471",
@@ -7497,18 +7485,18 @@
   },
   "5302": {
    "date": "26/12/30",
-   "close": 7.53,
-   "chg": 0.0,
+   "close": 7.72,
+   "chg": 2.52,
    "ma": {
-    "ma5": 7.56,
-    "ma10": 7.34,
-    "ma20": 7.27
+    "ma5": 7.6,
+    "ma10": 7.36,
+    "ma20": 7.28
    },
-   "top": 7.56,
-   "gapPct": 0.4,
-   "line": "待突破",
+   "top": 7.6,
+   "gapPct": -1.55,
+   "line": "站上三線",
    "rows": [
-    "26/12/30 7.53 7.75 7.52 7.53 40",
+    "26/12/30 7.53 7.75 7.52 7.72 57",
     "26/12/29 7.68 7.77 7.5 7.53 74",
     "26/12/28 7.45 7.98 7.35 7.65 97",
     "26/12/24 7.45 7.79 7.4 7.65 187",
@@ -7534,18 +7522,18 @@
   },
   "4541": {
    "date": "26/12/30",
-   "close": 52.9,
-   "chg": 0.95,
+   "close": 52.7,
+   "chg": 0.57,
    "ma": {
-    "ma5": 52.3,
-    "ma10": 52.91,
-    "ma20": 49.89
+    "ma5": 52.26,
+    "ma10": 52.89,
+    "ma20": 49.88
    },
-   "top": 52.91,
-   "gapPct": 0.02,
+   "top": 52.89,
+   "gapPct": 0.36,
    "line": "待突破",
    "rows": [
-    "26/12/30 52.1 53.1 52.1 52.9 347",
+    "26/12/30 52.1 53.2 52.1 52.7 494",
     "26/12/29 51.5 52.6 51.4 52.4 488",
     "26/12/28 52.4 53.6 50.6 51 901",
     "26/12/24 53.6 53.7 51.4 52.4 1114",
@@ -7571,18 +7559,18 @@
   },
   "6263": {
    "date": "26/12/30",
-   "close": 233.0,
-   "chg": 6.64,
+   "close": 227.5,
+   "chg": 4.12,
    "ma": {
-    "ma5": 218.4,
-    "ma10": 203.15,
-    "ma20": 181.3
+    "ma5": 217.3,
+    "ma10": 202.6,
+    "ma20": 181.03
    },
-   "top": 218.4,
-   "gapPct": -6.27,
+   "top": 217.3,
+   "gapPct": -4.48,
    "line": "站上三線",
    "rows": [
-    "26/12/30 222 238.5 220 233 5008",
+    "26/12/30 222 238.5 220 227.5 6053",
     "26/12/29 206.5 220.5 196 218.5 2620",
     "26/12/28 207 209 190 200.5 2677",
     "26/12/24 225 227.5 208.5 208.5 4347",
@@ -7608,18 +7596,18 @@
   },
   "5309": {
    "date": "26/12/30",
-   "close": 49.6,
-   "chg": 0.61,
+   "close": 49.2,
+   "chg": -0.2,
    "ma": {
-    "ma5": 48.01,
-    "ma10": 47.87,
-    "ma20": 46.91
+    "ma5": 47.93,
+    "ma10": 47.83,
+    "ma20": 46.89
    },
-   "top": 48.01,
-   "gapPct": -3.21,
+   "top": 47.93,
+   "gapPct": -2.58,
    "line": "站上三線",
    "rows": [
-    "26/12/30 49.3 49.85 48.8 49.6 931",
+    "26/12/30 49.3 49.85 48.8 49.2 1091",
     "26/12/29 47.9 49.7 47.3 49.3 2945",
     "26/12/28 46.7 48.6 45.65 47.15 2127",
     "26/12/24 47.35 47.95 46.35 47.25 1526",
@@ -7645,18 +7633,18 @@
   },
   "3402": {
    "date": "26/12/30",
-   "close": 113.0,
-   "chg": -0.44,
+   "close": 113.5,
+   "chg": 0.0,
    "ma": {
-    "ma5": 111.0,
-    "ma10": 109.6,
-    "ma20": 107.75
+    "ma5": 111.1,
+    "ma10": 109.65,
+    "ma20": 107.78
    },
-   "top": 111.0,
-   "gapPct": -1.77,
+   "top": 111.1,
+   "gapPct": -2.11,
    "line": "站上三線",
    "rows": [
-    "26/12/30 114 114 113 113 42",
+    "26/12/30 114 114 113 113.5 48",
     "26/12/29 113 114.5 112 113.5 145",
     "26/12/28 108.5 112.5 107 112 170",
     "26/12/24 109 110 108.5 109 81",
@@ -7682,18 +7670,18 @@
   },
   "8415": {
    "date": "26/12/30",
-   "close": 51.9,
-   "chg": 1.76,
+   "close": 51.7,
+   "chg": 1.37,
    "ma": {
-    "ma5": 52.04,
-    "ma10": 52.27,
-    "ma20": 51.2
+    "ma5": 52.0,
+    "ma10": 52.25,
+    "ma20": 51.19
    },
-   "top": 52.27,
-   "gapPct": 0.71,
+   "top": 52.25,
+   "gapPct": 1.06,
    "line": "待突破",
    "rows": [
-    "26/12/30 50.8 52.5 50.8 51.9 273",
+    "26/12/30 50.8 52.5 50.8 51.7 331",
     "26/12/29 51.6 51.8 49.4 51 2157",
     "26/12/28 52.5 53 51.2 51.2 1395",
     "26/12/24 53.1 53.5 52.8 53 612",
@@ -7719,18 +7707,18 @@
   },
   "8928": {
    "date": "26/12/30",
-   "close": 21.8,
-   "chg": -0.68,
+   "close": 21.85,
+   "chg": -0.46,
    "ma": {
-    "ma5": 21.79,
-    "ma10": 21.73,
-    "ma20": 21.3
+    "ma5": 21.8,
+    "ma10": 21.74,
+    "ma20": 21.31
    },
-   "top": 21.79,
-   "gapPct": -0.05,
+   "top": 21.8,
+   "gapPct": -0.23,
    "line": "站上三線",
    "rows": [
-    "26/12/30 21.8 21.8 21.8 21.8 3",
+    "26/12/30 21.8 21.85 21.8 21.85 8",
     "26/12/29 21.8 22 21.8 21.95 16",
     "26/12/28 21.8 21.85 21.8 21.8 8",
     "26/12/24 21.7 21.7 21.7 21.7 2",
@@ -7756,18 +7744,18 @@
   },
   "6782": {
    "date": "26/12/30",
-   "close": 350.0,
-   "chg": 1.01,
+   "close": 350.5,
+   "chg": 1.15,
    "ma": {
-    "ma5": 353.2,
-    "ma10": 347.15,
-    "ma20": 337.52
+    "ma5": 353.3,
+    "ma10": 347.2,
+    "ma20": 337.55
    },
-   "top": 353.2,
-   "gapPct": 0.91,
+   "top": 353.3,
+   "gapPct": 0.8,
    "line": "待突破",
    "rows": [
-    "26/12/30 341 353 341 350 119",
+    "26/12/30 341 354 341 350.5 171",
     "26/12/29 349.5 349.5 337.5 346.5 436",
     "26/12/28 367.5 367.5 334.5 349.5 866",
     "26/12/24 354 367.5 351 361 556",
@@ -7793,18 +7781,18 @@
   },
   "3310": {
    "date": "26/12/30",
-   "close": 69.9,
-   "chg": 0.14,
+   "close": 69.7,
+   "chg": -0.14,
    "ma": {
-    "ma5": 69.36,
-    "ma10": 69.03,
-    "ma20": 69.81
+    "ma5": 69.32,
+    "ma10": 69.01,
+    "ma20": 69.8
    },
-   "top": 69.81,
-   "gapPct": -0.13,
-   "line": "站上三線",
+   "top": 69.8,
+   "gapPct": 0.14,
+   "line": "待突破",
    "rows": [
-    "26/12/30 69.9 69.9 69.9 69.9 1",
+    "26/12/30 69.9 69.9 69.7 69.7 2",
     "26/12/29 69.8 70 69.6 69.8 522",
     "26/12/28 70.7 70.7 68.1 69.2 14",
     "26/12/24 69.8 69.8 68.2 69.3 18",
@@ -7841,7 +7829,7 @@
    "gapPct": -0.94,
    "line": "站上三線",
    "rows": [
-    "26/12/30 191.5 192 191 192 3695",
+    "26/12/30 191.5 192 191 192 5527",
     "26/12/29 191 192.5 191 191 9683",
     "26/12/28 190 190.5 189.5 190.5 9447",
     "26/12/24 188 190 188 190 9649",
@@ -7867,18 +7855,18 @@
   },
   "6579": {
    "date": "26/12/30",
-   "close": 170.0,
-   "chg": 1.19,
+   "close": 172.0,
+   "chg": 2.38,
    "ma": {
-    "ma5": 167.0,
-    "ma10": 163.1,
-    "ma20": 152.8
+    "ma5": 167.4,
+    "ma10": 163.3,
+    "ma20": 152.9
    },
-   "top": 167.0,
-   "gapPct": -1.76,
+   "top": 167.4,
+   "gapPct": -2.67,
    "line": "站上三線",
    "rows": [
-    "26/12/30 169.5 173 168.5 170 522",
+    "26/12/30 169.5 173.5 168.5 172 832",
     "26/12/29 167 168 165 168 350",
     "26/12/28 167 169.5 161 164 542",
     "26/12/24 168 169.5 163 168 575",
@@ -7904,18 +7892,18 @@
   },
   "2461": {
    "date": "26/12/30",
-   "close": 16.8,
-   "chg": 0.9,
+   "close": 16.7,
+   "chg": 0.3,
    "ma": {
-    "ma5": 16.6,
-    "ma10": 16.65,
-    "ma20": 16.67
+    "ma5": 16.58,
+    "ma10": 16.64,
+    "ma20": 16.66
    },
-   "top": 16.67,
-   "gapPct": -0.77,
+   "top": 16.66,
+   "gapPct": -0.24,
    "line": "站上三線",
    "rows": [
-    "26/12/30 16.7 16.8 16.65 16.8 70",
+    "26/12/30 16.7 16.8 16.65 16.7 77",
     "26/12/29 16.45 16.65 16.35 16.65 267",
     "26/12/28 16.55 16.6 16.35 16.5 95",
     "26/12/24 16.6 16.65 16.2 16.45 354",
@@ -7941,18 +7929,18 @@
   },
   "6667": {
    "date": "26/12/30",
-   "close": 252.0,
-   "chg": 0.0,
+   "close": 252.5,
+   "chg": 0.2,
    "ma": {
-    "ma5": 249.4,
-    "ma10": 249.8,
-    "ma20": 254.07
+    "ma5": 249.5,
+    "ma10": 249.85,
+    "ma20": 254.1
    },
-   "top": 254.07,
-   "gapPct": 0.82,
+   "top": 254.1,
+   "gapPct": 0.63,
    "line": "待突破",
    "rows": [
-    "26/12/30 251.5 253 250 252 31",
+    "26/12/30 251.5 253 250 252.5 39",
     "26/12/29 253 255 252 252 151",
     "26/12/28 243 256 241.5 253 233",
     "26/12/24 251 252 245 247.5 144",
@@ -8015,18 +8003,18 @@
   },
   "1259": {
    "date": "26/12/30",
-   "close": 74.2,
-   "chg": -3.64,
+   "close": 75.0,
+   "chg": -2.6,
    "ma": {
-    "ma5": 73.32,
-    "ma10": 72.69,
-    "ma20": 72.05
+    "ma5": 73.48,
+    "ma10": 72.77,
+    "ma20": 72.09
    },
-   "top": 73.32,
-   "gapPct": -1.19,
+   "top": 73.48,
+   "gapPct": -2.03,
    "line": "站上三線",
    "rows": [
-    "26/12/30 73.5 75.6 73.4 74.2 28",
+    "26/12/30 73.5 75.6 73.4 75 29",
     "26/12/29 71.6 77 69.5 77 107",
     "26/12/28 72.2 72.2 71.2 71.2 2",
     "26/12/24 70 74.9 69.1 74.8 79",
@@ -8052,18 +8040,18 @@
   },
   "6918": {
    "date": "26/12/30",
-   "close": 76.6,
-   "chg": -0.39,
+   "close": 76.5,
+   "chg": -0.52,
    "ma": {
-    "ma5": 76.52,
-    "ma10": 76.62,
+    "ma5": 76.5,
+    "ma10": 76.61,
     "ma20": 76.14
    },
-   "top": 76.62,
-   "gapPct": 0.03,
+   "top": 76.61,
+   "gapPct": 0.14,
    "line": "待突破",
    "rows": [
-    "26/12/30 76.6 76.6 76.6 76.6 3",
+    "26/12/30 76.6 76.6 76.5 76.5 5",
     "26/12/29 77.1 77.1 76.6 76.9 11",
     "26/12/28 76.8 77.1 76.3 77.1 45",
     "26/12/24 75.8 76.5 75.8 76.5 45",
@@ -8089,18 +8077,18 @@
   },
   "4153": {
    "date": "26/12/30",
-   "close": 37.35,
-   "chg": 0.95,
+   "close": 36.6,
+   "chg": -1.08,
    "ma": {
-    "ma5": 35.37,
-    "ma10": 33.8,
-    "ma20": 32.97
+    "ma5": 35.22,
+    "ma10": 33.73,
+    "ma20": 32.93
    },
-   "top": 35.37,
-   "gapPct": -5.3,
+   "top": 35.22,
+   "gapPct": -3.77,
    "line": "站上三線",
    "rows": [
-    "26/12/30 36.2 37.75 36.2 37.35 176",
+    "26/12/30 36.2 37.75 36.1 36.6 231",
     "26/12/29 37.35 37.75 34.7 37 505",
     "26/12/28 32.7 36.45 32.7 36.45 907",
     "26/12/24 32.95 33.15 32.7 33.15 21",
@@ -8126,18 +8114,18 @@
   },
   "6843": {
    "date": "26/12/30",
-   "close": 39.4,
-   "chg": -1.5,
+   "close": 40.2,
+   "chg": 0.5,
    "ma": {
-    "ma5": 39.35,
-    "ma10": 39.55,
-    "ma20": 40.37
+    "ma5": 39.51,
+    "ma10": 39.63,
+    "ma20": 40.41
    },
-   "top": 40.37,
-   "gapPct": 2.46,
+   "top": 40.41,
+   "gapPct": 0.52,
    "line": "待突破",
    "rows": [
-    "26/12/30 39.1 40 39.05 39.4 14",
+    "26/12/30 39.1 40.2 39.05 40.2 25",
     "26/12/29 39.8 40 39.7 40 7",
     "26/12/28 39 39 38.05 39 10",
     "26/12/24 38.35 39.5 38.3 39 11",
